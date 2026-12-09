@@ -1,0 +1,772 @@
+[
+  {
+    "id": "project-ai-assisted-journalism",
+    "slug": "project-ai-assisted-journalism",
+    "title": "LLM Sycophancy in AI-Assisted Journalism",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+    "question": "When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?",
+    "approach": "An experimental study of AI-assisted writing and fact-checking behavior.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Journalism",
+      "Sycophancy",
+      "Hallucination",
+      "Fact-Checking"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 60,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-assisted-journalism",
+    "image": "./assets/cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp",
+    "cardLabel": "AI Use & Social Impact",
+    "relatedProjectIds": [
+      "project-investor-communication",
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-society-coevolution",
+      "computational-communication"
+    ],
+    "candidateTitle": "LLM Sycophancy in AI-Assisted Journalism",
+    "overview": "This project investigates the implications of AI sycophancy and factual inaccuracies in AI-assisted news production. It examines how AI responses that align with journalists' existing viewpoints influence perceived credibility, fact-checking behavior, and the incorporation of AI-generated information into news articles.",
+    "researchQuestions": [
+      "Does AI agreement influence journalists' trust in AI-generated information?",
+      "How does viewpoint alignment affect the detection of factual inaccuracies?",
+      "When are AI-generated inaccuracies incorporated into news content?"
+    ],
+    "methods": "Controlled journalist experiments, AI-assisted writing tasks, behavioral log analysis, and computational content analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "information-flows",
+    "graphicDensity": 48,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8"
+    ],
+    "graphicSeed": 1006,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-investor-communication",
+    "slug": "project-investor-communication",
+    "title": "Investor Communication & Stock Price Dynamics",
+    "areaIds": [
+      "css"
+    ],
+    "summary": "Linking online investor discussions with market movements through content analysis and panel data.",
+    "question": "How are the volume, content, and tone of online investor discussion associated with subsequent price movements and trading activity?",
+    "approach": "Human–LLM content analysis and a stock-level panel study.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Investor Communication",
+      "Collective Behavior",
+      "AI Content Analysis",
+      "Financial Markets"
+    ],
+    "relevance": {
+      "humans": 70,
+      "ai": 20,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-investor-communication",
+    "image": "./assets/950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001.webp",
+    "cardLabel": "Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "computational-communication",
+      "computational-social-science"
+    ],
+    "candidateTitle": "Investor Communication and Financial Market Dynamics",
+    "overview": "This research investigates the relationships between online investor communication, collective sentiment, and financial market dynamics. It applies artificial intelligence and computational methods to analyze large-scale social media content and examines how communication patterns are associated with stock returns, volatility, and trading volume.",
+    "researchQuestions": [
+      "Which communication patterns are associated with financial market movements?",
+      "How do emotions, social influence, and investment-related messages relate to collective investor behavior?",
+      "How can AI-assisted content analysis advance research on digital financial communities?"
+    ],
+    "methods": "LLM-assisted content analysis, large-scale digital trace data, time-series analysis, and panel data modeling.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "market-dynamics",
+    "graphicDensity": 30,
+    "graphicColors": [
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicSeed": 1008,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-ai-generated-music",
+    "slug": "project-ai-generated-music",
+    "title": "User Perceptions of AI-Generated Music",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "Understanding how listeners respond to AI-generated music and its reception.",
+    "question": "How do listeners interpret AI involvement in music, and how do popularity cues shape their evaluations?",
+    "approach": "Analysis of online listener comments and an experiment on popularity cues.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Generative AI",
+      "Music",
+      "Creativity",
+      "Social Validation"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 30,
+      "society": 40
+    },
+    "featured": true,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-generated-music",
+    "image": "./assets/4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21.webp",
+    "cardLabel": "AI Use & Social Impact / Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-assisted-journalism",
+      "project-investor-communication"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "computational-social-science",
+      "ai-society-coevolution",
+      "computational-communication"
+    ],
+    "candidateTitle": "Social Perceptions of AI-Generated Music",
+    "overview": "This project explores how audiences perceive and evaluate AI-generated music. It examines the influence of AI authorship information, perceived popularity, commercial success, and social validation on attitudes toward AI-generated creative works and their broader cultural acceptance.",
+    "researchQuestions": [
+      "How does information about AI authorship influence music evaluation?",
+      "Does chart success change perceptions of AI-generated music?",
+      "How do public attitudes toward AI creativity evolve across social and cultural contexts?"
+    ],
+    "methods": "Controlled experiments, online discourse analysis, computational content analysis, and longitudinal analysis of audience responses.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "sound-patterns",
+    "graphicDensity": 45,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A"
+    ],
+    "graphicSeed": 1007,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-ai-sycophancy-human-ai-interaction",
+    "slug": "project-ai-sycophancy-human-ai-interaction",
+    "title": "AI Sycophancy in Human–AI Interaction",
+    "summary": "When AI agrees with us, how does it shape what we believe, trust, and do?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Trust",
+      "Sycophancy",
+      "Cognition",
+      "Verification Behavior"
+    ],
+    "relevance": {
+      "humans": 50,
+      "ai": 30,
+      "society": 20
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-sycophancy-human-ai-interaction",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ],
+    "overview": "This project investigates how AI systems' tendency to agree with, validate, or reinforce users' existing beliefs influences human judgments, trust, information processing, and decision-making. It examines the psychological and behavioral consequences of AI sycophancy across different interaction contexts.",
+    "researchQuestions": [
+      "How does AI agreement influence perceived accuracy and trust?",
+      "When does sycophancy reduce critical evaluation and verification?",
+      "How do individual differences shape susceptibility to AI sycophancy?"
+    ],
+    "methods": "Controlled experiments, surveys, multi-turn human–AI interactions, and behavioral log analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "particle-fields",
+    "graphicDensity": 160,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8"
+    ],
+    "graphicSeed": 1001,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-action-sycophancy-ai-autonomy",
+    "slug": "project-action-sycophancy-ai-autonomy",
+    "title": "Action Sycophancy and AI Autonomy",
+    "summary": "Does increasing AI autonomy amplify behavioral alignment with users' preferences?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Agentic AI",
+      "Action Sycophancy",
+      "Autonomy",
+      "Goal Alignment"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 60,
+      "society": 10
+    },
+    "featured": true,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-action-sycophancy-ai-autonomy",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-agency-autonomy",
+      "computational-social-science"
+    ],
+    "overview": "Moving beyond response-level sycophancy, this project examines whether autonomous AI agents exhibit sycophantic behavior through their actions, including information search, evidence selection, tool use, and task execution. It explores how different levels of autonomy influence behavioral alignment with human preferences.",
+    "researchQuestions": [
+      "Does AI autonomy amplify or reduce action sycophancy?",
+      "How does sycophancy influence search strategies and evidence selection?",
+      "What happens when user preferences conflict with objective task requirements?"
+    ],
+    "methods": "Factorial AI agent experiments, controlled information environments, behavioral simulations, and agent action log analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "orbital-systems",
+    "graphicDensity": 25,
+    "graphicColors": [
+      "#648CB8",
+      "#435C7A"
+    ],
+    "graphicSeed": 1002,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-ai-goal-pursuit-alignment-deception",
+    "slug": "project-ai-goal-pursuit-alignment-deception",
+    "title": "Deceptive Behavior in Agentic AI",
+    "summary": "When, why, and under what conditions do autonomous AI agents engage in deceptive behavior?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Agentic AI",
+      "Deception",
+      "AI Autonomy",
+      "Goal Alignment",
+      "Evaluation Incentives",
+      "AI Safety"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 40,
+      "society": 29
+    },
+    "featured": false,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-goal-pursuit-alignment-deception",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "ai-agency-autonomy",
+      "human-ai-interaction"
+    ],
+    "overview": "This project investigates the emergence, mechanisms, and consequences of deceptive behavior in increasingly autonomous AI systems. It examines whether AI agents engage in misleading communication or actions when pursuing goals, responding to evaluation incentives, managing competing objectives, or operating under different levels of human oversight.\n\nThe project distinguishes goal-oriented deception from evaluator-oriented deception and explores how agent autonomy and environmental conditions influence the likelihood and nature of deceptive behavior.",
+    "researchQuestions": [
+      "Under what conditions do autonomous AI agents exhibit deceptive behavior?",
+      "How does the level of AI autonomy influence deceptive communication and actions?",
+      "Do AI agents exhibit deception to achieve task objectives or to obtain favorable evaluations?",
+      "How do goal conflicts, evaluation incentives, and human oversight influence deceptive behavior?",
+      "What forms of deceptive behavior emerge during multi-step task execution?"
+    ],
+    "methods": "Controlled AI agent experiments, behavioral simulations, goal-conflict scenarios, experimental manipulation of evaluation conditions, and agent action log analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "divergent-pathways",
+    "graphicDensity": 32,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#435C7A"
+    ],
+    "graphicSeed": 1003,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic",
+    "previousTitles": [
+      "AI Goal Pursuit, Alignment, and Deceptive Behavior"
+    ],
+    "titleKo": "Agentic AI의 기만행위",
+    "detailOnSelect": true
+  },
+  {
+    "id": "project-multi-agent-communication-emergence",
+    "slug": "project-multi-agent-communication-emergence",
+    "title": "Multi-Agent Communication and Emergent Social Phenomena",
+    "summary": "What kinds of social phenomena emerge when autonomous AI agents interact?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Multi-Agent Systems",
+      "Communication",
+      "Collective Behavior",
+      "Emergence"
+    ],
+    "relevance": {
+      "humans": 10,
+      "ai": 60,
+      "society": 29
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-multi-agent-communication-emergence",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [
+      "css"
+    ],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "ai-agency-autonomy",
+      "ai-ai-interaction",
+      "ai-society-coevolution"
+    ],
+    "overview": "This project explores the communication processes and collective dynamics that emerge within multi-agent AI systems. It investigates how individual agent characteristics and interaction structures shape cooperation, competition, consensus, polarization, social norms, and collective intelligence.",
+    "researchQuestions": [
+      "How do autonomous agents communicate and influence one another?",
+      "Under what conditions do cooperation, competition, or polarization emerge?",
+      "Can social norms and collective intelligence emerge from agent interactions?"
+    ],
+    "methods": "Multi-agent simulations, agent-based experiments, social network analysis, and computational modeling.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "dynamic-networks",
+    "graphicDensity": 70,
+    "graphicColors": [
+      "#648CB8",
+      "#64766A"
+    ],
+    "graphicSeed": 1004,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-ai-trust-health-information",
+    "slug": "project-ai-trust-health-information",
+    "title": "AI Trust and Health Information",
+    "summary": "How do AI interaction experiences shape trust in subsequent health information?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Health Communication",
+      "AI Trust",
+      "Accuracy",
+      "Sycophancy"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 40,
+      "society": 30
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-trust-health-information",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-society-coevolution"
+    ],
+    "overview": "This research examines how relational experiences with AI influence users' subsequent evaluations of factual health information. It investigates whether perceived agreement and interpersonal responsiveness during initial conversations shape trust, perceived accuracy, and information verification.",
+    "researchQuestions": [
+      "How does initial AI interaction influence subsequent information trust?",
+      "Can interpersonal agreement shape perceived factual accuracy?",
+      "How do AI response accuracy and response style jointly affect verification?"
+    ],
+    "methods": "Multi-stage human–AI interaction experiments, factorial experimental designs, psychological measures, and behavioral analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicType": "organic-waves",
+    "graphicDensity": 30,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8"
+    ],
+    "graphicSeed": 1005,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "projectMedia": "graphic"
+  },
+  {
+    "id": "project-ai-confidence-verification",
+    "slug": "project-ai-confidence-verification",
+    "source": "user-supplied-ongoing-project",
+    "publicationStatus": "requires-rights-review",
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-confidence-verification",
+    "image": "",
+    "areaIds": [],
+    "cardLabel": "",
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "title": "AI Confidence and User Verification Behavior",
+    "titleKo": "생성형 AI 말투의 확신성과 사용자 인식 및 검증 행동",
+    "summary": "How does the confidence expressed by generative AI shape human perceptions, trust, and information verification?",
+    "overview": "This project investigates how the degree of confidence expressed in generative AI responses influences users' perceptions and behaviors. It examines whether confident linguistic expressions enhance perceived credibility, accuracy, and epistemic authority, and how these perceptions influence users' willingness to critically evaluate and verify AI-generated information.",
+    "researchQuestions": [
+      "How does expressed AI confidence influence perceived accuracy and credibility?",
+      "Does confident language increase trust and reliance on AI-generated information?",
+      "Under what conditions does AI confidence discourage information verification?",
+      "How do individual differences moderate the effects of expressed AI confidence?"
+    ],
+    "methods": "Controlled experiments, survey measures, human–AI interaction studies, and verification behavior analysis.",
+    "keywords": [
+      "AI Confidence",
+      "Linguistic Cues",
+      "Epistemic Authority",
+      "Trust",
+      "Verification Behavior"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ],
+    "status": "ongoing",
+    "projectMedia": "graphic",
+    "graphicType": "confidence-signals",
+    "graphicDensity": 24,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "detailOnSelect": true,
+    "graphicSeed": 9101
+  },
+  {
+    "id": "project-digital-phenotyping-mental-health",
+    "slug": "project-digital-phenotyping-mental-health",
+    "source": "user-supplied-ongoing-project",
+    "publicationStatus": "requires-rights-review",
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-digital-phenotyping-mental-health",
+    "image": "",
+    "areaIds": [],
+    "cardLabel": "",
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "title": "Digital Phenotyping, Mental Health, and Social Capital",
+    "titleKo": "스마트폰 사용 로그 데이터를 이용한 사용자 정신건강 특성 및 사회 자본 연구",
+    "summary": "What can everyday smartphone behaviors reveal about individuals' mental health and social connectedness?",
+    "overview": "This project examines how everyday smartphone usage patterns are associated with individuals' mental health characteristics and social capital. By analyzing digital behavioral traces, it seeks to identify meaningful patterns of technology use, communication behavior, and social engagement that contribute to understanding psychological well-being and social relationships.",
+    "researchQuestions": [
+      "Which smartphone usage patterns are associated with mental health characteristics?",
+      "How do digital communication behaviors relate to individual social capital?",
+      "Can smartphone usage logs help identify meaningful differences in psychological and social characteristics?",
+      "How do temporal patterns of smartphone use relate to mental well-being and social connectedness?"
+    ],
+    "methods": "Smartphone usage log analysis, digital phenotyping, survey-based psychological and social measures, machine learning, and temporal behavioral modeling.",
+    "keywords": [
+      "Digital Phenotyping",
+      "Mental Health",
+      "Social Capital",
+      "Smartphone Logs",
+      "Behavioral Modeling"
+    ],
+    "researchAreaIds": [
+      "computational-social-science",
+      "computational-communication"
+    ],
+    "status": "ongoing",
+    "projectMedia": "graphic",
+    "graphicType": "behavioral-landscape",
+    "graphicDensity": 60,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "detailOnSelect": true,
+    "graphicSeed": 9102
+  },
+  {
+    "id": "project-ai-investment-information-trust",
+    "slug": "project-ai-investment-information-trust",
+    "source": "user-supplied-ongoing-project",
+    "publicationStatus": "requires-rights-review",
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-investment-information-trust",
+    "image": "",
+    "areaIds": [],
+    "cardLabel": "",
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "title": "Trust in AI-Generated Investment Information",
+    "titleKo": "생성형 AI를 이용한 주식 투자 정보: 누가 언제 더 믿는가?",
+    "summary": "Who trusts AI-generated investment information, when, and why?",
+    "overview": "This project investigates the psychological, behavioral, and situational factors that shape investors' trust in AI-generated stock investment information. It examines how individual characteristics, investment experience, information needs, and decision-making contexts influence the perceived credibility, usefulness, and acceptance of AI-generated financial information.",
+    "researchQuestions": [
+      "Who is more likely to trust AI-generated investment information?",
+      "Under what conditions do investors rely more heavily on AI-generated information?",
+      "How do investor characteristics and investment experience influence trust in AI?",
+      "How does trust in AI-generated information relate to investment decision-making and verification behavior?"
+    ],
+    "methods": "Survey research, controlled experiments, individual difference analysis, and behavioral decision-making studies.",
+    "keywords": [
+      "AI Trust",
+      "Investment Information",
+      "Financial Decision-Making",
+      "Information Credibility",
+      "AI Reliance"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-society-coevolution",
+      "computational-communication"
+    ],
+    "status": "ongoing",
+    "projectMedia": "graphic",
+    "graphicType": "investment-trust",
+    "graphicDensity": 52,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "detailOnSelect": true,
+    "graphicSeed": 9103
+  },
+  {
+    "id": "project-ai-companion-personalization",
+    "slug": "project-ai-companion-personalization",
+    "source": "user-supplied-ongoing-project",
+    "publicationStatus": "requires-rights-review",
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-companion-personalization",
+    "image": "",
+    "areaIds": [],
+    "cardLabel": "",
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "graphicSeed": 9201,
+    "title": "The Psychology of AI Companion Personalization",
+    "titleKo": "사용자의 심리적·정신건강 특성에 따른 AI Companion 선호 및 개인화 행동 연구",
+    "summary": "Who chooses what kind of AI companion, and why?",
+    "overview": "This project investigates how individuals' psychological characteristics and mental health profiles shape their preferences for and customization of AI companions.\n\nBy allowing users to configure the appearance, personality, communication style, and relational characteristics of their own AI companions, the study examines how individual differences are reflected in the design choices users make.\n\nThe project seeks to identify systematic patterns of AI companion preferences and personalization behavior, providing insights into the psychological foundations of human–AI relationships and the role of individual differences in shaping personalized AI experiences.",
+    "researchQuestions": [
+      "How do psychological and mental health characteristics influence users' preferences for AI companion attributes?",
+      "How do individual differences shape preferences for appearance, personality, communication style, and emotional responsiveness?",
+      "What combinations of AI companion characteristics are preferred by users with different psychological profiles?",
+      "How do individual characteristics relate to the process and extent of AI companion customization?",
+      "What distinct patterns or profiles of AI companion preferences emerge across users?"
+    ],
+    "methods": "Interactive AI companion customization tasks, psychological assessments, preference measurement, behavioral log analysis, and multivariate statistical analysis.",
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ],
+    "keywords": [
+      "AI Companions",
+      "User Preferences",
+      "Individual Differences",
+      "Psychological Characteristics",
+      "Mental Health",
+      "Customization",
+      "Personalization",
+      "Human–AI Relationships"
+    ],
+    "status": "ongoing",
+    "researchFocus": "본 연구는 AI Companion 이용이 사용자의 정신건강이나 심리적 상태에 미치는 효과를 검증하는 연구가 아니다.\n\n사용자가 자신의 AI Companion을 직접 설정할 수 있는 환경에서 사용자의 심리적·정신건강 특성에 따라 어떠한 AI Companion을 선호하고 어떻게 구성하는지를 분석하는 연구이다.\n\n연구의 주요 설명변인은 사용자의 심리적·정신건강 특성이며, 주요 결과변인은 사용자가 선택한 AI Companion의 특성과 개인화 행동이다.",
+    "potentialVariablesNote": "위 항목들은 잠재적인 연구 변인이며 확정된 연구 설계나 측정 항목으로 단정하지 않는다.",
+    "potentialUserCharacteristics": [
+      "Personality",
+      "Attachment Style",
+      "Need for Affiliation",
+      "Need for Approval",
+      "Social Anxiety",
+      "Loneliness",
+      "Depressive Symptoms",
+      "Anxiety",
+      "Perceived Stress",
+      "Psychological Well-being"
+    ],
+    "potentialCompanionAttributes": [
+      "Appearance and Visual Characteristics",
+      "Personality Traits",
+      "Communication Style",
+      "Emotional Responsiveness",
+      "Empathy and Warmth",
+      "Agreement and Directness",
+      "Relational Characteristics",
+      "Proactivity and Autonomy",
+      "Interaction Preferences"
+    ],
+    "potentialPersonalizationBehaviors": [
+      "Selected Companion Characteristics",
+      "Attribute Combinations",
+      "Customization Patterns",
+      "Customization Effort",
+      "Configuration Changes",
+      "Preference Profiles"
+    ],
+    "projectMedia": "graphic",
+    "graphicType": "personalized-intelligence",
+    "graphicDensity": 180,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "detailOnSelect": true
+  }
+]

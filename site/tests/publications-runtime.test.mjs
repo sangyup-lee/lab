@@ -5,12 +5,13 @@ import {readFile} from 'node:fs/promises';
 import * as content from '../scripts/publication-content.mjs';
 import * as knowledge from '../scripts/publication-knowledge.mjs';
 const code=await readFile(new URL('../src/ui/publications.js',import.meta.url),'utf8');
-function environment(reduce=false){
+function environment(reduce=false,withPause=true){
  const frames=new Map(),timeouts=new Map(),intervals=new Map(),observers=[];let sequence=0,clears=0;const arcs=[],outlines=[];
  const element=()=>({events:{},dataset:{},hidden:false,value:'',style:{},classList:{add(){},remove(){}},innerHTML:'',options:[{outerHTML:'<option value="">All</option>'}],children:[],setAttribute(k,v){this[k]=v;},addEventListener(k,fn,options){(this.events[k]??=new Set()).add(fn);options?.signal?.addEventListener('abort',()=>this.events[k].delete(fn));},emit(k,e={}){for(const fn of this.events[k]||[])fn(e);}});
  const stage=element();stage.clientWidth=900;
  const canvas=element();canvas.width=900;canvas.height=350;canvas.getContext=()=>new Proxy({clearRect(){clears++;arcs.length=0;outlines.length=0;},arc(x,y,r){arcs.push({x,y,r});},moveTo(x,y){outlines.push({x,y});},lineTo(x,y){outlines.push({x,y});}},{get:(target,key)=>target[key]??(()=>{}),set:(target,k,v)=>(target[k]=v,true)});canvas.getBoundingClientRect=()=>({left:0,top:0,width:900,height:350});stage.querySelector=()=>canvas;
  const names=['.pub-stage','.pub-tooltip','.pub-timeline-empty','.pub-timeline-access','.pub-mode-note','[data-pub-pause]','.pub-selected-grid','.pub-selected','.pub-records','.pub-results','.pub-all','.pub-citation'];const nodes=Object.fromEntries(names.map(name=>[name,name==='.pub-stage'?stage:element()]));
+ if(!withPause)delete nodes['[data-pub-pause]'];
  for(const k of ['query','year','type','area','domain'])nodes['#pub-'+k]=element();
  const root=element();root.querySelector=s=>nodes[s];root.querySelectorAll=()=>[];
  const document=element();document.hidden=false;document.querySelector=()=>root;
@@ -52,4 +53,9 @@ test('Mouse drag rotates the intact column while paused, captures/release the po
  e.canvas.emit('pointerdown',{pointerType:'mouse',button:0,pointerId:8,clientX:100,clientY:100});e.document.hidden=true;e.document.emit('visibilitychange');assert.equal(e.canvas.capture,null);
  e.canvas.emit('pointerdown',{pointerType:'touch',button:0,pointerId:9,clientX:100,clientY:100});assert.equal(e.canvas.capture,null);
  vm.runInContext('disposePublications()',e.context);assert.equal(e.canvas.events.pointerdown.size,0);assert.equal(e.canvas.events.pointerup.size,0);
+});
+
+test('Removing the visible pause button keeps animation and Space pause/play working without a Visual caption',()=>{
+ const e=environment(false,false);e.observers[0].cb([{isIntersecting:true}]);e.step(100);e.step(116);assert.equal(e.arcs.length,640);assert.equal(e.nodes['.pub-mode-note'].hidden,true);assert.equal(e.nodes['.pub-mode-note'].textContent,'');
+ e.canvas.emit('keydown',{key:' ',preventDefault(){}});assert.equal(e.frames.size,0);e.canvas.emit('keydown',{key:' ',preventDefault(){}});assert.equal(e.frames.size,1);vm.runInContext('disposePublications()',e.context);
 });

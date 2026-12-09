@@ -31,7 +31,7 @@ const resolveText = html => html.replace(/\{\{text:([^}]+)\}\}/g, (_,key) => {
 const publicationPreviewSamples=process.argv.includes('--preview-samples')?JSON.parse(await read('src/content/publication-samples.json')):[];
 const publicationTimelineSamples=process.argv.includes('--preview-samples')?JSON.parse(await read('src/content/publication-timeline-samples.json')):[];
 const peopleSeed=publicPeople(mergePeople(JSON.parse(await read('src/content/people.json')),records));
-const peoplePreviewSamples=process.argv.includes('--preview-samples')?JSON.parse(await read('src/content/people-samples.json')):[];
+const peoplePreviewSamples=process.argv.includes('--preview-samples')&&!peopleSeed.some(p=>p.category!=='pi')?JSON.parse(await read('src/content/people-samples.json')):[];
 const pages = {};
 for (const [key,route] of Object.entries(routes)) {
   if(projects.some(p=>p.id===key)&&!publicIds.has(key))continue;

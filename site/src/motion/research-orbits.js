@@ -13,7 +13,7 @@ function mountResearchOrbits(){
   const {orbits,dots}=researchOrbitScene(t,rx,ry);
   for(const o of orbits){ctx.beginPath();o.points.forEach((p,i)=>{const q=warp(p);i?ctx.lineTo(q.x,q.y):ctx.moveTo(q.x,q.y);});ctx.strokeStyle=o.color;ctx.globalAlpha=.35;ctx.lineWidth=.9;ctx.stroke();}
   for(const p of dots){const q=warp(p);ctx.beginPath();ctx.arc(q.x,q.y,p.radius,0,Math.PI*2);ctx.fillStyle=p.color;ctx.globalAlpha=p.alpha;ctx.fill();}
-  ctx.globalAlpha=1;ctx.beginPath();ctx.arc(450,200,5,0,Math.PI*2);ctx.fillStyle='#435C7A';ctx.fill();root.dataset.ready='true';
+  ctx.globalAlpha=1;ctx.shadowColor='rgba(100,140,184,.85)';ctx.shadowBlur=32*scale;ctx.beginPath();ctx.arc(450,200,8,0,Math.PI*2);ctx.fillStyle='#435C7A';ctx.fill();ctx.shadowColor='rgba(100,140,184,.75)';ctx.shadowBlur=14*scale;ctx.fill();ctx.shadowBlur=0;ctx.shadowColor='transparent';root.dataset.ready='true';
  }
  const active=()=>!disposed&&visible&&!document.hidden&&!paused;
  function sync(){if(active()&&!raf)raf=requestAnimationFrame(frame);}

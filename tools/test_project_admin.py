@@ -69,4 +69,21 @@ class ProjectAdminTest(unittest.TestCase):
         self.assertEqual(self.request('/api/admin/projects','PUT',{'projects':state['projects'],'revision':state['revision']})[0],200)
         after={p['id'] for p in self.request('/api/projects')[1]};self.assertEqual(after-before,{selected['id']})
 
+    def test_new_graphics_and_korean_title_roundtrip(self):
+        self.login()
+        for graphic_type in ['confidence-signals','behavioral-landscape','investment-trust','divergent-pathways','personalized-intelligence']:
+            state=self.request('/api/admin/projects')[1]
+            state['projects'][0].update(titleKo='테스트 한국어 제목',graphicType=graphic_type,status='ongoing',researchFocus='선호와 개인화 연구',potentialVariablesNote='잠재 변인',potentialUserCharacteristics=['Personality'],potentialCompanionAttributes=['Communication Style'],potentialPersonalizationBehaviors=['Preference Profiles'])
+            self.assertEqual(self.request('/api/admin/projects','PUT',state)[0],200)
+            saved=self.request('/api/admin/projects')[1]['projects'][0]
+            self.assertEqual(saved['titleKo'],'테스트 한국어 제목')
+            self.assertEqual(saved['graphicType'],graphic_type)
+            self.assertEqual(saved['researchFocus'],'선호와 개인화 연구')
+            self.assertEqual(saved['potentialUserCharacteristics'],['Personality'])
+            self.assertEqual(saved['potentialCompanionAttributes'],['Communication Style'])
+            self.assertEqual(saved['potentialPersonalizationBehaviors'],['Preference Profiles'])
+        state=self.request('/api/admin/projects')[1]
+        state['projects'][0]['titleKo']='x'*241
+        self.assertEqual(self.request('/api/admin/projects','PUT',state)[0],400)
+
 if __name__=='__main__':unittest.main()

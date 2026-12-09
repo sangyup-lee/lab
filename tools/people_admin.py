@@ -26,7 +26,7 @@ def validate_members(items,research_ids,project_ids,publication_ids,dist):
         for key,limit in [('name',240),('nameKo',240),('initials',30),('position',300),('affiliation',1000),('bio',30000),('email',300),('profileUrl',3000),('website',3000),('scholar',3000),('orcid',3000),('degree',500),('period',500),('currentAffiliation',1000)]:
             value=p.get(key,'')
             if not isinstance(value,str) or len(value)>limit or key=='name' and not value.strip():raise ValueError('Invalid '+key)
-        if p.get('category') not in ['pi','doctoral','masters','assistant','other','collaborator','alumni']:raise ValueError('Invalid member category.')
+        if p.get('category') not in ['pi','doctoral','masters','digital-analytics','assistant','other','collaborator','alumni']:raise ValueError('Invalid member category.')
         if p.get('visibility','draft') not in ['published','private','draft','archived']:raise ValueError('Invalid visibility.')
         if not isinstance(p.get('publicConsent',False),bool):raise ValueError('Invalid public approval.')
         for flag in ['deleted','demo']:

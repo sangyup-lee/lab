@@ -41,7 +41,7 @@ def validate(data):
             raise ValueError('Project IDs must be unique project- slugs.')
         ids.add(project_id)
         if p.get('slug') != project_id: raise ValueError('Slug must match the project ID.')
-        for field, limit in [('title',240), ('summary',3000), ('question',10000), ('approach',10000), ('cardLabel',240), ('overview',20000), ('methods',10000), ('contributions',20000), ('findings',20000), ('funding',5000)]:
+        for field, limit in [('title',240), ('titleKo',240), ('researchFocus',20000), ('potentialVariablesNote',3000), ('summary',3000), ('question',10000), ('approach',10000), ('cardLabel',240), ('overview',20000), ('methods',10000), ('contributions',20000), ('findings',20000), ('funding',5000)]:
             value = p.get(field, '')
             if not isinstance(value,str) or len(value)>limit or field in ['title','summary'] and not value.strip(): raise ValueError('Invalid '+field)
         if p.get('visibility') not in ['published','private','draft','archived']: raise ValueError('Invalid visibility.')
@@ -52,7 +52,7 @@ def validate(data):
         for field in ['humans','ai','society']:
             value=scores.get(field)
             if value is not None and (isinstance(value,bool) or not isinstance(value,(int,float)) or not 0<=value<=100): raise ValueError('Relevance must be blank or 0–100.')
-        for field in ['keywords','relatedProjectIds','areaIds','researchAreaIds','researchQuestions','researchers','relatedPublicationIds']:
+        for field in ['keywords','relatedProjectIds','areaIds','researchAreaIds','researchQuestions','researchers','relatedPublicationIds','potentialUserCharacteristics','potentialCompanionAttributes','potentialPersonalizationBehaviors']:
             values=p.get(field,[])
             if not isinstance(values,list) or len(values)>100 or any(not isinstance(v,str) or len(v)>(3000 if field=='researchQuestions' else 240) for v in values): raise ValueError('Invalid '+field)
         if any(v not in ['ai','css'] for v in p.get('areaIds',[])): raise ValueError('Invalid research area.')
@@ -66,7 +66,7 @@ def validate(data):
             if not isinstance(tool,dict) or not isinstance(tool.get('label',''),str) or len(tool.get('label',''))>240 or not isinstance(tool.get('url'),str):raise ValueError('Invalid research tool link.')
             parsed_tool=urlsplit(tool['url'])
             if parsed_tool.scheme!='https' or not parsed_tool.hostname or parsed_tool.username or parsed_tool.password:raise ValueError('Research tools require HTTPS links.')
-        graphic_types=['particle-fields','orbital-systems','behavioral-trajectories','dynamic-networks','organic-waves','information-flows','sound-patterns','market-dynamics']
+        graphic_types=['particle-fields','orbital-systems','behavioral-trajectories','dynamic-networks','organic-waves','information-flows','sound-patterns','market-dynamics','confidence-signals','behavioral-landscape','investment-trust','divergent-pathways','personalized-intelligence']
         if p.get('graphicType') is not None and p['graphicType'] not in graphic_types:raise ValueError('Unknown graphic type.')
         if p.get('projectMedia','graphic') not in ['graphic','image']:raise ValueError('Invalid project media choice.')
         if 'graphicColors' in p and (not isinstance(p['graphicColors'],list) or not 1<=len(p['graphicColors'])<=6 or any(not isinstance(c,str) or not re.fullmatch(r'#[a-fA-F0-9]{6}',c) for c in p['graphicColors'])):raise ValueError('Graphic colors must be HEX colors.')

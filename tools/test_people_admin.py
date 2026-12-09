@@ -27,6 +27,12 @@ class PeopleAdminTest(ProjectAdminTest):
         self.assertEqual(self.request('/api/admin/people','PUT',{'members':state['members'],'revision':state['revision']})[0],200)
         self.assertEqual(len(self.request('/api/people')[1]),1)
         self.assertEqual(json.loads(self.record_file.read_text(encoding='utf-8'))['news'],[{'id':'preserved'}])
+    def test_digital_analytics_bilingual_member_roundtrip(self):
+        self.login();state=self.request('/api/admin/people')[1]
+        member={**state['members'][0],'category':'digital-analytics','name':'Jiyeon Choi','nameKo':'최지연','interests':['Natural Language Processing','Recommender system']}
+        self.assertEqual(self.request('/api/admin/people','PUT',{'members':[member],'revision':state['revision']})[0],200)
+        saved=self.request('/api/people')[1][0]
+        self.assertEqual(saved['category'],'digital-analytics');self.assertEqual(saved['nameKo'],'최지연');self.assertEqual(saved['interests'],member['interests'])
     def test_member_rejects_demo_unsafe_links_and_unregistered_relations(self):
         self.login();state=self.request('/api/admin/people')[1]
         for field,value in [('demo',True),('website','javascript:alert(1)'),('researchAreaIds',['missing']),('projectIds',['missing']),('publicationIds',['missing']),('photo','https://example.com/fake.png'),('color','<unsafe>')]:
