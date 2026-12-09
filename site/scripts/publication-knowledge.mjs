@@ -24,5 +24,29 @@ export function knowledgeOrbitNode(project,r,h,a,t){
  return {...orbitPoint(0),orbitPoint};
 }
 export function knowledgeVisual(t,axisMotion=false,view){const project=axisMotion?(x,y,z,t)=>knowledgeAxisProject(x,y,z,t,view):knowledgeProject;return Array.from({length:16},(_,k)=>{const h=k*13.8+4*Math.sin(t*.00045+k*.3),r=115+34*Math.sin(k*.22);return {color:knowledgeColors[k%3],outline:Array.from({length:181},(_,i)=>{const a=i/180*Math.PI*2;return project(r*1.9*Math.cos(a),h,r*.68*Math.sin(a),t);}),nodes:Array.from({length:40},(_,j)=>{const a=knowledgeOrbitAngle(t,k,j);return {...knowledgeOrbitNode(project,r,h,a,t),radius:.7+2.6*Math.sin(j*1.71+k)**6,alpha:.35+.45*Math.sin(j*.7)**2};})};});}
-export function knowledgeTimeline(items,t,axisMotion=false,view){const project=axisMotion?(x,y,z,t)=>knowledgeAxisProject(x,y,z,t,view):knowledgeProject;const groups=publicationYears(items).filter(([year])=>year!=='Undated').reverse(),n=groups.length;return groups.map(([year,papers],k)=>{const h=n===1?105:30+k*175/(n-1),r=125+18*Math.sin(k*.5),color='#435C7A';return {year,color,label:project(r*1.9+28,h,0,t),outline:Array.from({length:181},(_,i)=>{const a=i/180*Math.PI*2;return project(r*1.9*Math.cos(a),h,r*.68*Math.sin(a),t);}),nodes:papers.map((paper,j)=>{const a=knowledgeOrbitAngle(t,k,j,paper.id||''),domains=pubDomains(paper);return {...knowledgeOrbitNode(project,r,h,a,t),radius:4,alpha:.85,color:domains.length?knowledgeColors[['humans','ai','society'].indexOf(domains[0])]:color,paper};})};});}
+// Timeline color accents are decorative unless an actual H–A–S tag is recorded.
+export const knowledgeStrataColors=[...knowledgeColors,'#435C7A'];
+export function knowledgeIdentity(value){let seed=2166136261;for(const c of String(value)){seed^=c.charCodeAt(0);seed=Math.imul(seed,16777619);}return seed>>>0;}
+export function knowledgeStrataProject(x,y,z,t,view={},axisMotion=true){
+ const yaw=.28+(axisMotion?.55*Math.sin(t*.000055):0)+(view?.yaw||0),pitch=(axisMotion?.09*Math.sin(t*.00013):0)+(view?.pitch||0),roll=axisMotion?.055*Math.sin(t*.00009):0;
+ const xx=x*Math.cos(yaw)+z*Math.sin(yaw),zz=-x*Math.sin(yaw)+z*Math.cos(yaw);
+ const yy=y*Math.cos(pitch)-zz*Math.sin(pitch),depth=y*Math.sin(pitch)+zz*Math.cos(pitch);
+ const px=xx*Math.cos(roll)-yy*Math.sin(roll),py=xx*Math.sin(roll)+yy*Math.cos(roll),scale=950/(950-depth),fit=1/(1+.55*Math.abs(Math.sin(view?.pitch||0)));
+ return {x:435+px*scale*fit,y:175+(-py*scale+depth*.34)*.7*fit,depth,scale:scale*fit};
+}
+export function knowledgeTimeline(items,t,axisMotion=false,view){
+ const groups=publicationYears(items).filter(([year])=>year!=='Undated').reverse(),n=groups.length;
+ return groups.map(([year,papers],k)=>{
+  const seed=knowledgeIdentity(year),phase=(seed%1000)/1000*Math.PI*2,h=n===1?0:-85+k*170/(n-1),clock=axisMotion?t:0;
+  const cx=12*Math.sin(phase+clock*.00009),cz=8*Math.cos(phase+clock*.00007),rx=230+12*Math.sin(phase),rz=88+7*Math.cos(phase),tilt=.028*Math.sin(phase+clock*.00008),color=knowledgeStrataColors[seed%4];
+  const point=a=>{const x=rx*Math.cos(a),z=rz*Math.sin(a),y=h+z*tilt+x*.018*Math.cos(phase);return knowledgeStrataProject(cx+x,y,cz+z,clock,view,axisMotion);};
+  const outline=Array.from({length:181},(_,i)=>point(i/180*Math.PI*2));
+  const anchor=outline.reduce((right,p)=>p.x>right.x?p:right,outline[0]);
+  return {year,color,label:{x:755,y:175-h},anchor,outline,nodes:papers.map((paper,j)=>{
+   const identity=knowledgeIdentity(paper.id||paper.title||''),a=knowledgeOrbitAngle(clock,Number(year),0,paper.id||paper.title||'')+(identity%10000)/10000*Math.PI*2,domains=pubDomains(paper),baseRadius=3.8+.85*(identity%101)/100;
+   const orbitPoint=delta=>{const p=point(a+delta),depth=Math.max(0,Math.min(1,(p.depth+300)/600));return {...p,radius:baseRadius*p.scale,alpha:.58+.34*depth};};
+   return {...orbitPoint(0),orbitPoint,color:domains.length?knowledgeColors[['humans','ai','society'].indexOf(domains[0])]:knowledgeStrataColors[identity%4],decorativeColor:!domains.length,paper};
+  })};
+ });
+}
 import {publicationYears,pubDomains} from './publication-content.mjs';

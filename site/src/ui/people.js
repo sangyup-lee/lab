@@ -12,11 +12,19 @@ function mountPeople(){
  let alive=true,time=0,last=0,frame=0,visible=false,paused=false,mode='visual',fadeTimer=0,selectedId='',hoverId='',scene={centers:[],links:[]},refreshing=false;
  const canvas=stage?.querySelector('canvas'),ctx=canvas?.getContext('2d'),tip=root?.querySelector('.people-tooltip'),images=new Map();
  const linkFade={alphas:new Map(),time:null};
+ let portraitObserver=null;const portraitVisibility=new Map();
+ function syncPortraits(){for(const [el,visible] of portraitVisibility)el.dataset.portraitMotion=String(visible&&!document.hidden&&!reduced.matches);}
+ function observePortraits(){
+  portraitObserver?.disconnect();portraitVisibility.clear();const portraits=[...(root?.querySelectorAll('.people-portrait,.people-pi-portrait')||[])];if(!portraits.length)return;
+  portraitObserver=new IntersectionObserver(entries=>{for(const entry of entries)portraitVisibility.set(entry.target,entry.isIntersecting);syncPortraits();},{threshold:.02});
+  for(const el of portraits){el.dataset.portraitMotion='false';portraitObserver.observe(el);}
+ }
+
  let mx=450,my=190,tx=450,ty=190,force=0,target=0;
  const members=()=>{const actual=publicPeople(livePeople);return [...actual,...(actual.some(p=>p.category!=='pi')?[]:peoplePreviewSamples)];};
  const e=pubEscape;
  function updatePages(){for(const key of Object.keys(pages))if(key.startsWith('person-'))delete pages[key];for(const p of members())pages['person-'+p.id]=renderMemberProfile(p,researchData,peopleProjects,peoplePublications);}
- function renderSections(){if(sections)sections.innerHTML=renderPeopleSections(members(),researchData,peopleProjects,peoplePublications);const profile=root?.dataset.memberProfile;if(profile){const p=members().find(p=>p.id===profile);root.innerHTML=p?renderMemberProfile(p,researchData,peopleProjects,peoplePublications).main.replace(/^<div[^>]*>|<\/div>$/g,''):'<section class="wrap people-section"><h1>Profile unavailable</h1><a href="#/people">Back to People</a></section>';}}
+ function renderSections(){if(sections)sections.innerHTML=renderPeopleSections(members(),researchData,peopleProjects,peoplePublications);const profile=root?.dataset.memberProfile;if(profile){const p=members().find(p=>p.id===profile);root.innerHTML=p?renderMemberProfile(p,researchData,peopleProjects,peoplePublications).main.replace(/^<div[^>]*>|<\/div>$/g,''):'<section class="wrap people-section"><h1>Profile unavailable</h1><a href="#/people">Back to People</a></section>';}observePortraits();}
  function updateSelection(){if(!root)return;root.querySelectorAll('[data-person]').forEach(card=>card.dataset.selected=String(card.dataset.person===selectedId));root.querySelectorAll('[data-community-select]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.communitySelect===selectedId)));const status=root.querySelector('.people-selection'),p=members().find(p=>p.id===selectedId);if(status)status.innerHTML=p?`${p.demo?'Demo member · ':''}${e(peopleName(p))}${p.position?' · '+e(p.position):''} · <a href="#/person-${e(p.id)}">View Profile</a>`:'';}
  function memberButtons(){const slot=root?.querySelector('.people-node-buttons');if(slot)slot.innerHTML=members().map(p=>`<button type="button" data-community-select="${e(p.id)}" aria-pressed="${p.id===selectedId}">${e(peopleName(p))}${p.demo?' (Demo)':''}</button>`).join('');}
  function draw(){if(!ctx)return;const width=stage.clientWidth||900,dpr=Math.min(devicePixelRatio||1,2),height=width*380/900;if(canvas.width!==Math.round(width*dpr)||canvas.height!==Math.round(height*dpr)){canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);}ctx.setTransform(canvas.width/900,0,0,canvas.height/380,0,0);ctx.clearRect(0,0,900,380);
@@ -45,7 +53,7 @@ function mountPeople(){
  on(canvas,'pointerleave',()=>{target=0;hoverId='';tip.hidden=true;if(paused||reduced.matches)draw();});on(canvas,'click',event=>{const a=hit(event);if(a)select(a.member.id,true);});
  on(root,'click',event=>{const button=event.target.closest('button');if(!button)return;if(button.dataset.peopleMode)setMode(button.dataset.peopleMode);if(button.dataset.communitySelect)select(button.dataset.communitySelect,true);if(button.dataset.communityLocate){setMode('community');select(button.dataset.communityLocate);root.querySelector('.people-community')?.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'start'});}if(button.hasAttribute('data-people-clear'))select('');if(button.hasAttribute('data-people-reset')){time=0;linkFade.alphas.clear();linkFade.time=null;force=target=0;hoverId='';tip.hidden=true;select('');}if(button.hasAttribute('data-people-pause')){paused=!paused;button.textContent=paused?'Play motion':'Pause motion';button.setAttribute('aria-pressed',String(paused));schedule();}});
  on(root,'pointerover',event=>{const card=event.target.closest('[data-person]');if(card){hoverId=card.dataset.person;draw();}});on(root,'pointerout',event=>{const card=event.target.closest('[data-person]');if(card&&!card.contains(event.relatedTarget)){hoverId='';draw();}});on(root,'focusin',event=>{const card=event.target.closest('[data-person]');if(card){hoverId=card.dataset.person;draw();}});on(root,'focusout',()=>{hoverId='';draw();});
- on(document,'visibilitychange',schedule);on(reduced,'change',schedule);
+ on(document,'visibilitychange',()=>{schedule();syncPortraits();});on(reduced,'change',()=>{schedule();syncPortraits();});
  const observer=stage?new IntersectionObserver(records=>{visible=records[0].isIntersecting;schedule();},{threshold:.01}):null;observer?.observe(stage);const resize=stage?new ResizeObserver(draw):null;resize?.observe(stage);
  async function refresh(){if(refreshing||document.hidden)return;refreshing=true;try{
  const results=await Promise.allSettled(['/api/people','/api/projects','/api/publications'].map(url=>fetch(url,{cache:'no-store',signal}).then(async r=>r.ok?await r.json():null)));
@@ -57,5 +65,5 @@ function mountPeople(){
  }catch(error){if(error.name!=='AbortError'&&root)root.dataset.source='built-snapshot';}finally{refreshing=false;}}
 
  updatePages();renderSections();memberButtons();memberRelations(livePeople);on(window,'focus',refresh);const timer=setInterval(refresh,15000);refresh();
- disposePeople=()=>{alive=false;abort.abort();cancelAnimationFrame(frame);clearTimeout(fadeTimer);clearInterval(timer);observer?.disconnect();resize?.disconnect();for(const image of images.values())image.onload=null;};
+ disposePeople=()=>{alive=false;abort.abort();cancelAnimationFrame(frame);clearTimeout(fadeTimer);clearInterval(timer);observer?.disconnect();portraitObserver?.disconnect();for(const el of portraitVisibility.keys())el.dataset.portraitMotion='false';portraitVisibility.clear();resize?.disconnect();for(const image of images.values())image.onload=null;};
 }

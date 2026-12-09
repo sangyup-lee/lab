@@ -1,0 +1,1290 @@
+{
+  "profileUrl": "https://scholar.google.com/citations?hl=en&user=OPggJiwAAAAJ&view_op=list_works&sortby=pubdate",
+  "retrievedAt": "2026-12-09",
+  "listedCount": 57,
+  "includedCount": 51,
+  "included": [
+    {
+      "id": "pub-scholar-2vqyfgb8itec",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:2VqYfGB8ITEC",
+      "sourceFields": {
+        "Authors": "Na Yeon Lee, Whan Choi, GwangGyu Park, Sang Yup Lee",
+        "Publication date": "2026/6/17",
+        "Journal": "Journalism",
+        "Pages": "14648849261460935",
+        "Publisher": "SAGE Publications"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from sagepub.com",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/14648849261460935"
+        },
+        {
+          "text": "Full View",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/14648849261460935"
+        },
+        {
+          "text": "The erosion of the gatekeeping function of photojournalists in the digital age",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/14648849261460935"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar--5tno0g5mfcc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:_5tno0g5mFcC",
+      "sourceFields": {
+        "Authors": "Moo-Kwon Chung, Hyo-Sang Lim, Sang Yup Lee, Hyo Seok Baek, Jinhee Lee, Kyoung Joung Lee, Taeksoo Shin, Min-Hyuk Kim, Sangwon Hwang, Erdenebayar Urtnasan, Ji Young Park, Dan Hee Kwon, Jin-kyung Lee",
+        "Publication date": "2026/5/15",
+        "Journal": "JMIR AI",
+        "Volume": "5",
+        "Issue": "1",
+        "Pages": "e69494",
+        "Publisher": "JMIR Publications Inc., Toronto, Canada"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from jmir.org",
+          "url": "https://ai.jmir.org/2026/1/e69494/"
+        },
+        {
+          "text": "Using Digital Phenotyping for Depression Screening in Community-Dwelling Older Adults: Bayesian Multilevel Hurdle Model Machine Learning Approach",
+          "url": "https://ai.jmir.org/2026/1/e69494/"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-duoou5lo8osc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:DUooU5lO8OsC",
+      "sourceFields": {
+        "Authors": "Moo-Kwon Chung, Sang Yup Lee, Taeksoo Shin, Ji Young Park, Sangwon Hwang, Min-Hyuk Kim, Jinhee Lee, Kyoung-Joung Lee, Hyo-Sang Lim, Erdenebayar Urtnasan, YeonSu Jung, Dan-Kyung Kim, Eunji Shin, Jin-kyung Lee",
+        "Publication date": "2025/12",
+        "Journal": "BMC Public Health",
+        "Volume": "25",
+        "Issue": "1",
+        "Pages": "1-14",
+        "Publisher": "BioMed Central"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from springer.com",
+          "url": "https://link.springer.com/article/10.1186/s12889-025-23337-4"
+        },
+        {
+          "text": "Full View",
+          "url": "https://link.springer.com/content/pdf/10.1186/s12889-025-23337-4.pdf"
+        },
+        {
+          "text": "BERT and BERTopic for screening clinical depression on open-ended text messages collected through a mobile application from older adults",
+          "url": "https://link.springer.com/article/10.1186/s12889-025-23337-4"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-6zxmroh8buwc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:6ZxmRoH8BuwC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Min Yeob Kim, Pil Kyu Choi",
+        "Publication date": "2025/6/23",
+        "Journal": "Journal of Media Economics",
+        "Pages": "1-17",
+        "Publisher": "Routledge"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/08997764.2025.2518939"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/08997764.2025.2518939"
+        },
+        {
+          "text": "How does violence in a webcomic relate to user ratings of the webcomic and perceptions of violence in the webcomic?",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/08997764.2025.2518939"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-snmaifbj-lkc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:sNmaIFBj_lkC",
+      "sourceFields": {
+        "Authors": "이상엽",
+        "Publication date": "2024/12"
+      },
+      "observedLinks": [],
+      "type": "Book",
+      "supplementalSource": "https://m.yes24.com/goods/detail/140205074",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-umqufdrvdiic",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:umqufdRvDiIC",
+      "sourceFields": {
+        "Authors": "황상원， 박지영， 이상엽， 정무권， 정연수， 김단경， 이진경",
+        "Publication date": "2024/11/19",
+        "Journal": "보건사회연구",
+        "Volume": "44",
+        "Issue": "4",
+        "Pages": "174-199",
+        "Publisher": "한국보건사회연구원"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from kihasa.re.kr",
+          "url": "https://www.kihasa.re.kr/hswr/v.44/4/174/%EB%8F%84%EB%86%8D%EB%B3%B5%ED%95%A9%EC%A7%80%EC%97%AD+%EC%A4%91%EB%85%B8%EB%85%84%EC%B8%B5%EC%9D%98+%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4%EC%97%90+%EA%B4%80%ED%95%9C+%ED%85%8D%EC%8A%A4%ED%8A%B8+%EB%A7%88%EC%9D%B4%EB%8B%9D+%EB%B6%84%EC%84%9D+%EB%86%8D%EC%97%85+%EC%A2%85%EC%82%AC+%EC%97%AC%EB%B6%80%EB%A5%BC+%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C?latest"
+        },
+        {
+          "text": "도농복합지역 중노년층의 스트레스에 관한 텍스트 마이닝 분석: 농업 종사 여부를 중심으로",
+          "url": "https://www.kihasa.re.kr/hswr/v.44/4/174/%EB%8F%84%EB%86%8D%EB%B3%B5%ED%95%A9%EC%A7%80%EC%97%AD+%EC%A4%91%EB%85%B8%EB%85%84%EC%B8%B5%EC%9D%98+%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4%EC%97%90+%EA%B4%80%ED%95%9C+%ED%85%8D%EC%8A%A4%ED%8A%B8+%EB%A7%88%EC%9D%B4%EB%8B%9D+%EB%B6%84%EC%84%9D+%EB%86%8D%EC%97%85+%EC%A2%85%EC%82%AC+%EC%97%AC%EB%B6%80%EB%A5%BC+%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C?latest"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-4hfrxpcac9ac",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:4hFrxpcac9AC",
+      "sourceFields": {
+        "Authors": "EunSeo Yoo, Junlin Lee, YeonJoo Shin, Ho Seung Kang, Sang Yup Lee",
+        "Publication date": "2024/9",
+        "Journal": "지능정보연구",
+        "Volume": "30",
+        "Issue": "3",
+        "Pages": "99-113"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from jiisonline.org",
+          "url": "https://www.jiisonline.org/files/DLA/20240930035653_06.%EB%A5%98%EC%9D%80%EC%84%9C(%EC%B5%9C%EC%A2%85).pdf"
+        },
+        {
+          "text": "Examining the impacts of a movie trailer on box office performance with multi-modal deep learning approaches",
+          "url": "https://www.jiisonline.org/files/DLA/20240930035653_06.%EB%A5%98%EC%9D%80%EC%84%9C(%EC%B5%9C%EC%A2%85).pdf"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-a9-t7vocch8c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:a9-T7VOCCH8C",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Sung-Hyu Chon, Sungwon Jung",
+        "Publication date": "2024/9",
+        "Journal": "지능정보연구",
+        "Volume": "30",
+        "Issue": "3",
+        "Pages": "43-60"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11936010"
+        },
+        {
+          "text": "Analyzing the roles of a song's auditory and lyrical features in predicting its success and user ratings with Transformer-based algorithms and statistical analysis approaches",
+          "url": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11936010"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-htefbtge9r8c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:HtEfBTGE9r8C",
+      "sourceFields": {
+        "Authors": "Go Eun Choi, Miran Pyun, So-Hee Yoon, Yeongchae Kim, Hyejin Shin, Sang Yup Lee",
+        "Publication date": "2024/7",
+        "Journal": "Frontiers in Psychiatry",
+        "Volume": "15",
+        "Pages": "1364930",
+        "Publisher": "Frontiers"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from frontiersin.org",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1364930/full"
+        },
+        {
+          "text": "Exploring the relationship between YouTube video characteristics and a viewer's mental health traits among young adults",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1364930/full"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-lo7wyvugifcc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:LO7wyVUgiFcC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Min Yeob Kim, Pil Kyu Choi",
+        "Publication date": "2024/3/2",
+        "Journal": "Journal of Broadcasting & Electronic Media",
+        "Pages": "1-22",
+        "Publisher": "Routledge"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/08838151.2024.2322709"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/08838151.2024.2322709"
+        },
+        {
+          "text": "Examining the Relationship Between the Violence in a Webcomic Episode and Violence in readers’ Comments with Computational Approaches",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/08838151.2024.2322709"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-9pm33mqn1ygc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:9pM33mqn1YgC",
+      "sourceFields": {
+        "Authors": "Je Hoon Chae, Sang Yup Lee, Hyunjin Song",
+        "Publication date": "2024/2",
+        "Journal": "Political Psychology",
+        "Volume": "45",
+        "Issue": "1",
+        "Pages": "69-89"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from wiley.com",
+          "url": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/pops.12914"
+        },
+        {
+          "text": "Perceiving as biased but nevertheless persuaded? Effects of fact–checking news delivered by partisan media",
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/pops.12914"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-xvxmoldsr5gc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:XvxMoLDsR5gC",
+      "sourceFields": {
+        "Authors": "Jae Hoon Ha, Joo Won Mun, Sang Yup Lee",
+        "Publication date": "2024",
+        "Journal": "The Transactions of the Korea Information Processing Society",
+        "Volume": "13",
+        "Issue": "10",
+        "Pages": "513-519",
+        "Publisher": "Korea Information Processing Society"
+      },
+      "observedLinks": [
+        {
+          "text": "CoNSIST: Consist of New Methodologies on AASIST for Audio Deepfake Detection",
+          "url": "https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003134488"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-8d8msizdqcsc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:8d8msizDQcsC",
+      "sourceFields": {
+        "Authors": "윤소희， 편미란， 이상엽",
+        "Publication date": "2024/1",
+        "Journal": "한국광고홍보학보",
+        "Volume": "26",
+        "Issue": "1",
+        "Pages": "192-241",
+        "Publisher": "한국광고홍보학회"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11714214"
+        },
+        {
+          "text": "브이로그에 등장하는 소비의 유형이 구매의도에 미치는 영향 : 부러움과 인지된 신뢰성의 매개효과 및 구독자 수의 조절효과를 중심으로",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11714214"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-gtlg2ama23sc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:GtLg2Ama23sC",
+      "sourceFields": {
+        "Authors": "한승혁， 이상엽",
+        "Publication date": "2024/1",
+        "Journal": "한국콘텐츠학회논문지",
+        "Volume": "24",
+        "Issue": "1",
+        "Pages": "106-115"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11700987"
+        },
+        {
+          "text": "플레이어의 위치와 플레이어 간 거리 정보를 이용한 리그 오브 레전드 승패 예측: 딥러닝 알고리즘을 기반으로",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11700987"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-anf4urpfarac",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:anf4URPfarAC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Woori Han, MinHo Ryu",
+        "Publication date": "2023/11",
+        "Journal": "미디어 경제와 문화",
+        "Volume": "21",
+        "Issue": "4",
+        "Pages": "33-61"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11647538"
+        },
+        {
+          "text": "Do Online Data about a TV Episode Predict the Performance of Its Online Video Clips?: With an Emphasis on the Responses of Users to News Articles about the Episode",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11647538"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-4fgpz3ewcpoc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:4fGpz3EwCPoC",
+      "sourceFields": {
+        "Authors": "이상엽",
+        "Publication date": "2023/11"
+      },
+      "observedLinks": [],
+      "type": "Book",
+      "supplementalSource": "https://wikibook.co.kr/text-mining-bible-2/",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-bz8qjsjirt4c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:bz8QjSJIRt4C",
+      "sourceFields": {
+        "Authors": "이상엽",
+        "Publication date": "2023/11"
+      },
+      "observedLinks": [],
+      "type": "Book",
+      "supplementalSource": "https://wikibook.co.kr/text-mining-bible-1/",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar--fm0bhl9eiac",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:_FM0Bhl9EiAC",
+      "sourceFields": {
+        "Authors": "Taedong Lee, Wooyeal Paik, Sangyoung Lim, Sang Yup Lee",
+        "Publication date": "2023/8",
+        "Journal": "The Annals of Regional Science",
+        "Volume": "71",
+        "Issue": "1",
+        "Pages": "205-224",
+        "Publisher": "Springer Berlin Heidelberg"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from springer.com",
+          "url": "https://link.springer.com/article/10.1007/s00168-022-01133-x"
+        },
+        {
+          "text": "Full View",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00168-022-01133-x.pdf"
+        },
+        {
+          "text": "Online citizen petitions related to COVID-19 in South Korean cities: a big data analysis",
+          "url": "https://link.springer.com/article/10.1007/s00168-022-01133-x"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-ri6syotghg4c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:Ri6SYOTghG4C",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2023",
+        "Journal": "Frontiers in Psychiatry",
+        "Volume": "14",
+        "Pages": "1260567",
+        "Publisher": "Frontiers"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from frontiersin.org",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1260567/full"
+        },
+        {
+          "text": "Do media coverage of suicides and search frequency on suicides predict the number of tweets seeking others for a suicide pact?",
+          "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2023.1260567/full"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-yohjeiuphakc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:YohjEiUPhakC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Mi Ran Pyun",
+        "Publication date": "2023",
+        "Journal": "Health communication",
+        "Volume": "38",
+        "Issue": "9",
+        "Pages": "1916–1922",
+        "Publisher": "Routledge"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/10410236.2022.2040171"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/10410236.2022.2040171"
+        },
+        {
+          "text": "Media coverage of senior and celebrity suicides and its effects on copycat suicides among seniors",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/10410236.2022.2040171"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-86pqx7auzd4c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:86PQX7AUzd4C",
+      "sourceFields": {
+        "Authors": "Miran Pyun, Sang Yup Lee",
+        "Publication date": "2023",
+        "Journal": "Asia-pacific Journal of Convergent Research Interchange",
+        "Volume": "9",
+        "Issue": "1",
+        "Pages": "241-252"
+      },
+      "observedLinks": [],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar--axfr9adtf0c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:_axFR9aDTf0C",
+      "sourceFields": {
+        "Authors": "Junwan Seo, Sang Yup Lee",
+        "Publication date": "2022/12",
+        "Journal": "International Journal of Contents",
+        "Volume": "18",
+        "Issue": "4",
+        "Pages": "10-22"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from accesson.kr",
+          "url": "https://accesson.kr/ijcon/assets/pdf/44874/journal-18-4-10.pdf"
+        },
+        {
+          "text": "Examining Knowledge Sharing Behavior on SNS from an Impression Management Perspective",
+          "url": "https://openurl.ebsco.com/contentitem/gcd:162943719?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:162943719&crl=c&jrnl=17386764"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-pvjk1bu6vjqc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:PVjk1bu6vJQC",
+      "sourceFields": {
+        "Authors": "Kyungeun Jang, Sang Yup Lee",
+        "Publication date": "2022/9",
+        "Journal": "International Journal of Contents",
+        "Volume": "18",
+        "Issue": "3",
+        "Pages": "21-33"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11865180"
+        },
+        {
+          "text": "The Roles of Social Competence and Outcome Expectancy in Predicting Communication Activities on Social Networking Sites",
+          "url": "https://openurl.ebsco.com/contentitem/gcd:159427367?sid=ebsco:plink:crawler-gcd&id=ebsco:gcd:159427367&crl=c&jrnl=17386764"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-clcfbgk0d-yc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:ClCfbGk0d_YC",
+      "sourceFields": {
+        "Authors": "Min Ho Ryu, Eunhye Kim, Sang Yup Lee",
+        "Publication date": "2022/4/1",
+        "Journal": "Telecommunications Policy",
+        "Volume": "46",
+        "Issue": "3",
+        "Pages": "102278",
+        "Publisher": "Pergamon"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0308596121001828"
+        },
+        {
+          "text": "How offline retailers adopt O2O: Neighboring star shops and their proximity effect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0308596121001828"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-hcrlmn-gepgc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:hCrLmN-GePgC",
+      "sourceFields": {
+        "Authors": "Na Hyun Kim, Sang Yup Lee",
+        "Publication date": "2022",
+        "Journal": "Information Society and Media",
+        "Volume": "23",
+        "Issue": "1",
+        "Pages": "69 - 105"
+      },
+      "observedLinks": [
+        {
+          "text": "Analyzing Partisan News Coverage of COVID-19 with Machine Learning/Deep Learning Algorithms, Network Analysis, and Topic Modeling Methods",
+          "url": "https://scholar.google.com/scholar?cluster=13718278503662655751&hl=en&oi=scholarr"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-0n-vgjzr574c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:0N-VGjzr574C",
+      "sourceFields": {
+        "Authors": "Jihyang Choi, Sang Yup Lee, Sung Wook Ji",
+        "Publication date": "2021/12",
+        "Journal": "Journalism & Mass Communication Quarterly",
+        "Volume": "98",
+        "Issue": "4",
+        "Pages": "1017-1040",
+        "Publisher": "SAGE Publications"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from sagepub.com",
+          "url": "https://journals.sagepub.com/doi/pdf/10.1177/1077699020959718"
+        },
+        {
+          "text": "Full View",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/1077699020959718"
+        },
+        {
+          "text": "Engagement in emotional news on social media: intensity and type of emotions",
+          "url": "https://journals.sagepub.com/doi/abs/10.1177/1077699020959718"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-fpjr55dyh1ac",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:FPJr55Dyh1AC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2021/1/2",
+        "Journal": "The Social Science Journal",
+        "Volume": "58",
+        "Issue": "1",
+        "Pages": "106-118",
+        "Publisher": "Routledge"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1016/j.soscij.2019.03.003"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1016/j.soscij.2019.03.003"
+        },
+        {
+          "text": "Do effects of copycat suicides vary with the reasons for celebrity suicides reported by the media?",
+          "url": "https://www.tandfonline.com/doi/abs/10.1016/j.soscij.2019.03.003"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-i2xixl-tujoc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:i2xiXl-TujoC",
+      "sourceFields": {
+        "Authors": "편미란， 이상엽",
+        "Publication date": "2020/4",
+        "Journal": "사회융합연구",
+        "Volume": "4",
+        "Pages": "1-8",
+        "Publisher": "대구과학대학교 국방안보연구소"
+      },
+      "observedLinks": [
+        {
+          "text": "A study on the relationship between search engine results and suicide rates: Comparing Naver and Google",
+          "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10751565"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar--fonjvnnhkoc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:-FonjvnnhkoC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Hana Kim",
+        "Publication date": "2020",
+        "Journal": "Psychiatry Research",
+        "Publisher": "Elsevier"
+      },
+      "observedLinks": [
+        {
+          "text": "Relationship between media coverage of depression-related crimes and the number of people who visit a psychiatrist for depression",
+          "url": "https://europepmc.org/article/med/31375281"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-tyavs44e6cuc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:tYavs44e6CUC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2019/7/29",
+        "Journal": "Health communication",
+        "Volume": "34",
+        "Issue": "9",
+        "Pages": "1021-1031",
+        "Publisher": "Routledge"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/10410236.2018.1452093"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/10410236.2018.1452093"
+        },
+        {
+          "text": "The effect of media coverage of celebrities with panic disorder on the health behaviors of the public",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/10410236.2018.1452093"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-e-rmsamdkqqc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:e_rmSamDkqQC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2019/7",
+        "Journal": "PLoS ONE",
+        "Volume": "14",
+        "Issue": "7"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from plos.org",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0219389"
+        },
+        {
+          "text": "Document vectorization method using network information of words",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0219389"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-wzbguue-350c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:WZBGuue-350C",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Min Ho Ryu",
+        "Publication date": "2019/7",
+        "Journal": "Telematics and Informatics",
+        "Publisher": "Elsevier"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585319300784"
+        },
+        {
+          "text": "Exploring characteristics of online news comments and commenters with machine learning approaches",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585319300784"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-onzyr7d5mn4c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:oNZyr7d5Mn4C",
+      "sourceFields": {
+        "Authors": "Searom Lee, Sang Yup Lee, Min Ho Rye",
+        "Publication date": "2019/7",
+        "Journal": "Telecommunications Policy",
+        "Publisher": "Elsevier"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0308596118303240"
+        },
+        {
+          "text": "How much are sellers willing to pay for the features offered by their e-commerce platform?",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0308596118303240"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-k8z6l05lty4c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:k8Z6L05lTy4C",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2019/3",
+        "Journal": "Journal of Broadcasting & Electronic Media",
+        "Volume": "63",
+        "Issue": "1",
+        "Pages": "130-143",
+        "Publisher": "Taylor & Francis"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/08838151.2019.1570200"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/08838151.2019.1570200"
+        },
+        {
+          "text": "Media Coverage of Adolescent and Celebrity Suicides and Imitation Suicides among Adolescents",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/08838151.2019.1570200"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-li9qrysndtsc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:LI9QrySNdTsC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Kyungeun Jang",
+        "Publication date": "2019/3",
+        "Journal": "Media Psychology",
+        "Publisher": "Taylor & Francis"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from tandfonline.com",
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/15213269.2019.1580588"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.tandfonline.com/doi/full/10.1080/15213269.2019.1580588"
+        },
+        {
+          "text": "Antecedents of impression management motivations on social network sites and their link to social anxiety",
+          "url": "https://www.tandfonline.com/doi/abs/10.1080/15213269.2019.1580588"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-vaxvl8fpj5cc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:VaXvl8Fpj5cC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2019/2",
+        "Journal": "Journal of Media Economics & Culture (미디어 경제와 문화)",
+        "Volume": "17",
+        "Issue": "1",
+        "Pages": "7-45",
+        "Publisher": "SBS"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE08007254"
+        },
+        {
+          "text": "Examining factors that influence the success of online games",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE08007254"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-spbeaw3--b0c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:SpbeaW3--B0C",
+      "sourceFields": {
+        "Authors": "박현우， 이유상， 이상엽， 이승연， 홍경수， 권준수",
+        "Publication date": "2019",
+        "Journal": "대한조현병학회지",
+        "Volume": "22",
+        "Issue": "2",
+        "Pages": "34-41",
+        "Publisher": "대한조현병학회"
+      },
+      "observedLinks": [
+        {
+          "text": "조현병 환자의 범죄에 대한 대중의 관심과 조현병 환자의 정신의료서비스 이용과의 상관관계",
+          "url": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE09407164"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-lmc2jwpftjgc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:lmc2jWPfTJgC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2019/1",
+        "Journal": "Psychiatry research",
+        "Volume": "271",
+        "Pages": "598-603",
+        "Publisher": "Elsevier"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0165178118310758"
+        },
+        {
+          "text": "Media coverage of celebrity suicide caused by depression and increase in the number of people who seek depression treatment",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0165178118310758"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-mlfjn-ku85mc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:MLfJN-KU85MC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2018/9",
+        "Journal": "Information Research: An International Electronic Journal",
+        "Volume": "23",
+        "Issue": "3"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from ed.gov",
+          "url": "https://files.eric.ed.gov/fulltext/EJ1196293.pdf"
+        },
+        {
+          "text": "Effects of Relational Characteristics of an Answerer on Perceived Credibility of Informational Posts on Social Networking Sites: The Case of Facebook",
+          "url": "https://eric.ed.gov/?id=EJ1196293"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-kz9gba2ns4gc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:kz9GbA2Ns4gC",
+      "sourceFields": {
+        "Authors": "권예지， 나은영， 이상엽",
+        "Publication date": "2018/7",
+        "Journal": "헬스커뮤니케이션연구",
+        "Volume": "17",
+        "Pages": "1-46",
+        "Publisher": "한국헬스커뮤니케이션학회"
+      },
+      "observedLinks": [
+        {
+          "text": "플랫폼에 따른 건강정보추구 행동의 영향요인과 결과",
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010026706523"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-g3aelnc5-aqc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:g3aElNc5_aQC",
+      "sourceFields": {
+        "Authors": "SY Lee, Y Kwon",
+        "Publication date": "2018/6/30",
+        "Journal": "Public health",
+        "Volume": "159",
+        "Pages": "21-26",
+        "Publisher": "WB Saunders"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0033350618300878"
+        },
+        {
+          "text": "Twitter as a place where people meet to make suicide pacts",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0033350618300878"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-kubvn5osdkgc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:KUbvn5osdkgC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Keeheon Lee",
+        "Publication date": "2018/4/1",
+        "Journal": "Technological Forecasting and Social Change",
+        "Volume": "129",
+        "Pages": "154-163",
+        "Publisher": "North-Holland"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S004016251730207X"
+        },
+        {
+          "text": "Factors that influence an individual's intention to adopt a wearable healthcare device: The case of a wearable fitness tracker",
+          "url": "https://www.sciencedirect.com/science/article/pii/S004016251730207X"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-tiz-mc8ilk0c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:TIZ-Mc8IlK0C",
+      "sourceFields": {
+        "Authors": "Steven S Wildman, Sang Yup Lee, Sonya Yan Song",
+        "Publication date": "2017/9/22",
+        "Journal": "Consuption and Branding Value Networks in New Media Markets",
+        "Pages": "125",
+        "Publisher": "Mediaxxi-Formalpress"
+      },
+      "observedLinks": [],
+      "type": "Book Chapter",
+      "supplementalSource": "",
+      "note": "Book chapter; Google Scholar labels its book title as Journal."
+    },
+    {
+      "id": "pub-scholar-gsn89kcja0ac",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:gsN89kCJA0AC",
+      "sourceFields": {
+        "Authors": "백영민， 이상엽， 유경한",
+        "Publication date": "2016/12",
+        "Journal": "사이버커뮤니케이션학보",
+        "Volume": "33",
+        "Issue": "4",
+        "Pages": "5-37"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from kisti.re.kr",
+          "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=ART002178717"
+        },
+        {
+          "text": "위기의 순간인가 기회의 순간인가?: 언론학 교육과정 (curriculum) 개선의 성공을 위한 시론",
+          "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchArticle.do?cn=ART002178717"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-kuk5tvdyjlic",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:kuK5TVdYjLIC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2016",
+        "Journal": "연구방법논총",
+        "Volume": "1",
+        "Issue": "2"
+      },
+      "observedLinks": [
+        {
+          "text": "[PDF] from dbpia.co.kr",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07065045"
+        },
+        {
+          "text": "Introduction to Statistical Inference in Social Network Analysis: Exponential Random Graph Models",
+          "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE07065045"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-w7oemfmy1hyc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:W7OEmFMy1HYC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2015/11/30",
+        "Journal": "Telematics and Informatics",
+        "Volume": "32",
+        "Issue": "4",
+        "Pages": "656-666",
+        "Publisher": "Pergamon"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585315000192"
+        },
+        {
+          "text": "Homophily and social influence among online casual game players",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585315000192"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-z5m8fvwut1cc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:Z5m8FVwuT1cC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2015/4/30",
+        "Journal": "Computers in Human Behavior",
+        "Volume": "45",
+        "Pages": "129-136",
+        "Publisher": "Pergamon"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563214007043"
+        },
+        {
+          "text": "Interpersonal influence on online game choices",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563214007043"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-tyk-4ss8fvuc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:Tyk-4Ss8FVUC",
+      "sourceFields": {
+        "Authors": "Steven S Wildman, Sang Yup Lee",
+        "Publication date": "2015/2/27",
+        "Journal": "Handbook on the economics of the media",
+        "Pages": "53-79",
+        "Publisher": "Edward Elgar Publishing"
+      },
+      "observedLinks": [
+        {
+          "text": "Economics of trade in media products",
+          "url": "https://www.elgaronline.com/downloadpdf/edcollchap/edcoll/9780857938886/9780857938886.00009.pdf"
+        }
+      ],
+      "type": "Book Chapter",
+      "supplementalSource": "",
+      "note": "Book chapter; Google Scholar labels its book title as Journal."
+    },
+    {
+      "id": "pub-scholar-d1gkvwhdpl0c",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:d1gkVwhDpl0C",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2014/5/31",
+        "Journal": "Telematics and Informatics",
+        "Volume": "31",
+        "Issue": "2",
+        "Pages": "308-318",
+        "Publisher": "Pergamon"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585313000348"
+        },
+        {
+          "text": "Examining the factors that influence early adopters’ smartphone adoption: The case of college students",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0736585313000348"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-u-x6o8ysg0sc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:u-x6o8ySG0sC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee",
+        "Publication date": "2014/3/31",
+        "Journal": "Computers in Human Behavior",
+        "Volume": "32",
+        "Pages": "253-260",
+        "Publisher": "Pergamon"
+      },
+      "observedLinks": [
+        {
+          "text": "[HTML] from sciencedirect.com",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563213004512"
+        },
+        {
+          "text": "Full View",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563213004512/pdf?md5=ffd8d81c5b858029dfd48b1391d59830&pid=1-s2.0-S0747563213004512-main.pdf&_valck=1"
+        },
+        {
+          "text": "How do people compare themselves with others on social network sites?: The case of Facebook",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0747563213004512"
+        }
+      ],
+      "type": "Journal Article",
+      "supplementalSource": "",
+      "note": ""
+    },
+    {
+      "id": "pub-scholar-y0pcki6q-dkc",
+      "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:Y0pCki6q_DkC",
+      "sourceFields": {
+        "Authors": "Sang Yup Lee, Steven S Wildman",
+        "Publication date": "2012/7/30",
+        "Book": "Transnational Culture in the Internet Age",
+        "Publisher": "Edward Elgar Publishing"
+      },
+      "observedLinks": [
+        {
+          "text": "Protecting and Promoting National Cultures in a World Where Bits Want to Flow Freely",
+          "url": "https://ideas.repec.org/h/elg/eechap/14339_17.html"
+        }
+      ],
+      "type": "Book Chapter",
+      "supplementalSource": "",
+      "note": ""
+    }
+  ],
+  "excluded": [
+    {
+      "authors": "이상엽",
+      "title": "명사 공동 출현 정보를 이용한 BERTopic 성능 개선 연구",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:kh2fBNsKQNwC",
+      "venue": "한국언론학회 2023 가을철 정기 학술 대회, 2023",
+      "year": "2023",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    },
+    {
+      "authors": "SH Chon, SW Jung, SY Lee",
+      "title": "Relationship between Songs and Listener’s Mental Health Status: Deep learning approaches",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:ruyezt5ZtCIC",
+      "venue": "International Conference on Convergence Content, 2021",
+      "year": "2021",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    },
+    {
+      "authors": "SH Han, HJ Kwon, SY Lee",
+      "title": "Predicting the outcome of a match in League of Legends analyzing game characters’ real-time location coordinates",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:Ug5p-4gJ2f0C",
+      "venue": "Korean Game Society Conference, 2021",
+      "year": "2021",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    },
+    {
+      "authors": "SH Chon, SW Jung, SY Lee",
+      "title": "The effects of a song’s auditory and lyrical characteristics on its success with deep learning approaches",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:XoXfffV-tXoC",
+      "venue": "Korean Media Management Conference, 2021",
+      "year": "2021",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    },
+    {
+      "authors": "S Min, JH Chae, J Lee, SY Lee",
+      "title": "Identifying individuals using topic patterns of Instagram photos",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:HbR8gkJAVGIC",
+      "venue": "7th International Conference on Computational Social Science, 2021",
+      "year": "2021",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    },
+    {
+      "authors": "M Pyun, D Kim, C Lim, E Lee, J Kwon, S Lee",
+      "title": "Examining the Relationship Between Songs and Psychological Characteristics",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:xtoqd-5pKcoC",
+      "venue": "International Conference on Human-Computer Interaction, 105-115, 2020",
+      "year": "2020",
+      "reason": "Conference presentation or conference proceedings, outside requested scope."
+    }
+  ]
+}

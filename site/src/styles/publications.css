@@ -23,7 +23,7 @@
 .publications-page .pub-mode-note{margin:0;font-size:11px;letter-spacing:.025em}
 .publications-page .pub-domains{display:flex;justify-content:center;gap:clamp(36px,7vw,100px);margin:6px 0 8px;font-size:clamp(18px,2vw,25px);font-weight:600;letter-spacing:-.03em}
 .publications-page .pub-domains span:nth-child(1){color:#926B5B}.publications-page .pub-domains span:nth-child(2){color:#648CB8}.publications-page .pub-domains span:nth-child(3){color:#64766A}
-.publications-page .pub-layer-caption{color:#666;text-align:center;font-size:14px;margin:24px 0 0}
+.publications-page .pub-layer-caption{color:#435C7A;text-align:center;font-size:clamp(20px,2.2vw,28px);font-weight:600;line-height:1.35;letter-spacing:-.025em;margin:24px 0 0}
 .publications-page .pub-selected,.publications-page .pub-all,.publications-page .pub-cta{border-top:1px solid #DEDED9;padding-top:48px;padding-bottom:60px}
 .publications-page h2{font-size:clamp(30px,3.6vw,48px);font-weight:600;letter-spacing:-.05em;color:#435C7A;line-height:1.12;margin:12px 0 34px}
 .publications-page .pub-selected-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}

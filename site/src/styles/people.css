@@ -64,5 +64,14 @@
 /* Distinguish the Digital Analytics affiliation without changing the member grid. */
 .people-page [data-people-category="digital-analytics"]{border-top:1px solid #B7C5D1;margin-top:56px;padding-top:28px}
 .people-page [data-people-category="digital-analytics"]>h3{display:flex;align-items:center;gap:12px;font-weight:600;color:#435C7A}
-.people-page [data-people-category="digital-analytics"]>h3::before{content:'';width:24px;height:2px;background:#648CB8;flex:none}
 .people-page [data-people-category="digital-analytics"] .people-position{align-self:flex-start;border-left:2px solid #648CB8;padding-left:9px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#435C7A}
+
+.people-page [data-people-category="digital-analytics"]>h3{font-size:clamp(28px,3vw,38px);letter-spacing:-.035em;line-height:1.2}
+.people-page [data-people-category="digital-analytics"]>h3 a{text-decoration:underline;text-decoration-color:#B7C5D1;text-decoration-thickness:1px;text-underline-offset:7px}
+.people-page [data-people-category="digital-analytics"]>h3 a:hover{text-decoration-color:#435C7A}
+.people-page :is(.people-portrait,.people-pi-portrait) .people-portrait-dot{animation:people-portrait-drift var(--portrait-duration,14s) ease-in-out var(--portrait-delay,0s) infinite alternate;animation-play-state:paused}
+.people-page :is(.people-portrait,.people-pi-portrait)>img{animation:people-portrait-photo 16s ease-in-out infinite alternate;animation-play-state:paused}
+.people-page [data-portrait-motion="true"] .people-portrait-dot,.people-page [data-portrait-motion="true"]>img{animation-play-state:running}
+@keyframes people-portrait-drift{from{transform:translate(0,0)}to{transform:translate(var(--portrait-x),var(--portrait-y))}}
+@keyframes people-portrait-photo{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.02) translateY(-1%)}}
+@media(prefers-reduced-motion:reduce){.people-page :is(.people-portrait,.people-pi-portrait) :is(.people-portrait-dot,img){animation:none;transform:none}}
