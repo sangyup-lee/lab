@@ -1,7 +1,9 @@
 'use strict';
+import {projectTagDefinitions,projectTagIds} from './project-tags.mjs';
 import {ResearchGraphic,researchGraphicTypes} from './research-graphic.mjs';
 let csrf='',projects=[],revision='',current=null;
 const el=id=>document.getElementById(id),message=text=>el('message').textContent=text;
+for(const tag of projectTagDefinitions()){const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.dataset.projectTag=tag.id;label.append(input,document.createTextNode(tag.title));el('project-tag-options').append(label);}
 function graphicPreview(){const graphicColors=el('graphic-colors').value.split(',').map(s=>s.trim()).filter(Boolean);el('graphic-preview').innerHTML=ResearchGraphic({id:el('project-id').value,graphicType:el('graphic-type').value,graphicColors,graphicSeed:el('graphic-seed').value,graphicDensity:Number(el('graphic-density').value),graphicMotion:el('graphic-motion').checked,graphicAnimationSpeed:Number(el('graphic-speed').value)});}
 for(const type of researchGraphicTypes)el('graphic-type').append(new Option(type.replaceAll('-',' '),type));
 el('graphic-settings').addEventListener('input',graphicPreview);el('graphic-settings').addEventListener('change',graphicPreview);
@@ -9,6 +11,7 @@ el('graphic-palette').addEventListener('change',()=>{if(el('graphic-palette').va
 async function api(path,options={}){const response=await fetch('/api/admin/'+path,{credentials:'same-origin',...options,headers:{'Content-Type':'application/json','X-CSRF-Token':csrf,...options.headers}});const data=await response.json();if(!response.ok)throw new Error(data.error||'Request failed');return data;}
 function choose(id){
  current=projects.find(p=>p.id===id)||null;const p=current||{relevance:{},visibility:'draft'};
+ document.querySelectorAll('[data-project-tag]').forEach(input=>input.checked=projectTagIds(p).includes(input.dataset.projectTag));
  for(const [field,key] of [['project-id','id'],['project-title','title'],['project-title-ko','titleKo'],['project-summary','summary'],['project-question','question'],['project-approach','approach'],['project-status','status'],['project-visibility','visibility'],['project-detail','detailUrl'],['project-image','image'],['project-label','cardLabel']])el(field).value=p[key]??'';
  el('project-id').readOnly=!!current;el('project-keywords').value=(p.keywords||[]).join(', ');
  for(const d of ['humans','ai','society'])el(d+'-score').value=p.relevance?.[d]??'';
@@ -31,6 +34,7 @@ el('project-form').addEventListener('submit',async event=>{
  for(const [field,key] of [['project-title','title'],['project-title-ko','titleKo'],['project-summary','summary'],['project-question','question'],['project-approach','approach'],['project-image','image'],['project-label','cardLabel']])p[key]=el(field).value.trim();
  p.detailUrl=el('project-detail').value.trim()||'#/'+id;p.keywords=el('project-keywords').value.split(',').map(s=>s.trim()).filter(Boolean);p.relevance={};for(const d of ['humans','ai','society'])p.relevance[d]=el(d+'-score').value===''?null:Number(el(d+'-score').value);
  p.status=el('project-status').value||null;p.visibility=el('project-visibility').value;p.featured=el('project-featured').checked;p.deleted=el('project-deleted').checked;p.areaIds=['ai','css'].filter(a=>el('area-'+a).checked);p.relatedProjectIds=[...el('project-related').selectedOptions].map(o=>o.value);
+ p.projectTagIds=[...document.querySelectorAll('[data-project-tag]:checked')].map(input=>input.dataset.projectTag);
  p.researchAreaIds=[...document.querySelectorAll('[data-research-area]:checked')].map(input=>input.dataset.researchArea);
  for(const field of ['overview','methods','contributions','findings','funding','researchFocus','potentialVariablesNote'])p[field]=el('project-'+field).value.trim();
  for(const key of ['potentialUserCharacteristics','potentialCompanionAttributes','potentialPersonalizationBehaviors'])p[key]=el('project-'+key).value.split('\n').map(s=>s.trim()).filter(Boolean);

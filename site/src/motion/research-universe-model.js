@@ -1,8 +1,8 @@
 // Public data only. Missing editorial scores are never inferred from prose/areas.
 const universeDomains=[
- {id:'humans',label:'Humans',color:'#926B5B',x:-.55,y:.25,z:.18},
- {id:'ai',label:'AI',color:'#648CB8',x:.55,y:.25,z:-.18},
- {id:'society',label:'Society',color:'#64766A',x:0,y:-.43,z:.10}
+ {id:'humans',label:'Humans',color:'#926B5B',x:-.605,y:.275,z:.198},
+ {id:'ai',label:'AI',color:'#648CB8',x:.605,y:.275,z:-.198},
+ {id:'society',label:'Society',color:'#64766A',x:0,y:-.473,z:.11}
 ];
 function universeDetailPage(p){
  if(typeof renderProjectDetail==='function')return renderProjectDetail(p,projectSeed,researchData,publicationSeed,pages[p.slug]?.main.match(/<figure\b[\s\S]*?<\/figure>/)?.[0]||'');
@@ -116,7 +116,7 @@ function universeViewportOffset(domains,w,h,referenceHeight,yaw,pitch,zoom=1,rol
  let top=Infinity,bottom=-Infinity;
  for(const d of domains)for(let i=0;i<96;i++){
    const z=1-2*(i+.5)/96,a=i*2.399963,r=Math.sqrt(1-z*z);
-   const p=projectUniverseViewport({x:d.x+.32*r*Math.cos(a),y:d.y+.32*z,z:d.z+.32*r*Math.sin(a)},w,h,referenceHeight,yaw,pitch,zoom,roll),bead=5.5*Math.pow(p.scale,1.5);
+   const p=projectUniverseViewport({x:d.x+.28*r*Math.cos(a),y:d.y+.28*z,z:d.z+.28*r*Math.sin(a)},w,h,referenceHeight,yaw,pitch,zoom,roll),bead=4.1*Math.pow(p.scale,1.5);
    top=Math.min(top,p.y-bead);bottom=Math.max(bottom,p.y+bead);
  }
  const margin=36;

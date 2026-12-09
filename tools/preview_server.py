@@ -58,6 +58,9 @@ def validate(data):
         if any(v not in ['ai','css'] for v in p.get('areaIds',[])): raise ValueError('Invalid research area.')
         research_ids={a['id'] for a in json.loads((ROOT/'site/src/content/research.json').read_text(encoding='utf-8'))['areas']}
         if any(v not in research_ids for v in p.get('researchAreaIds',[])): raise ValueError('Unknown research area ID.')
+        tags=p.get('projectTagIds',[])
+        valid_tags={'human-ai-interaction','ai-agents','ai-ai-interaction','ai-society-emergent-phenomenon','computational-social-science','deep-learning','unstructured-big-data'}
+        if not isinstance(tags,list) or len(tags)>7 or any(not isinstance(tag,str) or tag not in valid_tags for tag in tags) or len(set(tags))!=len(tags): raise ValueError('Invalid project tags.')
         publications=json.loads((ROOT/'site/src/content/records.json').read_text(encoding='utf-8'))['publications']
         if any(v not in {pub['id'] for pub in publications} for v in p.get('relatedPublicationIds',[])): raise ValueError('Unknown publication ID.')
         tools=p.get('researchTools',[])

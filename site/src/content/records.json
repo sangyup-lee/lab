@@ -298,7 +298,7 @@
       "doi": "10.1080/08838151.2024.2322709",
       "url": "https://doi.org/10.1080/08838151.2024.2322709",
       "visibility": "published",
-      "featured": false,
+      "featured": true,
       "keywords": [],
       "researchAreaIds": [],
       "relatedProjectIds": [],
@@ -306,7 +306,16 @@
       "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:LO7wyVUgiFcC",
       "sourceRetrievedAt": "2026-12-09",
       "publicationDate": "2024/3/2",
-      "publisher": "Routledge"
+      "publisher": "Routledge",
+      "graphicType": "dynamic-networks",
+      "graphicDensity": 70,
+      "graphicColors": [
+        "#926B5B",
+        "#648CB8",
+        "#64766A"
+      ],
+      "graphicMotion": true,
+      "graphicAnimationSpeed": 0.4
     },
     {
       "id": "pub-scholar-9pm33mqn1ygc",
@@ -823,7 +832,7 @@
       "doi": "10.1080/10410236.2018.1452093",
       "url": "https://doi.org/10.1080/10410236.2018.1452093",
       "visibility": "published",
-      "featured": false,
+      "featured": true,
       "keywords": [],
       "researchAreaIds": [],
       "relatedProjectIds": [],
@@ -831,7 +840,16 @@
       "sourceUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OPggJiwAAAAJ&cstart=20&pagesize=80&sortby=pubdate&citation_for_view=OPggJiwAAAAJ:tYavs44e6CUC",
       "sourceRetrievedAt": "2026-12-09",
       "publicationDate": "2019/7/29",
-      "publisher": "Routledge"
+      "publisher": "Routledge",
+      "graphicType": "organic-waves",
+      "graphicDensity": 30,
+      "graphicColors": [
+        "#926B5B",
+        "#648CB8",
+        "#64766A"
+      ],
+      "graphicMotion": true,
+      "graphicAnimationSpeed": 0.4
     },
     {
       "id": "pub-scholar-e-rmsamdkqqc",

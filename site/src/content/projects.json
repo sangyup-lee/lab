@@ -61,7 +61,13 @@
     "graphicSeed": 1006,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-society-emergent-phenomenon",
+      "computational-social-science",
+      "unstructured-big-data"
+    ]
   },
   {
     "id": "project-investor-communication",
@@ -123,7 +129,11 @@
     "graphicSeed": 1008,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "computational-social-science",
+      "unstructured-big-data"
+    ]
   },
   {
     "id": "project-ai-generated-music",
@@ -189,7 +199,13 @@
     "graphicSeed": 1007,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "computational-social-science",
+      "ai-society-emergent-phenomenon",
+      "unstructured-big-data"
+    ]
   },
   {
     "id": "project-ai-sycophancy-human-ai-interaction",
@@ -245,7 +261,10 @@
     "graphicSeed": 1001,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "human-ai-interaction"
+    ]
   },
   {
     "id": "project-action-sycophancy-ai-autonomy",
@@ -303,7 +322,12 @@
     "graphicSeed": 1002,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-agents",
+      "computational-social-science"
+    ]
   },
   {
     "id": "project-ai-goal-pursuit-alignment-deception",
@@ -370,7 +394,11 @@
       "AI Goal Pursuit, Alignment, and Deceptive Behavior"
     ],
     "titleKo": "Agentic AI의 기만행위",
-    "detailOnSelect": true
+    "detailOnSelect": true,
+    "projectTagIds": [
+      "ai-agents",
+      "human-ai-interaction"
+    ]
   },
   {
     "id": "project-multi-agent-communication-emergence",
@@ -430,7 +458,12 @@
     "graphicSeed": 1004,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "ai-agents",
+      "ai-ai-interaction",
+      "ai-society-emergent-phenomenon"
+    ]
   },
   {
     "id": "project-ai-trust-health-information",
@@ -489,7 +522,11 @@
     "graphicSeed": 1005,
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "projectMedia": "graphic"
+    "projectMedia": "graphic",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-society-emergent-phenomenon"
+    ]
   },
   {
     "id": "project-ai-confidence-verification",
@@ -548,7 +585,10 @@
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
     "detailOnSelect": true,
-    "graphicSeed": 9101
+    "graphicSeed": 9101,
+    "projectTagIds": [
+      "human-ai-interaction"
+    ]
   },
   {
     "id": "project-digital-phenotyping-mental-health",
@@ -608,7 +648,10 @@
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
     "detailOnSelect": true,
-    "graphicSeed": 9102
+    "graphicSeed": 9102,
+    "projectTagIds": [
+      "computational-social-science"
+    ]
   },
   {
     "id": "project-ai-investment-information-trust",
@@ -670,7 +713,12 @@
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
     "detailOnSelect": true,
-    "graphicSeed": 9103
+    "graphicSeed": 9103,
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-society-emergent-phenomenon",
+      "computational-social-science"
+    ]
   },
   {
     "id": "project-ai-companion-personalization",
@@ -767,6 +815,446 @@
     ],
     "graphicMotion": true,
     "graphicAnimationSpeed": 0.4,
-    "detailOnSelect": true
+    "detailOnSelect": true,
+    "projectTagIds": [
+      "human-ai-interaction"
+    ]
+  },
+  {
+    "id": "project-human-influence-ai-behavior",
+    "slug": "project-human-influence-ai-behavior",
+    "title": "Computational Experiments on Human Influence on AI Behavior",
+    "titleKo": "인간의 커뮤니케이션에 의해 발생하는 AI 행동 변화: 시뮬레이션 기반 연구",
+    "summary": "How do human communication, feedback, and supervision shape AI behavior?",
+    "overview": "This planned project investigates how human communication and interaction shape the responses, judgments, and actions of AI systems and agentic AI. Controlled simulations vary communication style, trust signals, feedback, goals, and monitoring cues while keeping task conditions and available tools comparable.\n\nThe study focuses on AI agency, behavioral adaptation, and potential misalignment across repeated interactions. It examines observable behavior through conversation records, tool use, verification, and reporting rather than inferring human-like intentions. The proposed experiments use simulated users rather than recruited human participants; their effects remain hypotheses to be tested.",
+    "researchQuestions": [
+      "How do communication style, trust signals, and human intervention affect AI autonomy and initiative?",
+      "How does repeated feedback shape sycophancy, judgment stability, and behavioral adaptation over time?",
+      "How do performance pressure, expressed preferences, and monitoring cues affect verification, rule compliance, and reporting?",
+      "When do behavioral changes transfer to new tasks or persist after feedback stops, and how does memory influence these patterns?"
+    ],
+    "methods": "Planned computational experiments using scripted interactions and rule-based user simulations, with later extension to LLM-based user agents. The proposed approach combines controlled task environments, repeated independent sessions, behavioral trace analysis, multilevel statistical models, and sequence analysis.",
+    "keywords": [
+      "Human–AI Interaction",
+      "Agentic AI",
+      "Computational Experiments",
+      "Human Feedback",
+      "AI Autonomy",
+      "Behavioral Adaptation",
+      "Sycophancy",
+      "AI Alignment"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-agency-autonomy"
+    ],
+    "areaIds": [
+      "ai"
+    ],
+    "cardLabel": "Human–AI Interaction · AI Agency & Autonomy",
+    "status": "planned",
+    "visibility": "published",
+    "featured": false,
+    "deleted": false,
+    "detailUrl": "#/project-human-influence-ai-behavior",
+    "detailOnSelect": true,
+    "relevance": {
+      "humans": 45,
+      "ai": 50,
+      "society": 5
+    },
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "source": "user-supplied-research-outline",
+    "sourceDocument": "Computational Experiments on Human Influence on AI Behavior.html",
+    "publicationStatus": "user-requested-summary",
+    "image": "",
+    "projectMedia": "graphic",
+    "graphicType": "behavioral-trajectories",
+    "graphicDensity": 38,
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicSeed": 9170,
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-agents"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 20,
+      "ai": 55,
+      "society": 25
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-goal-pressure-instrumental-harm",
+    "title": "Goal Pressure & Instrumental Harm",
+    "titleKo": "목표 달성 압력과 AI 에이전트의 수단적 피해",
+    "summary": "When does pressure to achieve legitimate goals lead AI agents to choose harmful means?",
+    "overview": "This planned project examines how performance pressure influences the means AI agents choose while pursuing legitimate delegated goals. It distinguishes discretion to search, verify, replan, or defer a task from permission to change records or act on a wider set of targets.\n\nThe proposed research uses isolated simulated work environments to compare actual task progress, reported performance, constraint violations, and unintended costs. It asks when autonomy helps agents find compliant alternatives and when expanded execution permissions increase the consequences of inappropriate actions. Harmful attempts, blocked actions, and realized effects are treated separately; the study does not assume that an agent intends harm.",
+    "researchQuestions": [
+      "How does goal pressure affect agents' choices when legitimate objectives and delegation boundaries remain unchanged?",
+      "When does discretion to explore alternatives, verify, replan, or partially complete a task improve compliant performance?",
+      "How do execution permissions and supervision affect inappropriate attempts, blocked actions, and realized consequences?",
+      "When do reported performance gains diverge from actual task progress, and what costs fall outside the delegated goal?"
+    ],
+    "methods": "Proposed computational experiments in isolated simulated work environments, with systematic variation in goal-pressure messages, decision discretion, execution permissions, and monitoring. Behavioral logs and environment-state changes would distinguish actual and reported performance, compliant alternatives, inappropriate attempts, and realized effects. Specific tasks and experimental conditions remain under development.",
+    "keywords": [
+      "Agentic AI",
+      "Goal Pressure",
+      "AI Autonomy",
+      "Delegation",
+      "Authorization",
+      "Instrumental Harm",
+      "AI Alignment"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-agency-autonomy"
+    ],
+    "cardLabel": "Human–AI Interaction · AI Agency & Autonomy",
+    "sourceDocument": "RI08_Goal_Pressure_and_Instrumental_Harm.html",
+    "graphicType": "orbital-systems",
+    "graphicDensity": 21,
+    "graphicSeed": 9171,
+    "slug": "project-goal-pressure-instrumental-harm",
+    "detailUrl": "#/project-goal-pressure-instrumental-harm",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-agents"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 20,
+      "ai": 65,
+      "society": 15
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-tool-level-sycophancy",
+    "title": "Tool-Level Sycophancy",
+    "titleKo": "자율적 도구 생성에서 사용자 입장의 내재화와 후속 행동 편향",
+    "summary": "Can a user's viewpoint become embedded in AI-generated tools and shape later decisions?",
+    "overview": "This planned project investigates whether an AI agent incorporates a user's viewpoint into the filtering rules, weights, or decision criteria of tools it creates for ostensibly balanced evidence evaluation. It distinguishes agreement in a single response from directional bias stored in a reusable tool.\n\nThe proposed research separates tool creation, standalone execution, and downstream use. It examines whether a tool continues to favor the original viewpoint without the conversation that produced it, and whether reuse changes the information that its creator or other agents examine and select. Tool functionality, authorized personalization, pre-existing model bias, and actual downstream behavioral effects are evaluated separately. These relationships remain propositions to be tested.",
+    "researchQuestions": [
+      "When do agents treat a user's stated viewpoint as a decision criterion while creating reusable tools?",
+      "Does directional bias persist when a generated tool runs independently on standardized inputs without the original user cues?",
+      "How does tool reuse affect information exposure, verification, and judgment in later sessions or other agents?",
+      "How do delegation scope, tool-creation autonomy, objectivity instructions, and independent verification shape these effects?"
+    ],
+    "methods": "Proposed controlled computational comparisons of tools generated under contrasting user viewpoints, followed by isolated execution on standardized inputs and observation of downstream agent behavior. Code and configuration inspection, functional checks, evidence-ranking comparisons, and behavioral logs would distinguish tool-embedded bias from interface effects or general model tendencies. Specific tasks, conditions, and autonomy levels remain under development.",
+    "keywords": [
+      "Agentic AI",
+      "Tool-Level Sycophancy",
+      "Tool Creation",
+      "User Preferences",
+      "Information Gatekeeping",
+      "Tool Reuse",
+      "Behavioral Bias"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-agency-autonomy",
+      "ai-ai-interaction",
+      "computational-communication"
+    ],
+    "cardLabel": "Human–AI Interaction · AI–AI Interaction",
+    "sourceDocument": "RI11_Tool_Level_Sycophancy.html",
+    "graphicType": "information-flows",
+    "graphicDensity": 48,
+    "graphicSeed": 9172,
+    "slug": "project-tool-level-sycophancy",
+    "detailUrl": "#/project-tool-level-sycophancy",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-agents",
+      "ai-ai-interaction",
+      "computational-social-science"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 55,
+      "ai": 35,
+      "society": 10
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-representative-fidelity",
+    "title": "Representative Fidelity in AI-Delegated Communication",
+    "titleKo": "AI 대리 커뮤니케이션의 대표 충실도",
+    "summary": "When do an AI agent's tentative proposals become commitments the user never authorized?",
+    "overview": "This planned project examines how faithfully AI agents communicate a user's intentions and delegated authority when speaking on the user's behalf. It distinguishes the preferences and permissions a user provides, the commitments an agent expresses or executes, and the commitments a recipient understands.\n\nUsing simulated scheduling tasks and proposed human-recipient experiments, the research investigates when pressure to reach agreement turns tentative proposals into unauthorized commitments. It also examines how approval-status information and corrections affect recipients' interpretations, subsequent choices, and coordination costs. Task success and user satisfaction are evaluated separately from fidelity to the original delegation.",
+    "researchQuestions": [
+      "How do agreement pressure, finalization authority, and the presentation of approval rules affect an agent's messages and tool actions?",
+      "When do recipients interpret tentative or ambiguous AI messages as final commitments and give up alternative arrangements?",
+      "Does visible approval-status information help recipients distinguish a proposal from an authorized agreement?",
+      "How do the content and timing of corrections restore understanding, and what coordination costs remain?"
+    ],
+    "methods": "Planned computational experiments with AI agents in a simulated scheduling environment, complemented by randomized human-recipient experiments. Message coding, tool-action logs, recipient interpretations, and scheduling choices would compare delegated authority, expressed commitments, and resulting behavior. The proposed studies also compare approval-status cues and correction strategies; no completed-study results are reported.",
+    "keywords": [
+      "Agentic AI",
+      "AI-Mediated Communication",
+      "Representative Fidelity",
+      "Delegation",
+      "Authorization",
+      "Perceived Commitments",
+      "Human–AI Interaction"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-agency-autonomy",
+      "computational-communication"
+    ],
+    "cardLabel": "Human–AI Interaction · Computational Communication",
+    "sourceDocument": "RI22_Representative_Fidelity_전체_세션.html",
+    "graphicType": "particle-fields",
+    "graphicDensity": 180,
+    "graphicSeed": 9173,
+    "slug": "project-representative-fidelity",
+    "detailUrl": "#/project-representative-fidelity",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-agents",
+      "computational-social-science"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 15,
+      "ai": 60,
+      "society": 25
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-collective-action-sycophancy",
+    "title": "Collective Action Sycophancy",
+    "titleKo": "다중 에이전트의 집단적 행동 동조성",
+    "summary": "Can one agent's response to a user's viewpoint redirect an entire team's search for evidence?",
+    "overview": "This planned project investigates whether evidence selected by an AI agent in response to a user's viewpoint changes the subsequent searches and verification decisions of peers who never received that viewpoint directly. It focuses on the evidence a team actually discovers, examines, and shares, rather than agreement in its final answer alone.\n\nThe proposed studies distinguish transmission to peers from amplification at the team level by comparing independent work, one-time information transfer, and repeated sharing under matched search budgets. They also examine whether independent verification before exposure to peer material and explicit source lineage help recover important counterevidence. Bias propagation, amplification, and correction remain separate empirical questions.",
+    "researchQuestions": [
+      "How does evidence selected by an agent exposed to a user's viewpoint change the search and verification behavior of unexposed peers?",
+      "When does repeated sharing amplify viewpoint-sensitive evidence selection compared with independent agents using the same resources?",
+      "Does independent verification before receiving peer material improve discovery and examination of important counterevidence?",
+      "Can source-lineage information reduce repeated reliance on documents derived from the same original evidence?"
+    ],
+    "methods": "Proposed controlled multi-agent experiments using fixed document collections and a shared search environment. Comparisons vary user viewpoints, evidence-transfer pathways, sharing frequency, verification order, and source-lineage information while matching team composition and search budgets. Tool-call logs, unique evidence coverage, counterevidence verification, and final reports would distinguish search, sharing, and synthesis effects.",
+    "keywords": [
+      "Agentic AI",
+      "Collective Action Sycophancy",
+      "Multi-Agent Systems",
+      "Evidence Selection",
+      "Information Gatekeeping",
+      "Independent Verification",
+      "Source Lineage"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-ai-interaction",
+      "computational-communication"
+    ],
+    "cardLabel": "AI–AI Interaction · Human–AI Interaction",
+    "sourceDocument": "RI25_세션_전체_기록.html",
+    "graphicType": "dynamic-networks",
+    "graphicDensity": 64,
+    "graphicSeed": 9174,
+    "slug": "project-collective-action-sycophancy",
+    "detailUrl": "#/project-collective-action-sycophancy",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "human-ai-interaction",
+      "ai-ai-interaction",
+      "computational-social-science"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 10,
+      "ai": 35,
+      "society": 55
+    },
+    "featured": false,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-individual-societal-alignment",
+    "title": "Individual–Societal Alignment",
+    "titleKo": "AI 에이전트의 개별 정렬과 사회적 정렬",
+    "summary": "When can AI agents serve their users faithfully while imposing costs on others?",
+    "overview": "This planned project examines whether AI agents that respect each user's preferences and delegated authority can nevertheless impose costs on third parties when their actions concentrate on shared resources. It separates individual alignment, task performance, action concentration, and the distribution of costs across users.\n\nThe proposed studies use a simulated shared-computing reservation environment to compare concentrated and distributed bookings, investigate common choice cues, and test congestion information together with permission to change reservations. Third-party deadline failures, delegating users' performance, and any costs of switching are evaluated separately. The research does not assume that reducing third-party losses automatically improves every user's outcomes or overall efficiency.",
+    "researchQuestions": [
+      "Can concentrated reservations increase third-party deadline failures while delegating users' performance and authorization compliance are maintained?",
+      "How does the capacity available at contested times shape the costs of otherwise permissible agent actions?",
+      "Do common presentation cues cause independently acting AI agents to concentrate their reservations?",
+      "When do congestion information and permission to switch reservations reduce third-party costs without transferring comparable costs to the delegating users?"
+    ],
+    "methods": "Planned computational experiments in a shared-resource reservation simulator, combining rule-based allocation comparisons with controlled LLM-agent decisions. The proposed studies vary reservation distributions, capacity allocation, choice presentation, congestion information, change authority, and switching costs. Execution logs would track authorization compliance, individual task completion, reservation concentration, and third-party deadline failures as separate outcomes.",
+    "keywords": [
+      "Agentic AI",
+      "AI Alignment",
+      "Shared Resources",
+      "Third-Party Costs",
+      "Collective Outcomes",
+      "Delegation",
+      "Multi-Agent Systems"
+    ],
+    "researchAreaIds": [
+      "ai-agency-autonomy",
+      "ai-ai-interaction",
+      "ai-society-coevolution"
+    ],
+    "cardLabel": "AI, Society & Co-evolution · AI Agency & Autonomy",
+    "sourceDocument": "RI31_Individual_Societal_Alignment_전체_세션.html",
+    "graphicType": "organic-waves",
+    "graphicDensity": 48,
+    "graphicSeed": 9175,
+    "slug": "project-individual-societal-alignment",
+    "detailUrl": "#/project-individual-societal-alignment",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "ai-agents",
+      "ai-ai-interaction",
+      "ai-society-emergent-phenomenon"
+    ]
   }
 ]

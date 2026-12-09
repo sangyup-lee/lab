@@ -1,3 +1,4 @@
+import {projectTagIds} from './project-tags.mjs';
 import {ResearchGraphic} from './research-graphic.mjs';
 export function projectEscape(value){return String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');}
 export function visitorProjects(records){return records.filter(p=>p&&!p.deleted&&!['draft','private','archived'].includes(p.visibility));}
@@ -6,7 +7,7 @@ export function projectMatchesFilters(p,f={},research={areas:[]}){
  const areas=p.researchAreaIds||[],scores=['humans','ai','society'].map(d=>p.relevance?.[d]),classified=scores.every(n=>typeof n==='number'&&Number.isFinite(n)&&n>=0&&n<=100)&&scores.reduce((a,b)=>a+b,0)>0;
  const q=(f.query||'').trim().toLocaleLowerCase();
  return visitorProjects([p]).length>0&&(!q||[p.title,...(p.keywords||[])].join(' ').toLocaleLowerCase().includes(q))&&
-  (!f.area||f.area==='all'||p.areaIds?.includes(f.area))&&(!f.researchArea||f.researchArea==='all'||areas.includes(f.researchArea))&&
+  (!f.projectTag||f.projectTag==='all'||projectTagIds(p).includes(f.projectTag))&&(!f.area||f.area==='all'||p.areaIds?.includes(f.area))&&(!f.researchArea||f.researchArea==='all'||areas.includes(f.researchArea))&&
   (!f.pillar||f.pillar==='all'||research.areas.some(a=>a.pillar===Number(f.pillar)&&areas.includes(a.id)))&&
   (!f.domain||f.domain==='all'||f.domain==='unclassified'&&!classified||classified&&f.domain!=='unclassified'&&p.relevance[f.domain]>0)&&
   (!f.status||f.status==='all'||(p.status||'unassigned')===f.status)&&(!f.featured||f.featured==='all'||!!p.featured===(f.featured==='yes'));
