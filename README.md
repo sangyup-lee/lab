@@ -30,6 +30,18 @@ Home, About, Research, Projects 및 상세 페이지, Publications, People 및 �
 
 비밀번호는 서버 실행 시 생성되거나 환경변수로 지정되며 저장소에 포함하지 않습니다. 로컬 편집 기능은 운영용 호스팅 인증·DB를 대체하지 않습니다. 이 저장소 업로드는 사이트 공개 배포를 수행하지 않습니다.
 
+## Vercel 배포
+
+저장소 루트의 `vercel.json`이 빌드와 출력 디렉터리를 지정합니다.
+
+- Root Directory: 저장소 루트 (`./`, 별도 하위 경로를 지정하지 않음)
+- Framework Preset: Other
+- Build Command: `node site/scripts/build.mjs`
+- Output Directory: `site/dist`
+- Install Command: 생략 (외부 패키지 의존성 없음)
+
+GitHub `main`의 최신 커밋을 배포하세요. 기존 프로젝트의 Root Directory를 `site` 등으로 바꿨다면 루트로 복원해야 이 설정이 적용됩니다. Vercel 정적 배포는 방문자 웹사이트를 제공하며, Python 로컬 관리자 API는 실행하지 않습니다. 예시 콘텐츠는 운영 빌드에 포함하지 않습니다.
+
 아래는 초기 개발 키트의 기록입니다. 이후 승인된 변경은 `site/`와 `reports/`를 참고하세요.
 
 ---
