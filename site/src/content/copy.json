@@ -295,5 +295,7 @@
   },
   "research.033": "↗",
   "research.introduction": "Our research examines the evolving roles of artificial intelligence as a technology, an autonomous agent, and a social actor. We also leverage AI and computational methods to advance our understanding of communication, media, and social phenomena.",
-  "projects.introduction": "Our research projects explore the intersections of humans, artificial intelligence, and society. Through experiments, computational analysis, and agent-based simulations, we investigate how AI transforms human behavior, communication, and social systems—and how these transformations shape the future of AI itself."
+  "projects.introduction": "Our research projects explore the intersections of humans, artificial intelligence, and society. Through experiments, computational analysis, and agent-based simulations, we investigate how AI transforms human behavior, communication, and social systems—and how these transformations shape the future of AI itself.",
+  "contact.addressKo": "(03722) 서울특별시 서대문구 연세로 50, 연세대학교 유억겸기념관 101호",
+  "contact.addressEn": "Room 101, Yu Eok-Gyeom Memorial Hall, Yonsei University, 50 Yonsei-ro, Seodaemun-gu, Seoul 03722, Republic of Korea"
 }

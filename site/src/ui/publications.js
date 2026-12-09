@@ -13,9 +13,14 @@ function mountPublicationSearch(){
  function advancePointer(dt){const follow=1-Math.exp(-dt*7);pointer.x+=(pointer.tx-pointer.x)*follow;pointer.y+=(pointer.ty-pointer.y)*follow;pointer.strength+=((pointer.active?1:0)-pointer.strength)*(1-Math.exp(-dt*(pointer.active?5:1.15)));}
  function respondParticle(p,key,dt){
   const previous=particleOffsets.get(key);if(!previous&&pointer.strength<.001)return;
-  const offset=previous||{x:0,y:0};
-  if(dt>0&&!paused&&!reduced.matches){const dx=p.x-pointer.x,dy=p.y-pointer.y,distance=Math.hypot(dx,dy),weight=38*Math.exp(-distance*distance/(2*120*120))*pointer.strength,denominator=Math.max(25,distance),targetX=dx/denominator*weight,targetY=dy/denominator*weight*.42,returning=Math.hypot(targetX,targetY)<Math.hypot(offset.x,offset.y),ease=1-Math.exp(-dt*(returning?.9:5.8));offset.x+=(targetX-offset.x)*ease;offset.y+=(targetY-offset.y)*ease;}
-  particleOffsets.set(key,offset);p.x+=offset.x;p.y+=offset.y;
+  const offset=previous||{phase:0};
+  if(dt>0&&!paused&&!reduced.matches){
+   const dx=p.x-pointer.x,dy=p.y-pointer.y,distance=Math.hypot(dx,dy),weight=38*Math.exp(-distance*distance/(2*120*120))*pointer.strength,denominator=Math.max(25,distance);
+   const q=p.orbitPoint(.001),vx=(q.x-p.x)*1000,vy=(q.y-p.y)*1000;
+   const target=Math.max(-.12,Math.min(.12,(dx/denominator*weight*vx+dy/denominator*weight*.42*vy)/Math.max(1,vx*vx+vy*vy)));
+   const returning=Math.abs(target)<Math.abs(offset.phase),ease=1-Math.exp(-dt*(returning?.9:5.8));offset.phase+=(target-offset.phase)*ease;
+  }
+  particleOffsets.set(key,offset);const q=p.orbitPoint(offset.phase);p.x=q.x;p.y=q.y;
  }
  let demoYear='';
  const hasDemo=()=>papers.length===0&&publicationTimelineSamples.length>0;

@@ -29,7 +29,13 @@ test('Pointer displaces nearby particles smoothly while preserving every layer o
  for(let i=0;i<80;i++){stamp+=16;time+=16;e.step(stamp);}
  const base=knowledge.knowledgeVisual(time,true),nodes=base.flatMap(l=>l.nodes),outlines=base.flatMap(l=>l.outline);
  const displacement=Math.max(...e.arcs.map((p,i)=>Math.hypot(p.x-nodes[i].x,p.y-nodes[i].y)));
- assert.ok(displacement>12&&displacement<39);assert.equal(e.arcs.length,640);assert.deepEqual(e.outlines,outlines);assert.deepEqual(e.arcs.map(p=>p.r),nodes.map(p=>p.radius));
+ assert.ok(displacement>12&&displacement<39,'displacement '+displacement);assert.equal(e.arcs.length,640);assert.deepEqual(e.outlines,outlines);assert.deepEqual(e.arcs.map(p=>p.r),nodes.map(p=>p.radius));
+ // Recover the projected ellipse basis independently: hovered dots must stay on it.
+ for(let i=0;i<e.arcs.length;i++){
+  const outline=base[Math.floor(i/40)].outline,c={x:(outline[0].x+outline[90].x)/2,y:(outline[0].y+outline[90].y)/2};
+  const ax=outline[0].x-c.x,ay=outline[0].y-c.y,bx=outline[45].x-c.x,by=outline[45].y-c.y,det=ax*by-ay*bx,dx=e.arcs[i].x-c.x,dy=e.arcs[i].y-c.y;
+  const u=(dx*by-dy*bx)/det,v=(ax*dy-ay*dx)/det;assert.ok(Math.abs(u*u+v*v-1)<1e-8,'hovered dot stays on its assigned layer line');
+ }
  const paused=e.arcs.map(p=>({...p}));e.nodes['[data-pub-pause]'].emit('click');assert.deepEqual(e.arcs,paused);assert.equal(e.frames.size,0);e.nodes['[data-pub-pause]'].emit('click');e.step(stamp);
  e.canvas.emit('pointermove',{clientX:0,clientY:0,pointerType:'mouse'});for(let i=0;i<60;i++){stamp+=16;time+=16;e.step(stamp);}
  const away=knowledge.knowledgeVisual(time,true).flatMap(l=>l.nodes),residual=Math.max(...e.arcs.map((p,i)=>Math.hypot(p.x-away[i].x,p.y-away[i].y)));assert.ok(residual>displacement*.12&&residual<displacement,'moving far away inside the canvas must also return gradually');

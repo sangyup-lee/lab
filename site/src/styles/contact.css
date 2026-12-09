@@ -39,3 +39,5 @@
 @media(max-width:760px){.contact-page .contact-editorial,.contact-page .contact-visit-copy{grid-template-columns:1fr;gap:38px}.contact-page .contact-magnetic{margin-top:20px}.contact-page .contact-magnetic figcaption{margin-top:20px;gap:10px}.contact-page h2{margin-bottom:30px}}
 
 @media(min-width:761px){.contact-page .contact-magnetic-stage{max-width:clamp(400px,calc((100svh - 420px)*2.432432),820px)}}
+
+.contact-page .contact-address [lang]+[lang]{margin-top:12px}
