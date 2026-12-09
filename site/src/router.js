@@ -6,6 +6,7 @@ function renderPage() {
   disposePeople();
   disposeSignature();
   disposeResearchOrbits();
+  disposeContactMagnetic();
   disposeEmergentConvergence();
   disposeResearchUniverse();
   disposeResearchGraphics();
@@ -27,6 +28,7 @@ function renderPage() {
   initializePage();
   mountSignature();
   mountResearchOrbits();
+  mountContactMagnetic();
   mountEmergentConvergence();
   mountSub();
   mountPublicationSearch();

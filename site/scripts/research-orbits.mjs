@@ -15,7 +15,19 @@ export function researchOrbitScene(t=0,rx=.35,ry=.2){
  }
  dots.sort((a,b)=>a.d-b.d);return {orbits,dots};
 }
+// Clip each orbit at the central depth plane without altering its projection.
+export function researchOrbitDepthPaths(points,front){
+ const paths=[];let path=null;
+ for(let i=1;i<points.length;i++){
+  let a=points[i-1],b=points[i];const aIn=front?a.d>=0:a.d<0,bIn=front?b.d>=0:b.d<0;
+  if(!aIn&&!bIn){path=null;continue;}
+  if(aIn!==bIn){const u=-a.d/(b.d-a.d),cross={x:a.x+(b.x-a.x)*u,y:a.y+(b.y-a.y)*u,d:0};if(aIn)b=cross;else a=cross;}
+  if(!path){path=[a];paths.push(path);}path.push(b);if(!bIn)path=null;
+ }
+ return paths;
+}
 export function researchOrbitFallback(){
  const {orbits,dots}=researchOrbitScene(),f=n=>Number(n.toFixed(3));
- return '<svg viewBox="0 0 900 400" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><filter id="research-orbit-core-glow" x="-200%" y="-200%" width="500%" height="500%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#648CB8" flood-opacity=".85"/><feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#648CB8" flood-opacity=".75"/></filter></defs>'+orbits.map(o=>`<path d="${o.points.map((p,i)=>(i?'L':'M')+f(p.x)+' '+f(p.y)).join(' ')}" stroke="${o.color}" stroke-width="0.9" opacity="0.35" fill="none"/>`).join('')+dots.map(p=>`<circle cx="${f(p.x)}" cy="${f(p.y)}" r="${f(p.radius)}" fill="${p.color}" opacity="${f(p.alpha)}"/>`).join('')+'<circle cx="450" cy="200" r="8" fill="#435C7A" filter="url(#research-orbit-core-glow)"/></svg>';
+ const layer=front=>'<g data-depth="'+(front?'front':'back')+'">'+orbits.map(o=>`<path d="${researchOrbitDepthPaths(o.points,front).map(path=>path.map((p,i)=>(i?'L':'M')+f(p.x)+' '+f(p.y)).join(' ')).join(' ')}" stroke="${o.color}" stroke-width="0.9" opacity="0.35" fill="none"/>`).join('')+dots.filter(p=>front?p.d>=0:p.d<0).map(p=>`<circle cx="${f(p.x)}" cy="${f(p.y)}" r="${f(p.radius)}" fill="${p.color}" opacity="${f(p.alpha)}"/>`).join('')+'</g>';
+ return '<svg viewBox="0 0 900 400" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><filter id="research-orbit-core-glow" x="-200%" y="-200%" width="500%" height="500%"><feDropShadow dx="0" dy="0" stdDeviation="11" flood-color="#648CB8" flood-opacity=".85"/><feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#648CB8" flood-opacity=".75"/></filter></defs>'+layer(false)+'<circle cx="450" cy="200" r="8" fill="#435C7A" filter="url(#research-orbit-core-glow)"/>'+layer(true)+'</svg>';
 }

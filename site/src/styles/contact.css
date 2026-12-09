@@ -1,0 +1,41 @@
+.contact-page{background:#FAFAF7;color:#222222}
+.contact-page .hy-label{color:#435C7A}
+.contact-page .contact-hero{padding-top:clamp(10px,1.2vw,16px)}
+.contact-page h1{font-size:clamp(44px,6.4vw,98px);font-weight:700;line-height:.99;letter-spacing:-.075em;color:#435C7A;margin:16px 0}
+.contact-page .contact-tagline{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.025em;line-height:1.4;color:#435C7A;margin:0 0 8px}
+.contact-page .contact-intro{max-width:83ch;color:#666666;font-size:1rem;line-height:1.8;margin:0}
+.contact-page .contact-magnetic{margin-block:4px 0}
+.contact-page .contact-magnetic-stage{position:relative;width:100%;max-width:820px;aspect-ratio:900/370;margin-inline:auto}
+.contact-page .contact-magnetic-stage canvas,.contact-page .contact-magnetic-stage svg{display:block;width:100%;height:100%;position:absolute;inset:0}
+.contact-page .contact-magnetic-stage canvas{touch-action:pan-y}
+.contact-page .contact-magnetic[data-ready="true"] .contact-magnetic-stage svg{visibility:hidden}
+.contact-page .contact-magnetic-stage canvas:focus-visible{outline:2px solid #648CB8;outline-offset:4px}
+.contact-page .contact-magnetic figcaption{display:grid;grid-template-columns:repeat(3,1fr);max-width:720px;margin:8px auto 0;text-align:center;font-size:clamp(16px,1.65vw,22px);font-weight:600;letter-spacing:-.025em}
+.contact-page .contact-magnetic figcaption span:nth-child(1){color:#926B5B}.contact-page .contact-magnetic figcaption span:nth-child(2){color:#648CB8}.contact-page .contact-magnetic figcaption span:nth-child(3){color:#64766A}
+.contact-page .contact-motion-controls{display:flex;justify-content:flex-end;margin-top:12px}
+.contact-page [data-contact-pause]{border:0;background:transparent;color:#666666;padding:5px 0;font:inherit;font-size:.875rem;cursor:pointer}
+.contact-page [data-contact-pause]:disabled{cursor:default;opacity:.55}
+.contact-page .contact-section{border-top:1px solid #DEDED9;padding-block:clamp(44px,5.8vw,88px);margin-top:clamp(32px,4vw,56px)}
+.contact-page h2{font-size:clamp(34px,4.4vw,66px);line-height:1.08;letter-spacing:-.06em;font-weight:700;color:#435C7A;margin:18px 0 42px}
+.contact-page .contact-editorial{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,8vw,120px)}
+.contact-page .contact-information,.contact-page .contact-inquiries{border-top:1px solid #435C7A;padding-top:24px}
+.contact-page .contact-inquiries{border-color:#64766A}
+.contact-page h3{color:#435C7A;font-size:clamp(22px,2.1vw,28px);line-height:1.35;letter-spacing:-.035em;margin:0 0 18px}
+.contact-page p{line-height:1.8}
+.contact-page .contact-information>p,.contact-page .contact-visit-copy p{color:#666666;font-size:1rem}
+.contact-page dl{margin:30px 0 0}.contact-page dl>div{margin-block:0 24px}
+.contact-page dt{font-size:.875rem;color:#666666;margin-bottom:6px}.contact-page dd{margin:0;color:#435C7A;font-size:1rem;overflow-wrap:anywhere}
+.contact-page .contact-inquiries article{margin-top:30px}
+.contact-page h4{font-size:1.125rem;font-weight:600;letter-spacing:-.025em;color:#435C7A;margin:0 0 10px}
+.contact-page .contact-inquiries article p{font-size:1rem;color:#666666;margin:0;max-width:60ch}
+.contact-page a{text-decoration:underline;text-decoration-color:#bfc6c9;text-underline-offset:5px}.contact-page a:hover{text-decoration-color:#435C7A}
+.contact-page .contact-visit{margin-top:0}
+.contact-page .contact-visit-copy{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,8vw,120px)}
+.contact-page .contact-visit-copy p{margin:0 0 20px}.contact-page .contact-visit-copy a{font-size:1rem;color:#435C7A}
+.contact-page .contact-closing{border-top:1px solid #DEDED9;text-align:center;padding-block:clamp(52px,6vw,90px)}
+.contact-page .contact-closing h2{font-size:clamp(26px,3.2vw,44px);margin:0 0 22px;letter-spacing:-.045em}
+.contact-page .contact-closing>p{font-size:clamp(18px,1.8vw,24px);color:#435C7A;margin:0 0 14px}
+.contact-page .contact-closing .contact-signature{font-size:.875rem;color:#666666;margin:0}
+@media(max-width:760px){.contact-page .contact-editorial,.contact-page .contact-visit-copy{grid-template-columns:1fr;gap:38px}.contact-page .contact-magnetic{margin-top:20px}.contact-page .contact-magnetic figcaption{margin-top:20px;gap:10px}.contact-page h2{margin-bottom:30px}}
+
+@media(min-width:761px){.contact-page .contact-magnetic-stage{max-width:clamp(400px,calc((100svh - 420px)*2.432432),820px)}}

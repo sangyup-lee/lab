@@ -10,6 +10,7 @@
 .research-universe button:focus-visible,.research-universe canvas:focus-visible{outline:2px solid #648cb8;outline-offset:4px;}
 .universe-stage{position:relative;margin:12px auto 4px;}
 .universe-stage canvas{display:block;width:100%;height:clamp(380px,46vw,620px);cursor:grab;touch-action:pan-y;}
+.universe-stage canvas[data-project-hover="true"]:not([data-dragging="true"]){cursor:pointer;}
 .universe-stage canvas[data-dragging="true"]{cursor:grabbing;}
 .universe-stage canvas[data-touch-rotate="true"]{touch-action:none;}
 .universe-tooltip{position:absolute;max-width:min(340px,85%);font-size:14px;line-height:1.4;background:#fafaf7;border:1px solid #deded9;padding:10px 12px;color:#222;pointer-events:none;z-index:2;}
