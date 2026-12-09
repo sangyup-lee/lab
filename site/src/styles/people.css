@@ -57,3 +57,12 @@
 .people-page .people-mode{position:relative;z-index:1}
 .people-page .people-stage{margin-top:-18px}
 @media(max-width:700px){.people-page .people-community{padding-top:4px}}
+/* Halve portrait width and height on the People listing; keep aspect ratios. */
+.people-page[data-view="people"] .people-portrait,.people-page[data-view="people"] .people-pi-portrait{width:50%;align-self:start}
+@media(max-width:700px){.people-page[data-view="people"] .people-pi-portrait{width:min(50%,180px)}}
+
+/* Distinguish the Digital Analytics affiliation without changing the member grid. */
+.people-page [data-people-category="digital-analytics"]{border-top:1px solid #B7C5D1;margin-top:56px;padding-top:28px}
+.people-page [data-people-category="digital-analytics"]>h3{display:flex;align-items:center;gap:12px;font-weight:600;color:#435C7A}
+.people-page [data-people-category="digital-analytics"]>h3::before{content:'';width:24px;height:2px;background:#648CB8;flex:none}
+.people-page [data-people-category="digital-analytics"] .people-position{align-self:flex-start;border-left:2px solid #648CB8;padding-left:9px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#435C7A}

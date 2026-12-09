@@ -88,3 +88,13 @@ test('Distance links fade in and out using final node positions, while Community
  scene.links=[{a,b,cx:140,cy:120}];const recorded=knowledge.communityDistanceLinks(scene,16,communityState,true).links[0];assert.equal(recorded.a,a);assert.equal(recorded.b,b);
  const frozen=knowledge.communityDistanceLinks(scene,16,communityState,true).links[0];assert.equal(frozen.alpha,recorded.alpha,'no fade time elapses while paused');
 });
+
+test('Community switches and Space pauses without the removed labels, member buttons or controls',()=>{
+ const e=environment();for(const selector of ['.people-mode-note','.people-node-buttons','.people-selection','.people-community-controls'])delete e.nodes[selector];
+ vm.runInContext('mountPeople()',e.context);e.observers.at(-1).cb([{isIntersecting:true}]);
+ e.root.emit('click',{target:{closest:()=>({dataset:{peopleMode:'community'},hasAttribute:()=>false})}});e.flush();e.step(100);
+ assert.ok(e.arcs.length>0);assert.equal(e.frames.size,1);
+ e.canvas.emit('keydown',{key:' ',preventDefault(){}});assert.equal(e.frames.size,0);
+ e.canvas.emit('keydown',{key:' ',preventDefault(){}});assert.equal(e.frames.size,1);
+ vm.runInContext('disposePeople()',e.context);assert.equal(e.frames.size,0);
+});
