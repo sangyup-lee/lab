@@ -1,0 +1,4 @@
+[
+ {"id":"sample-publication-01","sample":true,"researchAreaLabel":"HUMAN–AI INTERACTION","title":"AI Sycophancy and Human Trust in AI-Generated Information","description":"Examining how AI agreement shapes human trust, judgments, and information verification.","graphicType":"particle-fields","graphicDensity":180,"graphicColors":["#926B5B","#648CB8"]},
+ {"id":"sample-publication-02","sample":true,"researchAreaLabel":"COMPUTATIONAL COMMUNICATION","title":"Online Investor Communication and Financial Market Dynamics","description":"Exploring the relationships between online communication, collective behavior, and financial markets.","graphicType":"publication-flows"}
+]

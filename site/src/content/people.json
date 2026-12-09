@@ -1,0 +1,26 @@
+[
+  {
+    "id": "member-sang-yup-lee",
+    "name": "Sang Yup Lee",
+    "nameKo": "이상엽",
+    "initials": "SYL",
+    "position": "Principal Investigator",
+    "category": "pi",
+    "affiliation": "Department of Communication, Yonsei University",
+    "photo": "",
+    "bio": "",
+    "interests": [],
+    "education": [],
+    "researchAreaIds": [],
+    "projectIds": [],
+    "publicationIds": [],
+    "color": "#435C7A",
+    "profileUrl": "",
+    "displayOrder": 0,
+    "visibility": "published",
+    "publicConsent": true,
+    "demo": false,
+    "deleted": false,
+    "source": "approved-prototype"
+  }
+]

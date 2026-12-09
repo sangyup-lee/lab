@@ -1,0 +1,11 @@
+{
+  "name": "ccai-lab-design10",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CCAI Lab Design 10 visitor website; private Sites preview",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify:prototype": "python ../tools/analyze_prototype.py"
+  }
+}

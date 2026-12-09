@@ -1,0 +1,187 @@
+[
+  {
+    "id": "timeline-sample-01",
+    "sample": true,
+    "title": "Sample 01 — Human–AI Trust and Information Verification",
+    "year": 2019,
+    "authors": [
+      "Example Author 01"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "humans",
+      "ai"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-02",
+    "sample": true,
+    "title": "Sample 02 — AI Agency in Collaborative Decisions",
+    "year": 2020,
+    "authors": [
+      "Example Author 02"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "ai"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-03",
+    "sample": true,
+    "title": "Sample 03 — Communication in Multi-Agent Systems",
+    "year": 2020,
+    "authors": [
+      "Example Author 03"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "ai",
+      "society"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-04",
+    "sample": true,
+    "title": "Sample 04 — Human Adaptation to AI Advice",
+    "year": 2021,
+    "authors": [
+      "Example Author 04"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "humans"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-05",
+    "sample": true,
+    "title": "Sample 05 — Online Communities and Collective Behavior",
+    "year": 2022,
+    "authors": [
+      "Example Author 05"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "society"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-06",
+    "sample": true,
+    "title": "Sample 06 — Computational Analysis of Information Flows",
+    "year": 2023,
+    "authors": [
+      "Example Author 06"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "society",
+      "ai"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-07",
+    "sample": true,
+    "title": "Sample 07 — AI Autonomy and Human Oversight",
+    "year": 2023,
+    "authors": [
+      "Example Author 07"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "humans",
+      "ai"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-08",
+    "sample": true,
+    "title": "Sample 08 — Social Learning with Intelligent Agents",
+    "year": 2024,
+    "authors": [
+      "Example Author 08"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "humans",
+      "society"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-09",
+    "sample": true,
+    "title": "Sample 09 — Co-evolution of Humans and AI",
+    "year": 2025,
+    "authors": [
+      "Example Author 09"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [
+      "humans",
+      "ai",
+      "society"
+    ],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  },
+  {
+    "id": "timeline-sample-10",
+    "sample": true,
+    "title": "Sample 10 — Emergent Communication and Shared Knowledge",
+    "year": 2026,
+    "authors": [
+      "Example Author 10"
+    ],
+    "venue": "Demo venue — not an actual publication",
+    "domains": [],
+    "keywords": [
+      "Timeline preview",
+      "Sample data"
+    ],
+    "visibility": "published"
+  }
+]

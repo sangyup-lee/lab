@@ -1,0 +1,102 @@
+[
+  {
+    "id": "project-ai-assisted-journalism",
+    "slug": "project-ai-assisted-journalism",
+    "title": "LLM Sycophancy in AI-Assisted Journalism",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+    "question": "When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?",
+    "approach": "An experimental study of AI-assisted writing and fact-checking behavior.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [],
+    "relevance": {
+      "humans": 30,
+      "ai": 60,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-assisted-journalism",
+    "image": "./assets/cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp",
+    "cardLabel": "AI Use & Social Impact",
+    "relatedProjectIds": [
+      "project-investor-communication",
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ]
+  },
+  {
+    "id": "project-investor-communication",
+    "slug": "project-investor-communication",
+    "title": "Investor Communication & Stock Price Dynamics",
+    "areaIds": [
+      "css"
+    ],
+    "summary": "Linking online investor discussions with market movements through content analysis and panel data.",
+    "question": "How are the volume, content, and tone of online investor discussion associated with subsequent price movements and trading activity?",
+    "approach": "Human–LLM content analysis and a stock-level panel study.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [],
+    "relevance": {
+      "humans": 70,
+      "ai": 20,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-investor-communication",
+    "image": "./assets/950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001.webp",
+    "cardLabel": "Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "computational-communication",
+      "computational-social-science"
+    ]
+  },
+  {
+    "id": "project-ai-generated-music",
+    "slug": "project-ai-generated-music",
+    "title": "User Perceptions of AI-Generated Music",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "Understanding how listeners respond to AI-generated music and its reception.",
+    "question": "How do listeners interpret AI involvement in music, and how do popularity cues shape their evaluations?",
+    "approach": "Analysis of online listener comments and an experiment on popularity cues.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [],
+    "relevance": {
+      "humans": 30,
+      "ai": 30,
+      "society": 40
+    },
+    "featured": true,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-generated-music",
+    "image": "./assets/4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21.webp",
+    "cardLabel": "AI Use & Social Impact / Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-assisted-journalism",
+      "project-investor-communication"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "computational-social-science"
+    ]
+  }
+]

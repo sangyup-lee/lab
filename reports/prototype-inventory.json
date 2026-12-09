@@ -1,0 +1,640 @@
+{
+  "source": "prototype\\design10-hybrid-diverse-motion.html",
+  "bytes": 1574297,
+  "sha256": "3bd866e1cd5eb4169176835e72268a936020ec796e4842972d5d98d88451ac1b",
+  "routeCount": 11,
+  "routes": [
+    {
+      "route": "about",
+      "hash": "#/about",
+      "title": "About · CCAI Lab | Yonsei University",
+      "activeMenu": "about",
+      "motion": "B",
+      "images": [
+        "asset-3ef70d960a95"
+      ],
+      "links": [
+        "#/research"
+      ],
+      "text": [
+        "About the lab",
+        "A lab at the intersection of AI and society.",
+        "CCAI Lab studies the use and effects of artificial intelligence, its implications for individuals and society, and media and social phenomena through AI, deep learning, and computational methods.",
+        "CCAI / ORBIT",
+        "Our mission",
+        "We study how people use AI and how these interactions shape trust, judgment, well-being, and social relationships. We also use computational methods to investigate how communication and behavior unfold across digital environments.",
+        "Our work brings questions from communication and the social sciences into dialogue with AI, deep learning, and large-scale data analysis.",
+        "Explore our research",
+        "↗"
+      ]
+    },
+    {
+      "route": "contact",
+      "hash": "#/contact",
+      "title": "Contact · CCAI Lab | Yonsei University",
+      "activeMenu": "contact",
+      "motion": "A",
+      "images": [],
+      "links": [],
+      "text": [
+        "Get in touch",
+        "Contact",
+        "CCAI / ORBIT",
+        "Find the lab",
+        "CCAI Lab",
+        "AI & Computational Social Science Lab",
+        "Department of Communication",
+        "Yonsei University",
+        "Seoul, Republic of Korea",
+        "Lab email pending."
+      ]
+    },
+    {
+      "route": "index",
+      "hash": "#/index",
+      "title": "Home · CCAI Lab | Yonsei University",
+      "activeMenu": "index",
+      "motion": "C Random",
+      "images": [
+        "asset-cdcee3a38b97",
+        "asset-950a56db6504",
+        "asset-4d23d76189cc"
+      ],
+      "links": [
+        "#/research",
+        "#/research",
+        "#/research/ai",
+        "#/research/css",
+        "#/projects",
+        "#/project-ai-assisted-journalism",
+        "#/project-investor-communication",
+        "#/project-ai-generated-music",
+        "#/publications",
+        "#/news",
+        "#/people",
+        "#/contact"
+      ],
+      "text": [
+        "AI & Computational Social Science Lab",
+        "Yonsei University",
+        "Understanding AI.",
+        "Understanding Society.",
+        "CCAI Lab studies the use and effects of artificial intelligence, its implications for individuals and society, and media and social phenomena through AI, deep learning, and computational methods.",
+        "Explore our research",
+        "↗",
+        "CCAI / EMERGENT SYSTEMS",
+        "Pause motion",
+        "Research Areas",
+        "Research overview",
+        "↗",
+        "01 / RESEARCH AREA",
+        "AI Use & Social Impact",
+        "How does generative AI shape what people believe, how they decide, and how they relate to others?",
+        "Explore this area",
+        "↗",
+        "02 / RESEARCH AREA",
+        "Computational Social Science",
+        "What can digital traces reveal about communication, behavior, and social change?",
+        "Explore this area",
+        "↗",
+        "Selected Projects",
+        "View all projects",
+        "↗",
+        "AI Use & Social Impact",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "↗",
+        "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+        "Computational Social Science",
+        "Investor Communication & Stock Price Dynamics",
+        "↗",
+        "Linking online investor discussions with market movements through content analysis and panel data.",
+        "AI Use & Social Impact / Computational Social Science",
+        "User Perceptions of AI-Generated Music",
+        "↗",
+        "Understanding how listeners respond to AI-generated music and its reception.",
+        "Selected Publications",
+        "All publications",
+        "↗",
+        "Publication details are pending.",
+        "Latest News",
+        "All news ↗",
+        "There are no announcements in this preview.",
+        "People & Contact",
+        "Meet the lab ↗",
+        "SYL",
+        "Principal Investigator",
+        "Sang Yup Lee",
+        "이상엽",
+        "Department of Communication, Yonsei University",
+        "Contact the lab ↗"
+      ]
+    },
+    {
+      "route": "news",
+      "hash": "#/news",
+      "title": "News · CCAI Lab | Yonsei University",
+      "activeMenu": "news",
+      "motion": "B",
+      "images": [],
+      "links": [],
+      "text": [
+        "Lab updates",
+        "News",
+        "Announcements, events, and activities from CCAI Lab.",
+        "CCAI / SIGNAL",
+        "There are no announcements in this preview."
+      ]
+    },
+    {
+      "route": "people",
+      "hash": "#/people",
+      "title": "People · CCAI Lab | Yonsei University",
+      "activeMenu": "people",
+      "motion": "C",
+      "images": [],
+      "links": [],
+      "text": [
+        "The lab",
+        "People",
+        "Meet the researchers at CCAI Lab.",
+        "CCAI / CLUSTERS",
+        "Principal Investigator",
+        "SYL",
+        "Principal Investigator",
+        "Sang Yup Lee",
+        "이상엽",
+        "Department of Communication, Yonsei University",
+        "Doctoral Students",
+        "Profile details are pending.",
+        "Master’s Students",
+        "Profile details are pending.",
+        "Alumni",
+        "Profile details are pending."
+      ]
+    },
+    {
+      "route": "project-ai-assisted-journalism",
+      "hash": "#/project-ai-assisted-journalism",
+      "title": "LLM Sycophancy in AI-Assisted Journalism · CCAI Lab | Yonsei University",
+      "activeMenu": "projects",
+      "motion": "A",
+      "images": [
+        "asset-cdcee3a38b97",
+        "asset-950a56db6504",
+        "asset-4d23d76189cc"
+      ],
+      "links": [
+        "#/projects",
+        "#/project-investor-communication",
+        "#/project-ai-generated-music"
+      ],
+      "text": [
+        "← All projects",
+        "AI Use & Social Impact",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+        "CCAI / MATRIX",
+        "Research question",
+        "When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?",
+        "Approach",
+        "An experimental study of AI-assisted writing and fact-checking behavior.",
+        "Related projects",
+        "Computational Social Science",
+        "Investor Communication & Stock Price Dynamics",
+        "↗",
+        "Linking online investor discussions with market movements through content analysis and panel data.",
+        "AI Use & Social Impact / Computational Social Science",
+        "User Perceptions of AI-Generated Music",
+        "↗",
+        "Understanding how listeners respond to AI-generated music and its reception."
+      ]
+    },
+    {
+      "route": "project-ai-generated-music",
+      "hash": "#/project-ai-generated-music",
+      "title": "User Perceptions of AI-Generated Music · CCAI Lab | Yonsei University",
+      "activeMenu": "projects",
+      "motion": "B",
+      "images": [
+        "asset-4d23d76189cc",
+        "asset-cdcee3a38b97",
+        "asset-950a56db6504"
+      ],
+      "links": [
+        "#/projects",
+        "#/project-ai-assisted-journalism",
+        "#/project-investor-communication"
+      ],
+      "text": [
+        "← All projects",
+        "AI Use & Social Impact / Computational Social Science",
+        "User Perceptions of AI-Generated Music",
+        "Understanding how listeners respond to AI-generated music and its reception.",
+        "CCAI / MATRIX",
+        "Research question",
+        "How do listeners interpret AI involvement in music, and how do popularity cues shape their evaluations?",
+        "Approach",
+        "Analysis of online listener comments and an experiment on popularity cues.",
+        "Related projects",
+        "AI Use & Social Impact",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "↗",
+        "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+        "Computational Social Science",
+        "Investor Communication & Stock Price Dynamics",
+        "↗",
+        "Linking online investor discussions with market movements through content analysis and panel data."
+      ]
+    },
+    {
+      "route": "project-investor-communication",
+      "hash": "#/project-investor-communication",
+      "title": "Investor Communication &amp; Stock Price Dynamics · CCAI Lab | Yonsei University",
+      "activeMenu": "projects",
+      "motion": "D",
+      "images": [
+        "asset-950a56db6504",
+        "asset-cdcee3a38b97",
+        "asset-4d23d76189cc"
+      ],
+      "links": [
+        "#/projects",
+        "#/project-ai-assisted-journalism",
+        "#/project-ai-generated-music"
+      ],
+      "text": [
+        "← All projects",
+        "Computational Social Science",
+        "Investor Communication & Stock Price Dynamics",
+        "Linking online investor discussions with market movements through content analysis and panel data.",
+        "CCAI / MATRIX",
+        "Research question",
+        "How are the volume, content, and tone of online investor discussion associated with subsequent price movements and trading activity?",
+        "Approach",
+        "Human–LLM content analysis and a stock-level panel study.",
+        "Related projects",
+        "AI Use & Social Impact",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "↗",
+        "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+        "AI Use & Social Impact / Computational Social Science",
+        "User Perceptions of AI-Generated Music",
+        "↗",
+        "Understanding how listeners respond to AI-generated music and its reception."
+      ]
+    },
+    {
+      "route": "projects",
+      "hash": "#/projects",
+      "title": "Projects · CCAI Lab | Yonsei University",
+      "activeMenu": "projects",
+      "motion": "D",
+      "images": [
+        "asset-cdcee3a38b97",
+        "asset-950a56db6504",
+        "asset-4d23d76189cc"
+      ],
+      "links": [
+        "#/project-ai-assisted-journalism",
+        "#/project-investor-communication",
+        "#/project-ai-generated-music"
+      ],
+      "text": [
+        "Research portfolio",
+        "Projects",
+        "Explore our work across AI use, communication, and social data.",
+        "CCAI / MATRIX",
+        "All areas",
+        "AI Use & Social Impact",
+        "Computational Social Science",
+        "AI Use & Social Impact",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "↗",
+        "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+        "Computational Social Science",
+        "Investor Communication & Stock Price Dynamics",
+        "↗",
+        "Linking online investor discussions with market movements through content analysis and panel data.",
+        "AI Use & Social Impact / Computational Social Science",
+        "User Perceptions of AI-Generated Music",
+        "↗",
+        "Understanding how listeners respond to AI-generated music and its reception."
+      ]
+    },
+    {
+      "route": "publications",
+      "hash": "#/publications",
+      "title": "Publications · CCAI Lab | Yonsei University",
+      "activeMenu": "publications",
+      "motion": "B",
+      "images": [],
+      "links": [],
+      "text": [
+        "Research outputs",
+        "Publications",
+        "Browse journal articles and other research outputs by year and research area.",
+        "CCAI / LINES",
+        "Search publications",
+        "Year",
+        "All years",
+        "All areas",
+        "AI Use & Social Impact",
+        "Computational Social Science",
+        "Publication details are pending."
+      ]
+    },
+    {
+      "route": "research",
+      "hash": "#/research",
+      "title": "Research · CCAI Lab | Yonsei University",
+      "activeMenu": "research",
+      "motion": "A",
+      "images": [
+        "asset-3ef70d960a95",
+        "asset-7e06ff640220"
+      ],
+      "links": [
+        "#/project-ai-assisted-journalism",
+        "#/project-ai-generated-music",
+        "#/project-investor-communication",
+        "#/project-ai-generated-music"
+      ],
+      "text": [
+        "Research",
+        "Two perspectives on AI and society.",
+        "We study the social consequences of AI and use computational methods to investigate communication and behavior.",
+        "CCAI / NETWORK",
+        "01 / RESEARCH AREA",
+        "AI Use & Social Impact",
+        "How does generative AI shape what people believe, how they decide, and how they relate to others?",
+        "Research questions",
+        "Generative AI use, trust, and reliance",
+        "AI sycophancy, bias, and hallucinations",
+        "AI and human cognition, judgment, and decision-making",
+        "AI, mental health, and social relationships",
+        "Methods",
+        "Controlled experiments, surveys, and analysis of human–AI interactions.",
+        "Related projects",
+        "LLM Sycophancy in AI-Assisted Journalism",
+        "↗",
+        "User Perceptions of AI-Generated Music",
+        "↗",
+        "02 / RESEARCH AREA",
+        "Computational Social Science",
+        "What can digital traces reveal about communication, behavior, and social change?",
+        "Research questions",
+        "Computational analysis of online communication",
+        "Large-scale social and behavioral data",
+        "Human–LLM content analysis",
+        "Machine learning, deep learning, and multimodal analysis",
+        "Methods",
+        "Human–LLM content analysis, panel models, and multimodal machine learning.",
+        "Related projects",
+        "Investor Communication & Stock Price Dynamics",
+        "↗",
+        "User Perceptions of AI-Generated Music",
+        "↗"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset-1ab8c7b6a7d9",
+      "sha256": "1ab8c7b6a7d9d28c89e5624524f8838adec47298fb48cc055387a784ca173879",
+      "mime": "image/png",
+      "bytes": 237,
+      "uses": [
+        {
+          "route": "shared",
+          "element": "favicon"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "1ab8c7b6a7d9d28c89e5624524f8838adec47298fb48cc055387a784ca173879.png"
+    },
+    {
+      "id": "asset-7f87b7e23894",
+      "sha256": "7f87b7e238944cb30af222781a7168318c3ff8af6c642bd83058416029eafa83",
+      "mime": "image/svg+xml",
+      "bytes": 2084,
+      "uses": [
+        {
+          "route": "index",
+          "element": "CSS background",
+          "index": 0
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "7f87b7e238944cb30af222781a7168318c3ff8af6c642bd83058416029eafa83.svg"
+    },
+    {
+      "id": "asset-b66a461143c1",
+      "sha256": "b66a461143c1a0f84d5b59c4be7a0880f754ebb0212b82bfffd6d7d719013146",
+      "mime": "image/svg+xml",
+      "bytes": 2091,
+      "uses": [
+        {
+          "route": "index",
+          "element": "CSS background",
+          "index": 1
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "b66a461143c1a0f84d5b59c4be7a0880f754ebb0212b82bfffd6d7d719013146.svg"
+    },
+    {
+      "id": "asset-3ef70d960a95",
+      "sha256": "3ef70d960a9569166f4f74307abb86a540ac8dd7ed286d72b2e952f38171ecaf",
+      "mime": "image/webp",
+      "bytes": 48640,
+      "uses": [
+        {
+          "route": "about",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "research",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "3ef70d960a9569166f4f74307abb86a540ac8dd7ed286d72b2e952f38171ecaf.webp"
+    },
+    {
+      "id": "asset-cdcee3a38b97",
+      "sha256": "cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195",
+      "mime": "image/webp",
+      "bytes": 61484,
+      "uses": [
+        {
+          "route": "index",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-assisted-journalism",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-generated-music",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-investor-communication",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "projects",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp"
+    },
+    {
+      "id": "asset-950a56db6504",
+      "sha256": "950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001",
+      "mime": "image/webp",
+      "bytes": 37492,
+      "uses": [
+        {
+          "route": "index",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-assisted-journalism",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-generated-music",
+          "imageIndex": 2,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-investor-communication",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "projects",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001.webp"
+    },
+    {
+      "id": "asset-4d23d76189cc",
+      "sha256": "4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21",
+      "mime": "image/webp",
+      "bytes": 48092,
+      "uses": [
+        {
+          "route": "index",
+          "imageIndex": 2,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-assisted-journalism",
+          "imageIndex": 2,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-ai-generated-music",
+          "imageIndex": 0,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "project-investor-communication",
+          "imageIndex": 2,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        },
+        {
+          "route": "projects",
+          "imageIndex": 2,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21.webp"
+    },
+    {
+      "id": "asset-7e06ff640220",
+      "sha256": "7e06ff640220455958ebc85d32aefe17e800379f0b176fd6f467e95d720f990e",
+      "mime": "image/webp",
+      "bytes": 124410,
+      "uses": [
+        {
+          "route": "research",
+          "imageIndex": 1,
+          "alt": "",
+          "width": "768",
+          "height": "510"
+        }
+      ],
+      "rights": "unverified",
+      "proposedFilename": "7e06ff640220455958ebc85d32aefe17e800379f0b176fd6f467e95d720f990e.webp"
+    }
+  ],
+  "syntaxChecks": [
+    {
+      "passed": true,
+      "output": ""
+    }
+  ],
+  "invalidInternalLinks": [],
+  "cssSha256": "7794fa25b213299376219ea4321b8fe6e61cb310108a91d94e5ed98fb874cfc7",
+  "inlineVectors": [
+    {
+      "route": "index",
+      "sha256": "57651f0748dd1637cd660dcbc44327c62b68da89fef1492fc1557e7af3a18607",
+      "bytes": 9070
+    }
+  ],
+  "scriptSha256": [
+    "3fc2e1e4a28a8f905739d28d1b342db650d5a1e4c075d0423a630af34f927066"
+  ]
+}

@@ -1,0 +1,19 @@
+# Local repositories, build output, caches and temporary previews
+site/.git/
+site/dist/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+artifacts/
+.openai/
+site/.openai/
+**/.sites-local/
+**/.wrangler/
+**/.env
+**/.env.*
+!**/.env.example
+*.log
+
+# Generated QA bundles and captures
+reports/step06/
+reports/step07/

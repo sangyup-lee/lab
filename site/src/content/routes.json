@@ -1,0 +1,52 @@
+{
+  "about": {
+    "title": "About · CCAI Lab | Yonsei University",
+    "active": "about",
+    "template": "about.html"
+  },
+  "contact": {
+    "title": "Contact · CCAI Lab | Yonsei University",
+    "active": "contact",
+    "template": "contact.html"
+  },
+  "index": {
+    "title": "Home · CCAI Lab | Yonsei University",
+    "active": "index",
+    "template": "index.html"
+  },
+  "people": {
+    "title": "People · CCAI Lab | Yonsei University",
+    "active": "people",
+    "template": "people.html"
+  },
+  "project-ai-assisted-journalism": {
+    "title": "LLM Sycophancy in AI-Assisted Journalism · CCAI Lab | Yonsei University",
+    "active": "projects",
+    "template": "project-ai-assisted-journalism.html"
+  },
+  "project-ai-generated-music": {
+    "title": "User Perceptions of AI-Generated Music · CCAI Lab | Yonsei University",
+    "active": "projects",
+    "template": "project-ai-generated-music.html"
+  },
+  "project-investor-communication": {
+    "title": "Investor Communication &amp; Stock Price Dynamics · CCAI Lab | Yonsei University",
+    "active": "projects",
+    "template": "project-investor-communication.html"
+  },
+  "projects": {
+    "title": "Projects · CCAI Lab | Yonsei University",
+    "active": "projects",
+    "template": "projects.html"
+  },
+  "publications": {
+    "title": "Publications · CCAI Lab | Yonsei University",
+    "active": "publications",
+    "template": "publications.html"
+  },
+  "research": {
+    "title": "Research · CCAI Lab | Yonsei University",
+    "active": "research",
+    "template": "research.html"
+  }
+}

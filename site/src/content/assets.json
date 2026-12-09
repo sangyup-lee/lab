@@ -1,0 +1,38 @@
+{
+  "1ab8c7b6a7d9d28c89e5624524f8838adec47298fb48cc055387a784ca173879.png": {
+    "sha256": "1ab8c7b6a7d9d28c89e5624524f8838adec47298fb48cc055387a784ca173879",
+    "bytes": 237,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  },
+  "3ef70d960a9569166f4f74307abb86a540ac8dd7ed286d72b2e952f38171ecaf.webp": {
+    "sha256": "3ef70d960a9569166f4f74307abb86a540ac8dd7ed286d72b2e952f38171ecaf",
+    "bytes": 48640,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  },
+  "cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp": {
+    "sha256": "cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195",
+    "bytes": 61484,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  },
+  "950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001.webp": {
+    "sha256": "950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001",
+    "bytes": 37492,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  },
+  "4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21.webp": {
+    "sha256": "4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21",
+    "bytes": 48092,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  },
+  "7e06ff640220455958ebc85d32aefe17e800379f0b176fd6f467e95d720f990e.webp": {
+    "sha256": "7e06ff640220455958ebc85d32aefe17e800379f0b176fd6f467e95d720f990e",
+    "bytes": 124410,
+    "rights": "unverified",
+    "source": "approved-prototype"
+  }
+}

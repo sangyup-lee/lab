@@ -1,0 +1,102 @@
+[
+  {
+    "id": "member-demo-a",
+    "name": "Researcher A",
+    "position": "Ph.D. Student",
+    "category": "doctoral",
+    "interests": [
+      "Human–AI Interaction",
+      "AI Trust",
+      "AI Sycophancy"
+    ],
+    "bio": "Exploring how interactions with artificial intelligence influence human cognition, trust, and decision-making.",
+    "color": "#926B5B",
+    "demo": true,
+    "visibility": "preview",
+    "displayOrder": 0,
+    "photo": "",
+    "projectIds": [],
+    "publicationIds": [],
+    "researchAreaIds": []
+  },
+  {
+    "id": "member-demo-b",
+    "name": "Researcher B",
+    "position": "Ph.D. Student",
+    "category": "doctoral",
+    "interests": [
+      "Agentic AI",
+      "AI Agency & Autonomy",
+      "Action Sycophancy"
+    ],
+    "bio": "Investigating the behavioral characteristics, autonomy, and decision-making processes of AI agents.",
+    "color": "#648CB8",
+    "demo": true,
+    "visibility": "preview",
+    "displayOrder": 1,
+    "photo": "",
+    "projectIds": [],
+    "publicationIds": [],
+    "researchAreaIds": []
+  },
+  {
+    "id": "member-demo-c",
+    "name": "Researcher C",
+    "position": "Master’s Student",
+    "category": "masters",
+    "interests": [
+      "AI–AI Interaction",
+      "Multi-Agent Systems",
+      "Emergent Social Behavior"
+    ],
+    "bio": "Examining how interactions among AI agents generate collective behavior and emergent social phenomena.",
+    "color": "#648CB8",
+    "demo": true,
+    "visibility": "preview",
+    "displayOrder": 2,
+    "photo": "",
+    "projectIds": [],
+    "publicationIds": [],
+    "researchAreaIds": []
+  },
+  {
+    "id": "member-demo-d",
+    "name": "Researcher D",
+    "position": "Master’s Student",
+    "category": "masters",
+    "interests": [
+      "Computational Communication",
+      "Large Language Models",
+      "Digital Media"
+    ],
+    "bio": "Applying AI and computational methods to understand communication and digital media environments.",
+    "color": "#435C7A",
+    "demo": true,
+    "visibility": "preview",
+    "displayOrder": 3,
+    "photo": "",
+    "projectIds": [],
+    "publicationIds": [],
+    "researchAreaIds": []
+  },
+  {
+    "id": "member-demo-e",
+    "name": "Researcher E",
+    "position": "Research Assistant",
+    "category": "assistant",
+    "interests": [
+      "Computational Social Science",
+      "Social Network Analysis",
+      "Collective Behavior"
+    ],
+    "bio": "Exploring patterns of social behavior and collective dynamics through computational data analysis.",
+    "color": "#64766A",
+    "demo": true,
+    "visibility": "preview",
+    "displayOrder": 4,
+    "photo": "",
+    "projectIds": [],
+    "publicationIds": [],
+    "researchAreaIds": []
+  }
+]

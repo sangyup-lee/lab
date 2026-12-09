@@ -1,0 +1,20 @@
+{
+  "pages": {
+    "about": "bb97f400ba301c80f9634c2446e8e514fc3a5ba4c0f3149cf4a85e2a84a6aa7c",
+    "contact": "fac7d2319d505abba5f7e9205d656e6e9c6bd28f670b0c0da6985fdd5e4d879a",
+    "index": "f7bf6eb595dabec7168fffa643c65768d8eb53a77819326ae448b041495b3e28",
+    "news": "5997d953815489f679ea2a39d66bd98548e33dbcaa651de13f0ea867cf71b251",
+    "people": "15c83d1d96908a89a72d3f88bbefd33985f96c16083a3d603154672b12792608",
+    "project-ai-assisted-journalism": "2f0786e67d2718a209ad6564be0b637e1ae2ee8758521e73685235104893bb8b",
+    "project-ai-generated-music": "f249ae71ee070b23af51d55e7de70278393a71f91f0e17018da77500ae993420",
+    "project-investor-communication": "84ced4ab79ba5d45d5ae5b666aa272939315d1610d75586ff3aa14745c72399c",
+    "projects": "6ff569c5fbdda1eb7d65579dfdbf97c6f7defc5bc2f03aefba75de0e3ea75c41",
+    "publications": "d74e39b73fba4090b2527f2aa0b8d89c81bb9499ab458d4aa26767f3b2e81e9f",
+    "research": "b4da25822f4e2d9b1ea774766d63c07ef4c8447f6321570d25f43d9323c78e80"
+  },
+  "css": "7794fa25b213299376219ea4321b8fe6e61cb310108a91d94e5ed98fb874cfc7",
+  "motion": {
+    "home": "0862c18a181d83dc6a383b9a868221c28c0e7522e16a1cd5054d662ecc6af2c5",
+    "subpages": "047c4bc3f97848bbb2be2b0245a73a35286443bbd4af2200190b9407da66a9e7"
+  }
+}

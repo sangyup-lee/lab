@@ -1,0 +1,76 @@
+.publications-page{background:#FAFAF7;color:#222;--pub-navy:#435C7A}
+.publications-page [hidden]{display:none!important}
+.publications-page .pub-hero{padding-top:clamp(20px,2vw,28px)}
+.publications-page .hy-label{color:#435C7A}
+.publications-page h1{font-size:clamp(44px,6.4vw,98px);line-height:.99;letter-spacing:-.075em;color:#435C7A;margin:14px 0;font-weight:700}
+.publications-page .pub-tagline{font-size:clamp(19px,2.1vw,28px);line-height:1.4;letter-spacing:-.025em;color:#435C7A;margin:0 0 14px}
+.publications-page .pub-intro{color:#666;max-width:70ch;font-size:1rem;line-height:1.75;margin:0}
+.publications-page .pub-knowledge{padding-top:8px;padding-bottom:36px}
+.publications-page button{font-family:inherit;cursor:pointer}
+.publications-page .pub-mode{display:flex;justify-content:flex-end;align-items:center;gap:12px;font-size:12px;color:#999}
+.publications-page .pub-mode button,.publications-page .pub-motion-bar button{border:0;background:none;color:#666;font-size:12px;padding:8px 2px}
+.publications-page .pub-mode button[aria-pressed=true]{color:#435C7A;text-decoration:underline;text-underline-offset:6px;font-weight:600}
+.publications-page .pub-stage{position:relative;max-width:1100px;aspect-ratio:900/350;margin:0 auto;transition:opacity .2s ease}
+.publications-page .pub-stage.is-fading{opacity:0}
+.publications-page .pub-stage canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+.publications-page .pub-timeline-empty{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;text-align:center;color:#666;font-size:14px;padding:24px}
+.publications-page .pub-tooltip{position:absolute;max-width:min(340px,85%);background:#FAFAF7;border:1px solid #DEDED9;padding:12px 16px;font-size:12px;line-height:1.6;pointer-events:none;z-index:2;color:#435C7A}
+.publications-page .pub-tooltip strong{display:block;font-size:14px}
+.publications-page .pub-timeline-access{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.publications-page .pub-timeline-access:focus-within{width:auto;height:auto;inset:0;overflow:auto;clip-path:none;background:#FAFAF7;padding:18px;z-index:3}
+.publications-page .pub-timeline-access button{display:block;background:none;border:0;color:#435C7A;padding:8px;text-align:left}
+.publications-page .pub-motion-bar{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;color:#777;font-size:11px}
+.publications-page .pub-mode-note{margin:0;font-size:11px;letter-spacing:.025em}
+.publications-page .pub-domains{display:flex;justify-content:center;gap:clamp(36px,7vw,100px);margin:6px 0 8px;font-size:clamp(18px,2vw,25px);font-weight:600;letter-spacing:-.03em}
+.publications-page .pub-domains span:nth-child(1){color:#926B5B}.publications-page .pub-domains span:nth-child(2){color:#648CB8}.publications-page .pub-domains span:nth-child(3){color:#64766A}
+.publications-page .pub-layer-caption{color:#666;text-align:center;font-size:14px;margin:0}
+.publications-page .pub-selected,.publications-page .pub-all,.publications-page .pub-cta{border-top:1px solid #DEDED9;padding-top:48px;padding-bottom:60px}
+.publications-page h2{font-size:clamp(30px,3.6vw,48px);font-weight:600;letter-spacing:-.05em;color:#435C7A;line-height:1.12;margin:12px 0 34px}
+.publications-page .pub-selected-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,72px)}
+.publications-page .pub-selected-item{display:flex;flex-direction:column;min-width:0}
+.publications-page .pub-selected-item>.research-graphic,.publications-page .pub-selected-item>.pub-flows,.publications-page .pub-selected-item>img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#F2F2ED}
+.publications-page .pub-selected-item svg{display:block;width:100%;height:100%}
+.publications-page .pub-selected-copy{padding-top:28px;display:flex;flex:1;flex-direction:column}
+.publications-page .pub-eyebrow{font-size:10px;letter-spacing:.13em;line-height:1.7;font-weight:600;color:#666;margin:0 0 12px}
+.publications-page .pub-sample{font-size:11px;letter-spacing:.015em;color:#926B5B;margin:0 0 12px}
+.publications-page .pub-selected-item h3{font-size:clamp(23px,2.5vw,34px);letter-spacing:-.04em;line-height:1.2;font-weight:600;color:#435C7A;margin:0 0 18px}
+.publications-page .pub-description{font-size:16px;color:#666;line-height:1.8;margin:0 0 22px}
+.publications-page .pub-metadata{font-size:13px;line-height:1.8;color:#666;margin:0 0 20px}
+.publications-page .pub-selected-copy>.pub-metadata{margin-top:auto;padding-top:12px}
+.publications-page .pub-actions{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px 24px;color:#435C7A;font-size:12px;line-height:1.8}
+.publications-page .pub-actions button{border:0;padding:0;background:none;color:#435C7A;text-decoration:underline;text-underline-offset:4px;font-size:12px}
+.publications-page .pub-actions [aria-disabled=true]{color:#999;cursor:default}
+.publications-page .pub-search label,.publications-page .pub-filters label{display:flex;flex-direction:column;gap:10px;font-size:11px;color:#666}
+.publications-page input,.publications-page select{font:inherit;font-size:14px;background:transparent;border:0;border-bottom:1px solid #DEDED9;border-radius:0;color:#435C7A;padding:12px 0;min-width:0;width:100%}
+.publications-page .pub-search{max-width:650px;margin-bottom:25px}
+.publications-page .pub-filters{display:grid;grid-template-columns:1fr 1fr 1.6fr 1fr auto;gap:24px;align-items:end}
+.publications-page .pub-filters button{border:0;background:none;padding:12px 0;color:#666;font-size:12px}
+.publications-page .pub-results{font-size:12px;color:#666;margin:26px 0}
+.publications-page .pub-year-group{display:grid;grid-template-columns:180px minmax(0,1fr);gap:40px;border-top:1px solid #DEDED9;padding-top:30px;margin-top:24px}
+.publications-page .pub-year-group h3{font-size:44px;letter-spacing:-.05em;color:#435C7A;margin:0 0 8px}
+.publications-page .pub-year-group header p{font-size:12px;color:#666;margin:0}
+.publications-page .pub-record{padding:0 0 30px;scroll-margin-top:100px}
+.publications-page .pub-record+.pub-record{padding-top:28px;border-top:1px solid #DEDED9}
+.publications-page .pub-record h4{font-size:23px;line-height:1.35;letter-spacing:-.03em;margin:0 0 12px;color:#435C7A;font-weight:600}
+.publications-page .pub-record>p{font-size:16px;color:#666;line-height:1.8}
+.publications-page .pub-record:focus{outline:1px solid #648CB8;outline-offset:12px}
+.publications-page .pub-related{font-size:12px;line-height:1.8;margin-bottom:16px}
+.publications-page .pub-related a{display:inline-block;margin-right:20px;color:#435C7A}
+.publications-page details p{font-size:14px;color:#666;max-width:75ch;white-space:pre-wrap}
+.publications-page .pub-cta p{font-size:16px;line-height:1.8;color:#666}
+.publications-page .pub-cta a{display:inline-block;margin-right:32px;font-size:14px;color:#435C7A}
+.publications-page .pub-citation{background:#FAFAF7;color:#222;border:1px solid #DEDED9;max-width:min(680px,90vw);padding:30px}
+.publications-page .pub-citation pre{white-space:pre-wrap;font:inherit;font-size:14px;line-height:1.8}
+.publications-page :focus-visible{outline:2px solid #648CB8;outline-offset:5px}
+@media(max-width:700px){.publications-page .pub-selected-grid{grid-template-columns:1fr;gap:48px}.publications-page .pub-filters{grid-template-columns:1fr 1fr;gap:20px}.publications-page .pub-year-group{grid-template-columns:1fr;gap:22px}.publications-page .pub-year-group header{display:flex;align-items:baseline;gap:20px}.publications-page .pub-knowledge{padding-top:20px;padding-bottom:36px}.publications-page .pub-mode-note{max-width:65%;font-size:10px}.publications-page .pub-timeline-empty{font-size:12px}.publications-page .pub-stage{margin-block:14px}.publications-page .pub-selected,.publications-page .pub-all,.publications-page .pub-cta{padding-block:36px}}
+@media(prefers-reduced-motion:reduce){.publications-page .pub-stage{transition:none}}
+
+/* Use the canvas's empty margins on short desktop screens; retain its dimensions. */
+@media(min-width:701px) and (max-height:850px){
+ .publications-page .pub-hero{padding-top:8px}
+ .publications-page h1{margin-block:6px}
+ .publications-page .pub-knowledge{padding-top:0}
+ .publications-page .pub-stage{margin-block:-34px -30px}
+ .publications-page .pub-mode,.publications-page .pub-motion-bar{position:relative;z-index:1}
+ .publications-page .pub-domains{margin-block:2px}
+}

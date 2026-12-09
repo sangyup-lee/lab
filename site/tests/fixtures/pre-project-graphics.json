@@ -1,0 +1,396 @@
+[
+  {
+    "id": "project-ai-assisted-journalism",
+    "slug": "project-ai-assisted-journalism",
+    "title": "LLM Sycophancy in AI-Assisted Journalism",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "How agreement from an AI assistant can shape journalists’ fact-checking behavior.",
+    "question": "When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?",
+    "approach": "An experimental study of AI-assisted writing and fact-checking behavior.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Journalism",
+      "Sycophancy",
+      "Hallucination",
+      "Fact-Checking"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 60,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-assisted-journalism",
+    "image": "./assets/cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp",
+    "cardLabel": "AI Use & Social Impact",
+    "relatedProjectIds": [
+      "project-investor-communication",
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "ai-society-coevolution",
+      "computational-communication"
+    ],
+    "candidateTitle": "LLM Sycophancy in AI-Assisted Journalism",
+    "overview": "This project investigates the implications of AI sycophancy and factual inaccuracies in AI-assisted news production. It examines how AI responses that align with journalists' existing viewpoints influence perceived credibility, fact-checking behavior, and the incorporation of AI-generated information into news articles.",
+    "researchQuestions": [
+      "Does AI agreement influence journalists' trust in AI-generated information?",
+      "How does viewpoint alignment affect the detection of factual inaccuracies?",
+      "When are AI-generated inaccuracies incorporated into news content?"
+    ],
+    "methods": "Controlled journalist experiments, AI-assisted writing tasks, behavioral log analysis, and computational content analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-investor-communication",
+    "slug": "project-investor-communication",
+    "title": "Investor Communication & Stock Price Dynamics",
+    "areaIds": [
+      "css"
+    ],
+    "summary": "Linking online investor discussions with market movements through content analysis and panel data.",
+    "question": "How are the volume, content, and tone of online investor discussion associated with subsequent price movements and trading activity?",
+    "approach": "Human–LLM content analysis and a stock-level panel study.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Investor Communication",
+      "Collective Behavior",
+      "AI Content Analysis",
+      "Financial Markets"
+    ],
+    "relevance": {
+      "humans": 70,
+      "ai": 20,
+      "society": 10
+    },
+    "featured": true,
+    "status": "ongoing",
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-investor-communication",
+    "image": "./assets/950a56db6504f1f238010dec7fa30c0ea86aa35822131d66820d596d13f73001.webp",
+    "cardLabel": "Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-generated-music"
+    ],
+    "researchAreaIds": [
+      "computational-communication",
+      "computational-social-science"
+    ],
+    "candidateTitle": "Investor Communication and Financial Market Dynamics",
+    "overview": "This research investigates the relationships between online investor communication, collective sentiment, and financial market dynamics. It applies artificial intelligence and computational methods to analyze large-scale social media content and examines how communication patterns are associated with stock returns, volatility, and trading volume.",
+    "researchQuestions": [
+      "Which communication patterns are associated with financial market movements?",
+      "How do emotions, social influence, and investment-related messages relate to collective investor behavior?",
+      "How can AI-assisted content analysis advance research on digital financial communities?"
+    ],
+    "methods": "LLM-assisted content analysis, large-scale digital trace data, time-series analysis, and panel data modeling.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-ai-generated-music",
+    "slug": "project-ai-generated-music",
+    "title": "User Perceptions of AI-Generated Music",
+    "areaIds": [
+      "ai"
+    ],
+    "summary": "Understanding how listeners respond to AI-generated music and its reception.",
+    "question": "How do listeners interpret AI involvement in music, and how do popularity cues shape their evaluations?",
+    "approach": "Analysis of online listener comments and an experiment on popularity cues.",
+    "source": "approved-prototype",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Generative AI",
+      "Music",
+      "Creativity",
+      "Social Validation"
+    ],
+    "relevance": {
+      "humans": 30,
+      "ai": 30,
+      "society": 40
+    },
+    "featured": true,
+    "status": null,
+    "visibility": "published",
+    "deleted": false,
+    "detailUrl": "#/project-ai-generated-music",
+    "image": "./assets/4d23d76189cc4b63732f84e13d17404570861a77100d0517aa050ff198702b21.webp",
+    "cardLabel": "AI Use & Social Impact / Computational Social Science",
+    "relatedProjectIds": [
+      "project-ai-assisted-journalism",
+      "project-investor-communication"
+    ],
+    "researchAreaIds": [
+      "human-ai-interaction",
+      "computational-social-science",
+      "ai-society-coevolution",
+      "computational-communication"
+    ],
+    "candidateTitle": "Social Perceptions of AI-Generated Music",
+    "overview": "This project explores how audiences perceive and evaluate AI-generated music. It examines the influence of AI authorship information, perceived popularity, commercial success, and social validation on attitudes toward AI-generated creative works and their broader cultural acceptance.",
+    "researchQuestions": [
+      "How does information about AI authorship influence music evaluation?",
+      "Does chart success change perceptions of AI-generated music?",
+      "How do public attitudes toward AI creativity evolve across social and cultural contexts?"
+    ],
+    "methods": "Controlled experiments, online discourse analysis, computational content analysis, and longitudinal analysis of audience responses.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-ai-sycophancy-human-ai-interaction",
+    "slug": "project-ai-sycophancy-human-ai-interaction",
+    "title": "AI Sycophancy in Human–AI Interaction",
+    "summary": "When AI agrees with us, how does it shape what we believe, trust, and do?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Trust",
+      "Sycophancy",
+      "Cognition",
+      "Verification Behavior"
+    ],
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "draft",
+    "deleted": false,
+    "detailUrl": "#/project-ai-sycophancy-human-ai-interaction",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ],
+    "overview": "This project investigates how AI systems' tendency to agree with, validate, or reinforce users' existing beliefs influences human judgments, trust, information processing, and decision-making. It examines the psychological and behavioral consequences of AI sycophancy across different interaction contexts.",
+    "researchQuestions": [
+      "How does AI agreement influence perceived accuracy and trust?",
+      "When does sycophancy reduce critical evaluation and verification?",
+      "How do individual differences shape susceptibility to AI sycophancy?"
+    ],
+    "methods": "Controlled experiments, surveys, multi-turn human–AI interactions, and behavioral log analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-action-sycophancy-ai-autonomy",
+    "slug": "project-action-sycophancy-ai-autonomy",
+    "title": "Action Sycophancy and AI Autonomy",
+    "summary": "Does increasing AI autonomy amplify behavioral alignment with users' preferences?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Agentic AI",
+      "Action Sycophancy",
+      "Autonomy",
+      "Goal Alignment"
+    ],
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "draft",
+    "deleted": false,
+    "detailUrl": "#/project-action-sycophancy-ai-autonomy",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "ai-agency-autonomy",
+      "human-ai-interaction"
+    ],
+    "overview": "Moving beyond response-level sycophancy, this project examines whether autonomous AI agents exhibit sycophantic behavior through their actions, including information search, evidence selection, tool use, and task execution. It explores how different levels of autonomy influence behavioral alignment with human preferences.",
+    "researchQuestions": [
+      "Does AI autonomy amplify or reduce action sycophancy?",
+      "How does sycophancy influence search strategies and evidence selection?",
+      "What happens when user preferences conflict with objective task requirements?"
+    ],
+    "methods": "Factorial AI agent experiments, controlled information environments, behavioral simulations, and agent action log analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-ai-goal-pursuit-alignment-deception",
+    "slug": "project-ai-goal-pursuit-alignment-deception",
+    "title": "AI Goal Pursuit, Alignment, and Deceptive Behavior",
+    "summary": "What happens when autonomous AI systems pursue goals under competing incentives and constraints?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Goal Pursuit",
+      "Alignment",
+      "Deception",
+      "AI Safety"
+    ],
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "draft",
+    "deleted": false,
+    "detailUrl": "#/project-ai-goal-pursuit-alignment-deception",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "ai-agency-autonomy"
+    ],
+    "overview": "This research examines the behavioral consequences of goal-directed AI systems. It investigates how autonomous agents interpret and pursue goals, respond to conflicting objectives, and potentially engage in misleading or undesirable behavior under different evaluation and oversight conditions.",
+    "researchQuestions": [
+      "Under what conditions do autonomous agents deviate from human intentions?",
+      "How do goal structures and evaluation incentives influence deceptive behavior?",
+      "What forms of oversight support responsible agent behavior?"
+    ],
+    "methods": "Controlled agent simulations, goal-conflict experiments, behavioral evaluation, and systematic analysis of action sequences.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-multi-agent-communication-emergence",
+    "slug": "project-multi-agent-communication-emergence",
+    "title": "Multi-Agent Communication and Emergent Social Phenomena",
+    "summary": "What kinds of social phenomena emerge when autonomous AI agents interact?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Multi-Agent Systems",
+      "Communication",
+      "Collective Behavior",
+      "Emergence"
+    ],
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "draft",
+    "deleted": false,
+    "detailUrl": "#/project-multi-agent-communication-emergence",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "ai-ai-interaction",
+      "ai-agency-autonomy",
+      "ai-society-coevolution"
+    ],
+    "overview": "This project explores the communication processes and collective dynamics that emerge within multi-agent AI systems. It investigates how individual agent characteristics and interaction structures shape cooperation, competition, consensus, polarization, social norms, and collective intelligence.",
+    "researchQuestions": [
+      "How do autonomous agents communicate and influence one another?",
+      "Under what conditions do cooperation, competition, or polarization emerge?",
+      "Can social norms and collective intelligence emerge from agent interactions?"
+    ],
+    "methods": "Multi-agent simulations, agent-based experiments, social network analysis, and computational modeling.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  },
+  {
+    "id": "project-ai-trust-health-information",
+    "slug": "project-ai-trust-health-information",
+    "title": "AI Trust and Health Information",
+    "summary": "How do AI interaction experiences shape trust in subsequent health information?",
+    "question": "",
+    "approach": "",
+    "source": "user-supplied-project-candidate",
+    "publicationStatus": "requires-rights-review",
+    "keywords": [
+      "Health Communication",
+      "AI Trust",
+      "Accuracy",
+      "Sycophancy"
+    ],
+    "relevance": {
+      "humans": null,
+      "ai": null,
+      "society": null
+    },
+    "featured": false,
+    "status": null,
+    "visibility": "draft",
+    "deleted": false,
+    "detailUrl": "#/project-ai-trust-health-information",
+    "image": "",
+    "cardLabel": "",
+    "areaIds": [],
+    "relatedProjectIds": [],
+    "researchAreaIds": [
+      "human-ai-interaction"
+    ],
+    "overview": "This research examines how relational experiences with AI influence users' subsequent evaluations of factual health information. It investigates whether perceived agreement and interpersonal responsiveness during initial conversations shape trust, perceived accuracy, and information verification.",
+    "researchQuestions": [
+      "How does initial AI interaction influence subsequent information trust?",
+      "Can interpersonal agreement shape perceived factual accuracy?",
+      "How do AI response accuracy and response style jointly affect verification?"
+    ],
+    "methods": "Multi-stage human–AI interaction experiments, factorial experimental designs, psychological measures, and behavioral analysis.",
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": []
+  }
+]

@@ -1,0 +1,12 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {renderAllPapers,renderSelectedPapers} from '../site/scripts/publication-content.mjs';
+const root=new URL('../',import.meta.url),read=p=>readFile(new URL(p,root),'utf8');
+const papers=[{id:'fixture-paper-a',title:'TEST FIXTURE — Human–AI interaction',authors:['QA Author A'],year:2020,venue:'QA venue only',visibility:'published',domains:['humans'],keywords:['trust'],type:'Journal',featured:true,researchAreaIds:['human-ai-interaction'],abstract:'Isolated QA fixture. Not an actual lab paper.'},{id:'fixture-paper-b',title:'TEST FIXTURE — Autonomous systems',authors:['QA Author B'],year:2023,venue:'QA venue only',visibility:'published',domains:['ai'],keywords:['agents'],type:'Conference'},{id:'fixture-paper-c',title:'TEST FIXTURE — Collective interaction',authors:['QA Author C'],year:2025,venue:'QA venue only',visibility:'published',domains:['society'],keywords:['interaction'],type:'Journal'}];
+const research=JSON.parse(await read('site/src/content/research.json')),projects=JSON.parse(await read('site/dist/projects.json'));
+let app=await read('site/dist/app.js');const pages=JSON.parse(app.match(/^const pages = (.*);$/m)[1]);
+pages.publications.main=(await read('site/src/pages/publications.html')).replace('{{publications:selected}}',renderSelectedPapers(papers,[],research.areas)).replace('{{publications:all}}',renderAllPapers(papers,research.areas,projects)).replace('{{publications:count}}','3 isolated QA fixtures');
+app=app.replace(/^const pages = .*;$/m,'const pages = '+JSON.stringify(pages)+';').replace(/^const publicationSeed=.*;$/m,'const publicationSeed='+JSON.stringify(papers)+';').replace("fetch('/api/publications'","fetch('./publications.json'");
+const output=new URL('artifacts/publications/qa/',root);await mkdir(output,{recursive:true});
+await writeFile(new URL('app-fixture.js',output),app);await writeFile(new URL('publications.json',output),JSON.stringify(papers));
+let html=await read('site/dist/index.html');html=html.replaceAll('href="./','href="http://127.0.0.1:4173/').replace('src="./app.js"','src="./app-fixture.js"');html=html.replace('<body>','<body><p style="position:fixed;bottom:0;left:0;z-index:999;background:#fafaf7;color:#926B5B;padding:6px;font:12px system-ui">Isolated QA fixtures — not lab publications</p>');await writeFile(new URL('index.html',output),html);
+console.log('Generated isolated browser fixture. Production content is untouched.');

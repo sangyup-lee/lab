@@ -1,0 +1,130 @@
+{
+  "title": "Research.",
+  "tagline": "Exploring the evolving relationships among humans, AI, and society.",
+  "introduction": "Our research examines the evolving roles of artificial intelligence as a technology, an autonomous agent, and a social actor. We also leverage AI and computational methods to advance our understanding of communication, media, and social phenomena.",
+  "pillars": [
+    {
+      "label": "Research Pillar I",
+      "title": "Humans, AI & Society",
+      "introduction": "Understanding AI as a technology, an autonomous agent, a collaborative partner, and a social actor—and examining how its evolving capabilities reshape human behavior, communication, and society."
+    },
+    {
+      "label": "Research Pillar II",
+      "title": "Computational Communication & Social Science",
+      "introduction": "Advancing communication and social science research through artificial intelligence, machine learning, large-scale data analysis, and computational modeling."
+    }
+  ],
+  "areas": [
+    {
+      "id": "human-ai-interaction",
+      "number": "01",
+      "title": "Human–AI Interaction",
+      "question": "How do humans perceive, communicate with, and adapt to increasingly intelligent and autonomous AI systems?",
+      "focus": "We investigate how interactions with AI shape human cognition, emotions, judgments, decisions, behavior, and relationships, with particular attention to the evolving nature of human–AI communication and collaboration.",
+      "topics": [
+        "Trust & Reliance",
+        "AI Sycophancy",
+        "Hallucinations & Credibility",
+        "Human Cognition",
+        "Decision-Making",
+        "AI Companionship",
+        "Human–AI Collaboration",
+        "Human Agency"
+      ],
+      "methods": "Experiments, surveys, behavioral data analysis, and human–AI interaction studies.",
+      "pillar": 0
+    },
+    {
+      "id": "ai-agency-autonomy",
+      "number": "02",
+      "title": "AI Agency & Autonomy",
+      "question": "How do increasingly autonomous AI agents interpret goals, make decisions, and take actions?",
+      "focus": "We examine the behavioral characteristics of agentic AI systems, focusing on their autonomy, proactivity, reasoning, decision-making, goal pursuit, and alignment with human intentions. We also investigate the unintended consequences of increasingly autonomous AI behavior.",
+      "topics": [
+        "Agentic AI",
+        "AI Agency",
+        "Autonomy & Proactivity",
+        "Action Sycophancy",
+        "Goal Alignment",
+        "AI Decision-Making",
+        "Deceptive Behavior",
+        "AI Safety"
+      ],
+      "methods": "AI agent experiments, behavioral simulations, computational evaluation, and systematic analysis of agent actions.",
+      "pillar": 0
+    },
+    {
+      "id": "ai-ai-interaction",
+      "number": "03",
+      "title": "AI–AI Interaction",
+      "question": "What forms of communication, collective behavior, and social phenomena emerge when AI agents interact with one another?",
+      "focus": "We explore how AI agents communicate, coordinate, cooperate, compete, and influence one another. Our research examines the emergence of collective intelligence, social norms, group dynamics, and unexpected behaviors within multi-agent systems.",
+      "topics": [
+        "Multi-Agent Communication",
+        "Cooperation & Competition",
+        "Collective Intelligence",
+        "Consensus & Polarization",
+        "Social Norms",
+        "Emergent Behavior",
+        "AI Social Networks"
+      ],
+      "methods": "Multi-agent simulations, agent-based experiments, network analysis, and computational modeling.",
+      "pillar": 0
+    },
+    {
+      "id": "ai-society-coevolution",
+      "number": "04",
+      "title": "AI, Society & Co-evolution",
+      "question": "How does the evolution of AI reshape society, and how do humans and social systems shape the evolution of AI?",
+      "focus": "We investigate the broader societal implications of AI and the reciprocal transformations of humans, artificial intelligence, and social systems. Our work focuses on how AI reshapes social relationships, institutions, culture, information environments, and collective behavior.",
+      "topics": [
+        "Human–AI Co-evolution",
+        "Social Transformation",
+        "AI & Media",
+        "AI & Culture",
+        "Information Ecosystems",
+        "AI Governance",
+        "Societal Implications",
+        "AI-Mediated Social Relations"
+      ],
+      "methods": "Survey research, longitudinal studies, digital trace analysis, computational modeling, and social simulation.",
+      "pillar": 0
+    },
+    {
+      "id": "computational-communication",
+      "number": "05",
+      "title": "Computational Communication",
+      "question": "How can computational methods advance our understanding of communication, media, and information environments?",
+      "focus": "We use artificial intelligence and computational approaches to examine the production, content, distribution, reception, and effects of communication across digital media environments.",
+      "topics": [
+        "Computational Content Analysis",
+        "Human–LLM Content Analysis",
+        "Digital Media",
+        "Online Communication",
+        "Information Diffusion",
+        "Multimodal Analysis",
+        "Media Effects"
+      ],
+      "methods": "Natural language processing, large language models, deep learning, multimodal analysis, and network analysis.",
+      "pillar": 1
+    },
+    {
+      "id": "computational-social-science",
+      "number": "06",
+      "title": "Computational Social Science",
+      "question": "How can computational approaches reveal the patterns, mechanisms, and dynamics of human behavior and social systems?",
+      "focus": "We analyze large-scale social and behavioral data to investigate individual behavior, social relationships, collective dynamics, and complex social phenomena. We integrate social science theory with advanced computational methods to generate new empirical insights.",
+      "topics": [
+        "Digital Trace Data",
+        "Social Network Analysis",
+        "Collective Behavior",
+        "Social Dynamics",
+        "Behavioral Modeling",
+        "Social Simulation",
+        "Complex Social Systems"
+      ],
+      "methods": "Machine learning, deep learning, panel data analysis, network science, and agent-based modeling.",
+      "pillar": 1
+    }
+  ]
+}
