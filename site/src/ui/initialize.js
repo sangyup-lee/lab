@@ -1,6 +1,7 @@
 let disposeReveal = () => {};
 function initializePage() {
 disposeReveal();
+mountResearchMenu();
 const menu = document.querySelector('.menu');
 const navigation = document.getElementById('main-nav');
 function setMenu(open) {

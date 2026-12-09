@@ -20,6 +20,7 @@ function renderPage() {
     if (link.getAttribute('href') === '#/' + page.active) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
+  document.querySelector('.research-nav-toggle').dataset.active=String(['research','projects'].includes(page.active));
   // Replace controls so page initialization never accumulates listeners.
   const oldMenu = document.querySelector('.menu');
   oldMenu.replaceWith(oldMenu.cloneNode(true));

@@ -45,7 +45,7 @@
     "template": "publications.html"
   },
   "research": {
-    "title": "Research · CCAI Lab | Yonsei University",
+    "title": "Research Areas · CCAI Lab | Yonsei University",
     "active": "research",
     "template": "research.html"
   }

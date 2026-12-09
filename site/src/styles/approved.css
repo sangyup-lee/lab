@@ -202,3 +202,13 @@ body:has(.sub-page) .footer-end{border-color:#deded9}
 
 
 .sub-art{position:relative}.sub-art figcaption{padding-right:115px}.sub-motion-toggle{position:absolute;right:0;bottom:0;border:1px solid #deded9;background:#fafaf7;color:#233b60;padding:5px 9px;font-size:11px;cursor:pointer}.sub-motion-toggle:hover{border-color:#233b60}
+/* Research navigation disclosure: existing Areas and Projects routes remain intact. */
+.top .research-nav{position:relative;align-self:stretch;display:flex;align-items:center}
+.top .research-nav-toggle{position:relative;display:flex;align-items:center;gap:8px;border:0;background:transparent;color:#4e4e4e;font:inherit;font-size:13px;font-weight:550;padding:26px 0;cursor:pointer}
+.top .research-nav-toggle:hover,.top .research-nav-toggle[data-active="true"]{color:var(--blue)}
+.top .research-nav-toggle[data-active="true"]::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--blue)}
+.top .research-nav-chevron{width:5px;height:5px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg);margin-top:-3px}
+.top .research-nav-submenu{position:absolute;top:100%;left:-20px;min-width:150px;padding:10px 20px 14px;background:var(--bg);border:1px solid var(--line);z-index:4}
+.top .research-nav-submenu a{display:block;padding:10px 0;white-space:nowrap}
+.top .research-nav-submenu a[aria-current]::after{height:1px}
+@media(max-width:850px){.top .research-nav{display:block;align-self:start}.top .research-nav-toggle{padding:10px 0}.top .research-nav-submenu{position:static;border:0;min-width:0;padding:0 0 8px 14px}.top .research-nav-submenu a{padding:9px 0}.top .research-nav-toggle[data-active="true"]::after{height:1px}}
