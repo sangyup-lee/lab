@@ -1,3 +1,4 @@
+import {CCAIBrand} from './ccai-brand.mjs';
 import {contactMagneticFallback} from './contact-magnetic.mjs';
 import {renderHomeResearch,renderHomeProjects,renderHomePublications,renderHomePeople} from './home-content.mjs';
 import {mergePeople,publicPeople,renderPeopleSections,renderMemberProfile} from './people-content.mjs';
@@ -62,7 +63,7 @@ for (const [key,route] of Object.entries(routes)) {
     const cards=publicProjects.map(p=>renderProjectCard(p,false,true)).join('');
     html=html.replace('{{universe:cards}}',cards);
   }
-  html = resolveText(html);
+  html = resolveText(html).replaceAll('{{brand:ccai}}',CCAIBrand());
   if (/\{\{[^}]+\}\}/.test(html)) throw new Error(`Unresolved template in ${key}`);
   pages[key] = {title:route.title, active:route.active, main:html};
   const project=publicProjects.find(p=>p.id===key);
@@ -85,6 +86,7 @@ await cp(path.join(root,'src/styles/research-framework.css'),path.join(root,'dis
 await cp(path.join(root,'src/styles/project-content.css'),path.join(root,'dist/project-content.css'));
 await cp(path.join(root,'src/styles/publications.css'),path.join(root,'dist/publications.css'));
 await cp(path.join(root,'src/styles/people.css'),path.join(root,'dist/people.css'));
+await cp(path.join(root,'src/styles/brand.css'),path.join(root,'dist/brand.css'));
 await cp(path.join(root,'src/styles/contact.css'),path.join(root,'dist/contact.css'));
 const modules = ['ui/navigation.js','ui/initialize.js','motion/contact-magnetic.js','motion/home.js','motion/research-orbits.js','motion/emergent-convergence.js','motion/research-network.js','motion/symbiosis.js','motion/co-evolution-wave.js','motion/subpages.js','ui/publications.js','ui/people.js','motion/research-universe-model.js','motion/research-universe.js','ui/research-graphics.js','ui/research-area-graphics.js','router.js'];
 const js = '"use strict";\nconst peopleSeed='+JSON.stringify(peopleSeed).replaceAll('<','\\u003c')+';\nconst peoplePreviewSamples='+JSON.stringify(peoplePreviewSamples).replaceAll('<','\\u003c')+';\nconst researchData='+JSON.stringify(research).replaceAll('<','\\u003c')+';\nconst publicationPreviewSamples='+JSON.stringify(publicationPreviewSamples).replaceAll('<','\\u003c')+';\nconst publicationTimelineSamples='+JSON.stringify(publicationTimelineSamples).replaceAll('<','\\u003c')+';\nconst publicationSeed='+JSON.stringify(publications).replaceAll('<','\\u003c')+';\nconst emergentEarthGeography='+JSON.stringify(JSON.parse(await read('src/content/earth-particles.json')))+';\nconst projectSeed='+JSON.stringify(publicProjects).replaceAll('<','\\u003c')+';\nconst pages = ' + JSON.stringify(pages).replaceAll('<','\\u003c') + ';\n' +
@@ -93,9 +95,9 @@ await writeFile(path.join(root,'dist/app.js'),js);
 await writeFile(path.join(root,'dist/projects.json'),JSON.stringify(publicProjects));
 await writeFile(path.join(root,'dist/people.json'),JSON.stringify(peopleSeed));
 await writeFile(path.join(root,'dist/publications.json'),JSON.stringify(publications));
-const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css"><link rel="stylesheet" href="./project-content.css"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css"><link rel="stylesheet" href="./contact.css"></head><body>' +
+const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css"><link rel="stylesheet" href="./project-content.css"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css"><link rel="stylesheet" href="./contact.css"><link rel="stylesheet" href="./brand.css"></head><body>' +
   (await read('src/components/header.html')) + '<main id="main">' + pages.index.main + '</main>' +
   (await read('src/components/footer.html')) + '<script src="./app.js"></script></body></html>';
-await writeFile(path.join(root,'dist/index.html'),html);
+await writeFile(path.join(root,'dist/index.html'),html.replaceAll('{{brand:ccai}}',CCAIBrand()));
 await writeFile(path.join(root,'dist/build-info.json'),JSON.stringify({routes:Object.keys(pages),source:JSON.parse(await read('src/content/provenance.json'))},null,2));
 console.log(`Built ${Object.keys(pages).length} visitor routes and local project editor. No database or external dependencies.`);

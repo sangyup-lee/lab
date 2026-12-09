@@ -60,3 +60,10 @@
  .research-framework-page .research-orbits{margin-top:4px}
  .research-framework-page .research-orbits-stage{max-width:min(1100px,calc((100svh - 300px)*2.25))}
 }
+
+/* Option 06 — Modern Classic: only Research Pillar II initials are emphasized. */
+.research-framework-page .research-modern-classic{color:#222222;font-weight:600;font-style:normal}
+.research-framework-page .research-initial-computational{color:#315579}
+.research-framework-page .research-initial-communication{color:#508DC4}
+.research-framework-page .research-initial-social{color:#B27558}
+.research-framework-page .research-initial-science{color:#58856E}

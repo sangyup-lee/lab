@@ -70,3 +70,12 @@
  .hy-home .home-publication>.home-metadata{grid-row:6}
  .hy-home .home-publication>.hy-link{grid-row:7;margin-top:0;align-self:start}
 }
+
+/* Shared domain and Modern Classic colors; only matching word initials on Home. */
+.hy-home .home-research-grid .home-initial-human{color:#926B5B}
+.hy-home .home-research-grid .home-initial-ai{color:#648CB8}
+.hy-home .home-research-grid .home-initial-society{color:#64766A}
+.hy-home .home-research-grid .home-initial-computational{color:#315579}
+.hy-home .home-research-grid .home-initial-communication{color:#508DC4}
+.hy-home .home-research-grid .home-initial-social{color:#B27558}
+.hy-home .home-research-grid .home-initial-science{color:#58856E}

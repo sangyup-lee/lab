@@ -1,6 +1,6 @@
 import {ResearchAreaGraphic} from './research-area-graphic.mjs';
 const escape=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const titleMarkup=title=>escape(title).replace('Humans','<span class="research-humans">Humans</span>').replace('AI','<span class="research-ai">AI</span>').replace('Society','<span class="research-society">Society</span>');
+const titleMarkup=title=>title==='Computational Communication & Social Science'?'<span class="research-modern-classic"><span class="research-initial-computational">C</span>omputational <span class="research-initial-communication">C</span>ommunication &amp; <span class="research-initial-social">S</span>ocial <span class="research-initial-science">S</span>cience</span>':escape(title).replace('Humans','<span class="research-humans">Humans</span>').replace('AI','<span class="research-ai">AI</span>').replace('Society','<span class="research-society">Society</span>');
 export function researchRelatedProjects(area,projects){
  const related=projects.filter(p=>!p.deleted&&!['private','draft','archived'].includes(p.visibility)&&p.researchAreaIds?.includes(area.id));
  return related.length?`<div class="research-related"><h4>Related Projects</h4><ul class="related">${related.map(p=>`<li><a class="textlink" href="#/${escape(p.slug)}">${escape(p.title)}<span aria-hidden="true">↗</span></a></li>`).join('')}</ul></div>`:'';

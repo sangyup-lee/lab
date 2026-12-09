@@ -1,0 +1,11 @@
+:root{--ccai-brand-c1:#315579;--ccai-brand-c2:#926B5B;--ccai-brand-ai:#508DC4;--ccai-brand-lab:#222222}
+.ccai-brand{font-weight:700;font-style:normal}
+.ccai-brand .ccai-brand-c1{color:var(--ccai-brand-c1);font-weight:700}
+.ccai-brand .ccai-brand-c2{color:var(--ccai-brand-c2);font-weight:700}
+.ccai-brand .ccai-brand-ai{color:var(--ccai-brand-ai);font-weight:700}
+.ccai-brand .ccai-brand-lab{color:var(--ccai-brand-lab);font-weight:500}
+/* Match existing light footers so the exact brand colors remain legible. */
+body:has(.contact-page,.people-page,.publications-page) footer{background:#FAFAF7;color:#171717;border-top:1px solid #DEDED9}
+body:has(.contact-page,.people-page,.publications-page) .footer-main p,body:has(.contact-page,.people-page,.publications-page) .footer-end{color:#666666}
+body:has(.contact-page,.people-page,.publications-page) .footer-main nav{color:#233B60}
+body:has(.contact-page,.people-page,.publications-page) .footer-end{border-color:#DEDED9}
