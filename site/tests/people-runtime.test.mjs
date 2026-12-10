@@ -98,3 +98,24 @@ test('Community switches and Space pauses without the removed labels, member but
  e.canvas.emit('keydown',{key:' ',preventDefault(){}});assert.equal(e.frames.size,1);
  vm.runInContext('disposePeople()',e.context);assert.equal(e.frames.size,0);
 });
+
+
+test('Attract switch pulls nodes toward the cursor, bounds the pull and resets on remount',()=>{
+ const e=environment();
+ for(const p of [{x:450,y:190},{x:451,y:190},{x:500,y:220},{x:600,y:230}]){
+  e.context.point=p;
+  const result=vm.runInContext('({repel:communityPointerWarp(point,450,190,1,1),attract:communityPointerWarp(point,450,190,1,-1)})',e.context);
+  const distance=q=>Math.hypot(q.x-450,q.y-190);
+  assert.ok(Number.isFinite(result.attract.x)&&Number.isFinite(result.attract.y));
+  assert.ok(distance(result.attract)<=distance(p));
+  assert.ok(distance(result.attract)>=distance(p)*.3-1e-9);
+  if(distance(p)>0)assert.ok(distance(result.attract)<distance(result.repel));
+ }
+ e.observers[0].cb([{isIntersecting:true}]);e.step(100);
+ e.canvas.emit('pointermove',{pointerType:'mouse',clientX:500,clientY:160});
+ e.root.emit('click',{target:{closest:()=>({dataset:{peoplePointerMode:'attract'},hasAttribute:()=>false})}});
+ for(let t=150;t<4150;t+=50)e.step(t);
+ const attracted=e.arcs.map(p=>({...p}));assert.ok(attracted.length>0);
+ vm.runInContext('mountPeople()',e.context);assert.ok(e.frames.size===0); // waits for visibility; no stale loop
+ vm.runInContext('disposePeople()',e.context);assert.equal(e.frames.size,0);
+});

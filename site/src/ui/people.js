@@ -1,4 +1,10 @@
 let livePeople=peopleSeed,peopleProjects=projectSeed,peoplePublications=publicationSeed,disposePeople=()=>{};
+// Same field for center nodes, satellites and connecting curves.
+function communityPointerWarp(p,mx,my,force,direction=1){
+ const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy),push=76*Math.exp(-d*d/36000)*force;
+ const amount=direction>=0?push*direction:-Math.min(push*-direction*2,(d+24)*.7);
+ return communityConstrainPoint({...p,x:p.x+dx/(d+24)*amount,y:p.y+dy/(d+24)*amount});
+}
 function memberRelations(members){
  const actual=publicPeople(members),route=location.hash.split('/')[1]||'';
  document.querySelectorAll('[data-people-related]').forEach(e=>e.remove());
@@ -20,7 +26,7 @@ function mountPeople(){
   for(const el of portraits){el.dataset.portraitMotion='false';portraitObserver.observe(el);}
  }
 
- let mx=450,my=190,tx=450,ty=190,force=0,target=0;
+ let mx=450,my=190,tx=450,ty=190,force=0,target=0,pointerDirection=1,pointerDirectionTarget=1;
  const members=()=>{const actual=publicPeople(livePeople);return [...actual,...(actual.some(p=>p.category!=='pi')?[]:peoplePreviewSamples)];};
  const e=pubEscape;
  function updatePages(){for(const key of Object.keys(pages))if(key.startsWith('person-'))delete pages[key];for(const p of members())pages['person-'+p.id]=renderMemberProfile(p,researchData,peopleProjects,peoplePublications);}
@@ -31,7 +37,7 @@ function mountPeople(){
  scene=mode==='visual'?communityVisual(time,time*.45):communityMembers(members(),peopleProjects,peoplePublications,time,time*.45);
  scene=communityClusterMotion(scene,time);
  // Apply the same local field to nodes, satellites and ties; retain projected positions for hit testing.
- const warp=p=>{const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy),push=76*Math.exp(-d*d/36000)*force;return communityConstrainPoint({...p,x:p.x+dx/(d+24)*push,y:p.y+dy/(d+24)*push});};
+ const warp=p=>communityPointerWarp(p,mx,my,force,pointerDirection);
  const centers=scene.centers.map(a=>({...warp(a),particles:a.particles.map((p,j)=>{const drift=communityParticleDrift(time,a.i,j);return warp({...p,x:p.x+drift.x,y:p.y+drift.y});})}));
  scene={centers,links:scene.links.map(l=>{const c=warp({x:l.cx,y:l.cy});return {...l,a:centers[l.a.i],b:centers[l.b.i],cx:c.x,cy:c.y};})};
  scene=communityDistanceLinks(scene,time,linkFade,mode==='community');
@@ -42,7 +48,7 @@ function mountPeople(){
  ctx.beginPath();ctx.arc(a.x,a.y,a.orbit,0,Math.PI*2);ctx.strokeStyle=a.color;ctx.globalAlpha=.3*dim;ctx.lineWidth=.9;ctx.stroke();}
  ctx.globalAlpha=1;
  }
- function tick(stamp){frame=0;if(!alive||!visible||document.hidden||paused||reduced.matches){last=0;return;}const dt=last?Math.min(50,stamp-last):0;time+=dt;last=stamp;const follow=mode==='community'?1000:360,rise=mode==='community'?1600:700;mx+=(tx-mx)*(1-Math.exp(-dt/follow));my+=(ty-my)*(1-Math.exp(-dt/follow));force+=(target-force)*(1-Math.exp(-dt/(target>force?rise:1500)));draw();frame=requestAnimationFrame(tick);}
+ function tick(stamp){frame=0;if(!alive||!visible||document.hidden||paused||reduced.matches){last=0;return;}const dt=last?Math.min(50,stamp-last):0;time+=dt;last=stamp;const follow=mode==='community'?1000:360,rise=mode==='community'?1600:700;mx+=(tx-mx)*(1-Math.exp(-dt/follow));my+=(ty-my)*(1-Math.exp(-dt/follow));force+=(target-force)*(1-Math.exp(-dt/(target>force?rise:1500)));pointerDirection+=(pointerDirectionTarget-pointerDirection)*(1-Math.exp(-dt/500));draw();frame=requestAnimationFrame(tick);}
  function schedule(){cancelAnimationFrame(frame);frame=0;last=0;if(reduced.matches)force=target=0;draw();if(alive&&visible&&!document.hidden&&!paused&&!reduced.matches)frame=requestAnimationFrame(tick);}
  function setMode(next){clearTimeout(fadeTimer);if(!stage||mode===next)return;stage.classList.add('is-fading');fadeTimer=setTimeout(()=>{mode=next;linkFade.alphas.clear();linkFade.time=null;root.querySelectorAll('[data-people-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.peopleMode===mode)));const controls=root.querySelector('.people-community-controls'),note=root.querySelector('.people-mode-note');if(controls){controls.setAttribute('aria-hidden',String(mode!=='community'));controls.inert=mode!=='community';}if(note)note.textContent=mode==='visual'?'Generative art · not actual member counts or collaborations':members().some(p=>p.demo)?'Local preview · includes '+members().filter(p=>p.demo).length+' demo members · only recorded collaborations are connected':'Member data · only recorded collaborations are connected';canvas.setAttribute('aria-label',mode==='visual'?'Abstract research community: 12 clusters, not actual member counts or collaborations. Press Space to pause or play.':'Research community. Select a node or use Locate in community on a member card. Press Space to pause or play.');tip.hidden=true;schedule();stage.classList.remove('is-fading');},reduced.matches?0:180);}
  function select(id,scroll=false){selectedId=id;updateSelection();draw();if(scroll)document.getElementById(id)?.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'center'});}
@@ -51,7 +57,7 @@ function mountPeople(){
  on(canvas,'keydown',event=>{if(event.key!==' ')return;event.preventDefault();paused=!paused;schedule();});
  on(canvas,'pointercancel',()=>{target=0;});
  on(canvas,'pointerleave',()=>{target=0;hoverId='';tip.hidden=true;if(paused||reduced.matches)draw();});on(canvas,'click',event=>{const a=hit(event);if(a)select(a.member.id,true);});
- on(root,'click',event=>{const button=event.target.closest('button');if(!button)return;if(button.dataset.peopleMode)setMode(button.dataset.peopleMode);if(button.dataset.communitySelect)select(button.dataset.communitySelect,true);if(button.dataset.communityLocate){setMode('community');select(button.dataset.communityLocate);root.querySelector('.people-community')?.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'start'});}if(button.hasAttribute('data-people-clear'))select('');if(button.hasAttribute('data-people-reset')){time=0;linkFade.alphas.clear();linkFade.time=null;force=target=0;hoverId='';tip.hidden=true;select('');}if(button.hasAttribute('data-people-pause')){paused=!paused;button.textContent=paused?'Play motion':'Pause motion';button.setAttribute('aria-pressed',String(paused));schedule();}});
+ on(root,'click',event=>{const button=event.target.closest('button');if(!button)return;if(button.dataset.peoplePointerMode){pointerDirectionTarget=button.dataset.peoplePointerMode==='attract'?-1:1;root.querySelectorAll('[data-people-pointer-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));if(paused||reduced.matches){pointerDirection=pointerDirectionTarget;draw();}}if(button.dataset.peopleMode)setMode(button.dataset.peopleMode);if(button.dataset.communitySelect)select(button.dataset.communitySelect,true);if(button.dataset.communityLocate){setMode('community');select(button.dataset.communityLocate);root.querySelector('.people-community')?.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'start'});}if(button.hasAttribute('data-people-clear'))select('');if(button.hasAttribute('data-people-reset')){time=0;linkFade.alphas.clear();linkFade.time=null;force=target=0;hoverId='';tip.hidden=true;select('');}if(button.hasAttribute('data-people-pause')){paused=!paused;button.textContent=paused?'Play motion':'Pause motion';button.setAttribute('aria-pressed',String(paused));schedule();}});
  on(root,'pointerover',event=>{const card=event.target.closest('[data-person]');if(card){hoverId=card.dataset.person;draw();}});on(root,'pointerout',event=>{const card=event.target.closest('[data-person]');if(card&&!card.contains(event.relatedTarget)){hoverId='';draw();}});on(root,'focusin',event=>{const card=event.target.closest('[data-person]');if(card){hoverId=card.dataset.person;draw();}});on(root,'focusout',()=>{hoverId='';draw();});
  on(document,'visibilitychange',()=>{schedule();syncPortraits();});on(reduced,'change',()=>{schedule();syncPortraits();});
  const observer=stage?new IntersectionObserver(records=>{visible=records[0].isIntersecting;schedule();},{threshold:.01}):null;observer?.observe(stage);const resize=stage?new ResizeObserver(draw):null;resize?.observe(stage);

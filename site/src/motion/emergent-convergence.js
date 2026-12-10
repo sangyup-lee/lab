@@ -69,6 +69,11 @@ function emergentWander(index,t,seed){
  const time=t/(1600+unit(71)*1800),ramp=1-Math.exp(-t*.001);
  return {x:noise(time+unit(72)*30,10)*(42+unit(73)*32)*ramp,y:noise(time*.83+unit(74)*30,100)*(24+unit(75)*20)*ramp};
 }
+// Preserve the original repulsion; magnetic mode approaches without collapsing dots.
+function emergentPointerInfluence(distance,blend,pointer,direction=1){
+ const strength=45*Math.exp(-distance*distance/(2*130*130))*pointer.strength*(1-.7*blend);
+ return direction>=0?strength*direction:-Math.min(distance*.72,strength*-direction*2.4);
+}
 // User-supplied Emergent Convergence equation, in 1000 × 380 logical pixels.
 function drawEmergentConvergence(ctx,t,effects=null){
  const colors = ['#926B5B', '#648CB8', '#64766A'];
@@ -111,7 +116,7 @@ function drawEmergentConvergence(ctx,t,effects=null){
        const pointer=effects.pointer;
        if(pointer&&pointer.strength>0&&!effects.rotation?.dragging){
          const dx=x-pointer.x,dy=y-pointer.y,d=Math.hypot(dx,dy);
-         const influence=45*Math.exp(-d*d/(2*130*130))*pointer.strength*(1-.7*blend);
+         const influence=emergentPointerInfluence(d,blend,pointer,effects.interaction?.direction??1);
          x+=(d>.001?dx/d:Math.cos(phase))*influence;
          y+=(d>.001?dy/d:Math.sin(phase))*influence;
        }
@@ -131,7 +136,7 @@ function drawEmergentConvergence(ctx,t,effects=null){
      const pointer=effects.pointer;
      if(pointer&&pointer.strength>0&&!effects.rotation?.dragging){
        const dx=p.x-pointer.x,dy=p.y-pointer.y,d=Math.hypot(dx,dy);
-       const influence=45*Math.exp(-d*d/(2*130*130))*pointer.strength*(1-.7*blend);
+       const influence=emergentPointerInfluence(d,blend,pointer,effects.interaction?.direction??1);
        p.x+=(d>.001?dx/d:Math.cos(i))*influence;p.y+=(d>.001?dy/d:Math.sin(i))*influence;
      }
      // Position follows the base breakup; visibility has its own later clock.
@@ -164,7 +169,9 @@ function mountEmergentConvergence(){
  let time=0,last=null,raf=0,visible=true;
  const pointer={x:500,y:190,targetX:500,targetY:190,strength:0,target:0};
  const rotation={yaw:0,pitch:0,targetYaw:0,targetPitch:0,dragging:false};
- const effects={seed:Math.random()*1000,pointer,earth:createEmergentEarth(),detailEarth:createEmergentEarth(emergentEarthGeography.detailPoints),rotation};
+ const interaction={direction:1,target:1};
+ const modes=[...document.querySelectorAll('#emergent-convergence [data-pointer-mode]')];
+ const effects={seed:Math.random()*1000,pointer,interaction,earth:createEmergentEarth(),detailEarth:createEmergentEarth(emergentEarthGeography.detailPoints),rotation};
  effects.detailParents=createEmergentDetailParents(effects.earth,effects.detailEarth);
  let dragId=null,dragX=0,dragY=0;
  function draw(){c.dataset.earthReady=String(emergentEarthBlend(time)===1&&!mq.matches);drawEmergentConvergence(ctx,time,effects)}
@@ -174,6 +181,7 @@ function mountEmergentConvergence(){
    const follow=1-Math.exp(-dt*.008),fade=1-Math.exp(-dt*.005);
    pointer.x+=(pointer.targetX-pointer.x)*follow;pointer.y+=(pointer.targetY-pointer.y)*follow;
    pointer.strength+=(pointer.target-pointer.strength)*fade;
+   interaction.direction+=(interaction.target-interaction.direction)*fade;
    rotation.yaw+=(rotation.targetYaw-rotation.yaw)*follow;rotation.pitch+=(rotation.targetPitch-rotation.pitch)*follow;
    last=now;draw();raf=requestAnimationFrame(tick);
  }
@@ -214,11 +222,17 @@ function mountEmergentConvergence(){
    const scale=Math.min(c.width/1000,c.height/380);
    ctx.setTransform(scale,0,0,scale,(c.width-1000*scale)/2,(c.height-380*scale)/2);draw();
  }
+ function modeChange(e){
+   const mode=e.currentTarget.dataset.pointerMode;interaction.target=mode==='attract'?-1:1;
+   for(const button of modes)button.setAttribute('aria-pressed',String(button.dataset.pointerMode===mode));
+   if(mq.matches){interaction.direction=interaction.target;draw();}
+ }
+ for(const button of modes)button.addEventListener('click',modeChange);
  const ro=new ResizeObserver(resize);ro.observe(c);
  const io=new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()});io.observe(c);
  mq.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
  c.addEventListener('pointermove',move);c.addEventListener('pointerleave',leave);c.addEventListener('pointercancel',cancel);
  c.addEventListener('pointerdown',down);c.addEventListener('pointerup',endDrag);c.addEventListener('lostpointercapture',endDrag);
  resize();sync();
- disposeEmergentConvergence=()=>{endDrag();cancelAnimationFrame(raf);ro.disconnect();io.disconnect();mq.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);c.removeEventListener('pointermove',move);c.removeEventListener('pointerleave',leave);c.removeEventListener('pointercancel',cancel);c.removeEventListener('pointerdown',down);c.removeEventListener('pointerup',endDrag);c.removeEventListener('lostpointercapture',endDrag);};
+ disposeEmergentConvergence=()=>{for(const button of modes)button.removeEventListener('click',modeChange);endDrag();cancelAnimationFrame(raf);ro.disconnect();io.disconnect();mq.removeEventListener('change',sync);document.removeEventListener('visibilitychange',sync);c.removeEventListener('pointermove',move);c.removeEventListener('pointerleave',leave);c.removeEventListener('pointercancel',cancel);c.removeEventListener('pointerdown',down);c.removeEventListener('pointerup',endDrag);c.removeEventListener('lostpointercapture',endDrag);};
 }
