@@ -1,0 +1,11 @@
+.particle-distribution-toggle{--particle-navy:var(--ccai-brand-c1,#315579);display:inline-flex;align-items:center;padding:2px;border:1px solid #d8dedf;border-radius:999px;background:#fafaf7;isolation:isolate}
+.particle-distribution-toggle .particle-mode-button{display:grid;place-items:center;width:44px;height:28px;min-width:44px;box-sizing:border-box;margin:0;padding:2px;border:0;border-radius:999px;background:#fafaf7;color:var(--particle-navy);cursor:pointer;touch-action:manipulation;transition:color 300ms ease,background-color 300ms ease;-webkit-tap-highlight-color:transparent}
+.particle-distribution-toggle .particle-mode-button[aria-pressed="true"]{background:var(--particle-navy);color:#fff}
+.particle-distribution-toggle .particle-mode-button:focus-visible{outline:2px solid var(--particle-navy);outline-offset:4px}
+.particle-distribution-toggle .particle-mode-button .particle-mode-icon{display:block;width:24px;height:24px;max-width:24px;flex:none;fill:currentColor;overflow:visible;pointer-events:none}
+.particle-distribution-toggle .particle-mode-icon g{transform-origin:12px 12px;transition:transform 300ms ease}
+@media(hover:hover) and (pointer:fine){
+ .particle-distribution-toggle .particle-mode-button:hover .particle-mode-icon-repel g{transform:scale(1.16)}
+ .particle-distribution-toggle .particle-mode-button:hover .particle-mode-icon-attract g{transform:scale(.78)}
+}
+@media(prefers-reduced-motion:reduce){.particle-distribution-toggle .particle-mode-button,.particle-distribution-toggle .particle-mode-icon g{transition:none}.particle-distribution-toggle .particle-mode-icon g{transform:none!important}}
