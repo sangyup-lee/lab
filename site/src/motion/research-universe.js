@@ -53,8 +53,7 @@ function mountResearchUniverse(){
  function updateTooltip(){
    const p=screen.find(p=>p.id===hovered&&p.matched);if(tooltip.hidden!==!p)tooltip.hidden=!p;if(!p)return;
    const key=revision+'|'+p.id;if(tooltipKey!==key){
-    tooltipKey=key;const areas=(researchData.areas||[]).filter(a=>(p.researchAreaIds||[]).includes(a.id)).map(a=>a.title),tags=projectTagDefinitions().filter(tag=>projectTagIds(p).includes(tag.id)).map(tag=>tag.title);
-    tooltip.innerHTML='<span>'+projectEscape(p.title)+'</span>'+((areas.length||tags.length)?'<small>'+[areas.join(' · '),tags.join(' · ')].filter(Boolean).map(projectEscape).join('<br>')+'</small>':'');tooltipMeasure=true;
+    tooltipKey=key;tooltip.textContent=p.title;tooltipMeasure=true;
    }
    if(tooltipMeasure){tooltipWidth=tooltip.offsetWidth||250;tooltipHeight=tooltip.offsetHeight||70;tooltipMeasure=false;}
    const left=Math.max(4,Math.min(w-tooltipWidth-4,p.x+16))+'px',top=Math.max(4,Math.min(h-tooltipHeight-4,p.y-tooltipHeight-16))+'px';
