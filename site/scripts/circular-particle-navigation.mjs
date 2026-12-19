@@ -1,7 +1,7 @@
 // Decorative particles only; native links keep navigation usable without JavaScript.
 export function CircularParticleNavigation(mode){
  if(!['expand','converge'].includes(mode))throw new Error('Unknown particle navigation mode');
- const expand=mode==='expand',label=expand?'Projects':'Areas',href=expand?'#/projects':'#/research';
+ const expand=mode==='expand',label=expand?'Projects':'Research Areas',href=expand?'#/projects':'#/research';
  const colors=['#315579','#648CB8','#926B5B','#64766A'];
  const dots=Array.from({length:28},(_,i)=>{
   const phase=i*2.399963,r=(expand?21:12)*Math.sqrt((i+.5)/28);
