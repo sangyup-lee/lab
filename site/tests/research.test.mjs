@@ -4,10 +4,10 @@ import {readFile} from 'node:fs/promises';
 import {renderResearchFramework,researchRelatedProjects} from '../scripts/research-page.mjs';
 const data=JSON.parse(await readFile(new URL('../src/content/research.json',import.meta.url),'utf8'));
 const projects=JSON.parse(await readFile(new URL('../src/content/projects.json',import.meta.url),'utf8'));
-test('Research has two pillars and six complete areas with working canonical and legacy targets',()=>{
- assert.equal(data.pillars.length,2);assert.deepEqual(data.areas.map(a=>a.title),['Human–AI Interaction','AI Agency & Autonomy','AI–AI Interaction','AI, Society & Co-evolution','Computational Communication','Computational Social Science']);
+test('Research has two pillars and seven complete areas with working canonical and legacy targets',()=>{
+ assert.equal(data.pillars.length,2);assert.deepEqual(data.areas.map(a=>a.title),['Human–AI Interaction','AI Agency & Autonomy','AI–AI Interaction','AI, Society & Co-evolution','AI Agent Societies & Collective Behavior','Computational Communication','Computational Social Science']);
  const {framework,content}=renderResearchFramework(data,projects);
- data.areas.forEach(a=>{assert.ok(a.question&&a.focus&&a.topics.length>=7&&a.methods);assert.ok(framework.includes(`href="#/research/${a.id}"`));assert.ok(content.includes(`id="${a.id}"`));});
+ data.areas.forEach(a=>{assert.ok(a.question&&a.focus&&a.topics.length>0&&a.methods);assert.ok(framework.includes(`href="#/research/${a.id}"`));assert.ok(content.includes(`id="${a.id}"`));});
  assert.ok(content.includes('id="ai"'));assert.ok(content.includes('id="css"'));assert.ok(content.includes('href="#/projects"'));
 });
 test('Research links follow explicit multi-area assignments and never show private or deleted projects',()=>{

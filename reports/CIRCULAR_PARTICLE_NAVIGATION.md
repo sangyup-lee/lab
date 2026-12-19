@@ -67,3 +67,11 @@ Validation:
 - Actual browser: both modes initialized; top-left and bottom-right cursor positions produce opposite smoothly changing shadow vectors; depth changes particle radius; background remains transparent; leaving clears shadow alpha. Original 60px disc and title center alignment verified. Scrolling icon offscreen leaves particle markup unchanged. Both navigation directions work; mobile 390 x 667 has no horizontal overflow. No captured browser errors.
 - Physical touch, actual OS reduced-motion switching and full-site performance benchmarks not performed; lifecycle settings tested with a controlled runtime harness.
 - No GitHub push or public deployment for this update.
+
+
+## Core & Satellite Particle Cluster (Projects page only)
+Changed the Explore Research Areas destination icon to three asymmetrically placed cores with nine satellites each (30 particles total). Cores use Brown #926B5B, Blue #648CB8 and Green #64766A, with subtle satellite tints/opacity and core/satellite radius ratios 2.5–3.5. No connecting lines. The 60px disc, layout, transparent background, tooltip and destination are unchanged.
+
+The clustered mode has slow core drift and higher positional inertia; satellites follow their actual core position with independent non-orbital ambient offsets. Hover converges each satellite toward its own core with localized cursor response. Shared collision/boundary handling prevents core collision. Core virtual depth and shadows are larger/softer than satellite shadows. Existing offscreen/reduced-motion/router cleanup reused. Explore Research Projects on Research Areas remains the original independent field: full component markup and motion targets were compared against HEAD and are unchanged.
+
+Build and whitespace checks passed. Four particle model/runtime tests plus three navigation tests passed (7 total), covering 3 cores/27 satellites, size ratios, spacing, core separation, satellite group radius, larger core shadows and clustered runtime initialization/disposal. Browser verified both structures, dynamic shadow/radius updates, original tooltip and navigation, mobile 390 x 667 at 60px with no overflow, and no captured console errors. Physical touch and OS reduced-motion switching were not rerun. No GitHub push/deployment.
