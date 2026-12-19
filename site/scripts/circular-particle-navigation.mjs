@@ -9,5 +9,5 @@ export function CircularParticleNavigation(mode){
   const f=n=>n.toFixed(3);
   return `<circle cx="${f(30+x)}" cy="${f(30+y)}" r="${f(.8+1.15*(.5+.5*Math.sin(i*1.71))**3)}" fill="${colors[i%4]}" opacity="${f(.5+.38*(.5+.5*Math.cos(i*.73)))}" style="--particle-dx:${f(x*(scale-1))}px;--particle-dy:${f(y*(scale-1))}px;--particle-delay:${i%5*6}ms"/>`;
  }).join('');
- return `<a class="circular-particle-navigation" data-particle-navigation="${mode}" href="${href}" aria-label="${label}"><span class="circular-particle-navigation-disc"><svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true" focusable="false">${dots}</svg></span><span class="circular-particle-navigation-label" aria-hidden="true"><span class="circular-particle-navigation-tooltip">${label}</span></span></a>`;
+ return `<a class="circular-particle-navigation" data-particle-navigation="${mode}" href="${href}" aria-label="${label}"><span class="circular-particle-navigation-disc"><svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true" focusable="false">${dots}</svg></span><span class="circular-particle-navigation-label" aria-hidden="true"><span class="circular-particle-navigation-tooltip">${label} <span aria-hidden="true">↗</span></span></span></a>`;
 }

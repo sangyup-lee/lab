@@ -27,3 +27,19 @@ Build and whitespace checks passed. Actual browser: desktop gap approximately 58
 Changed the two labels to Explore Research Projects / Explore Research Areas, hidden at rest and shown on hover or keyboard focus. Tooltips use nowrap and max-content width. Kept the original label slot height so icon placement and Hero geometry do not shift. Accessible link names match the tooltip wording. Build CSS cache version updated.
 
 Build and whitespace checks passed. Particle SVG output compared against HEAD is identical in both modes. Browser verified hidden/hover-visible/leave-hidden behavior, exact wording, one-line text, automatically differing widths (about 162px / 149px), keyboard focus visibility, both navigation routes, and mobile 390 x 667 without horizontal overflow. Main animations unchanged. Full-site regression and physical touch not rerun. No push/deployment performed for this update.
+
+
+## Circle/title alignment correction
+Removed the invisible tooltip label from normal layout flow and positioned it beneath the relatively positioned link. Flex alignment now centers the 60px circle itself against the H1 rather than the circle-plus-tooltip block, correcting an approximately 12px upward offset. Spacing, particle SVG and animations unchanged. CSS cache version advanced.
+
+Build and whitespace checks passed. Browser measurements: circle and H1 box centers differ by less than 0.01px on both pages, at desktop and mobile 390 x 667. Mobile has no horizontal overflow; navigation verified. Full-site regression not rerun. No push/deployment for this correction.
+
+
+## Borderless Particle Navigation
+Removed the disc border and default fill. Hover now uses exactly rgba(67,92,122,0.035) with a 300ms background transition. Replaced the old 1px border with transparent internal spacing so the 60px outer size and SVG content dimensions stay unchanged. Existing organic multicolor particle layouts, transform transitions, tooltips, link destinations, focus indicator and corrected title alignment preserved. No other page content changed.
+
+Build and whitespace checks passed. Actual browser verified transparent idle background, zero border, exact hover RGBA, 0.3s transition, visible hover tooltip, 60px size, Projects navigation and keyboard focus indicator. Main animation code unchanged; full-site regression and physical touch not rerun. No push/deployment for this update.
+
+
+## Tooltip navigation arrow
+Appended a decorative diagonal arrow (↗) after the existing tooltip text in both modes. Accessible names, tooltip visibility/nowrap/auto-width, icon graphics and destinations unchanged. Build and two-mode output checks passed; browser visual checks were not rerun for this text-only change. No push/deployment.
