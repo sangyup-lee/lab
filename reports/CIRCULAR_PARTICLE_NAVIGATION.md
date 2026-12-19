@@ -15,3 +15,9 @@ No GitHub push or public deployment performed.
 Moved navigation slots immediately after the Hero headers for narrow-screen flow. Desktop positioning now uses a viewport-height-aware top offset, capped at 420px, so both icons are fully visible on initial entry. Mobile keeps the navigation below the introduction and before the main animation without overlap. Changed Areas to Research Areas and widened the label container; circle remains 60px.
 
 Build passed. Browser verified both complete icons inside the first viewport at default desktop 720px height and mobile 390 x 667, no horizontal overflow, and both keyboard navigation routes. Projects mobile canvas remains 310px tall. Main animation source and sizing styles unchanged. Broader full-site regression was not rerun. No push or public deployment performed for this update.
+
+
+## Title-side placement update
+Moved both particle links into shared flex rows beside their respective H1 titles. Responsive spacing is 24–64px, with the circle and existing label preserved. Removed the previous viewport-positioned slots. Mobile Research Areas wraps within its available title width while the icon remains on the right; font sizes were not changed.
+
+Build and whitespace checks passed. Actual browser: desktop gap approximately 58px, mobile 390 x 667 gap 24px; both icons visible in the initial viewport with no horizontal overflow. Both keyboard navigation directions verified. Main animation code and sizing styles unchanged. No push or deployment performed for this update.
