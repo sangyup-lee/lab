@@ -21,3 +21,9 @@ Build passed. Browser verified both complete icons inside the first viewport at 
 Moved both particle links into shared flex rows beside their respective H1 titles. Responsive spacing is 24–64px, with the circle and existing label preserved. Removed the previous viewport-positioned slots. Mobile Research Areas wraps within its available title width while the icon remains on the right; font sizes were not changed.
 
 Build and whitespace checks passed. Actual browser: desktop gap approximately 58px, mobile 390 x 667 gap 24px; both icons visible in the initial viewport with no horizontal overflow. Both keyboard navigation directions verified. Main animation code and sizing styles unchanged. No push or deployment performed for this update.
+
+
+## Tooltip wording update
+Changed the two labels to Explore Research Projects / Explore Research Areas, hidden at rest and shown on hover or keyboard focus. Tooltips use nowrap and max-content width. Kept the original label slot height so icon placement and Hero geometry do not shift. Accessible link names match the tooltip wording. Build CSS cache version updated.
+
+Build and whitespace checks passed. Particle SVG output compared against HEAD is identical in both modes. Browser verified hidden/hover-visible/leave-hidden behavior, exact wording, one-line text, automatically differing widths (about 162px / 149px), keyboard focus visibility, both navigation routes, and mobile 390 x 667 without horizontal overflow. Main animations unchanged. Full-site regression and physical touch not rerun. No push/deployment performed for this update.
