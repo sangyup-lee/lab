@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FAFAF7">
+<title>Organic Research Convergence — Atmospheric · Soft Fade Edition · CCAI Lab</title>
+<style>
+  :root { color-scheme: light; background: #FAFAF7; color: #435C7A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: clamp(12px, 3vw, 36px); font-family: Arial, sans-serif; }
+  .oc-shell { max-width: 1120px; margin: 0 auto; background: #FAFAF7; border-radius: 8px; padding: 23px 10px 16px; color: #435C7A; }
+  .oc-heading { text-align: center; letter-spacing: 2.2px; font-size: 10px; color: #899089; }
+  .oc-stage { position: relative; }
+  #oc-canvas { display: block; width: 100%; height: 390px; touch-action: pan-y; }
+  #oc-canvas:focus-visible, button:focus-visible { outline: 2px solid #648CB8; outline-offset: 3px; }
+  #oc-tooltip { position: absolute; display: none; pointer-events: none; max-width: 190px; padding: 8px 10px; background: #435C7A; color: #FAFAF7; border-radius: 4px; font-size: 10px; line-height: 1.5; z-index: 2; }
+  .oc-legend { display: flex; justify-content: center; gap: 25px; margin-bottom: 17px; font: 14px Georgia, serif; }
+  .oc-legend span { display: flex; align-items: center; gap: 7px; }
+  .oc-legend i { width: 7px; height: 7px; border-radius: 50%; }
+  .oc-controls { display: flex; justify-content: center; gap: 7px; margin-bottom: 18px; }
+  .oc-controls button { background: transparent; border: 1px solid #DDDCD5; border-radius: 4px; padding: 7px 12px; color: #435C7A; cursor: pointer; font-size: 11px; }
+  .oc-controls button:hover { background: #EBEDE7; }
+  .oc-detail { border-top: 1px solid #E2E3DC; margin: auto; max-width: 550px; padding: 20px 7px 7px; text-align: center; min-height: 85px; }
+  #oc-name { font: 19px/1.4 Georgia, serif; }
+  #oc-sub { font-size: 11px; color: #81857F; margin-top: 7px; line-height: 1.6; }
+  #oc-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+  #oc-tags span { padding: 4px 7px; background: #E9EDE7; border-radius: 3px; color: #64766A; font-size: 10px; }
+  .oc-note { margin: 28px auto 0; max-width: 550px; text-align: center; font-size: 10px; color: #898984; line-height: 1.6; }
+</style>
+</head>
+<body>
+<!--
+  Codex reference: Organic Research Convergence — Atmospheric · Soft Fade Edition
+  Atmospheric spheres and glow are cached, borderless radial-gradient sprites.
+  Preserve the sprite color stops and hover interpolation for visual fidelity.
+  This is a self-contained visual reference, not a production-site replacement.
+  Preserve surface(), project(), ribbon profiles, palette and depth ordering
+  when integrating. The current 20 titles and public project tags are included.
+  Lane indices (g) are illustrative, NOT verified H–A–S assignment weights.
+  Replace the reference dataset with the website's canonical project source;
+  adapt filters, project IDs, routing and Locate in universe to that source.
+  Decorative particle count and thread density are independent of project count.
+  No libraries or network access are needed for the visualization. Project links open the public website.
+-->
+<main class="oc-shell">
+  <div class="oc-heading">INTERCONNECTED RESEARCH</div>
+  <div class="oc-stage">
+    <canvas id="oc-canvas" tabindex="0" aria-label="Three organic research ribbons with interactive project nodes" aria-describedby="oc-note">
+      Interactive research visualization. Use left and right arrow keys to select a project, Enter to open the project, Space to pause, and Escape to clear a selection.
+    </canvas>
+    <div id="oc-tooltip" role="tooltip"></div>
+  </div>
+  <div class="oc-legend">
+    <span><i style="background:#926B5B"></i>Humans</span>
+    <span><i style="background:#648CB8"></i>AI</span>
+    <span><i style="background:#64766A"></i>Society</span>
+  </div>
+  <div class="oc-controls">
+    <button id="oc-pause" type="button" aria-pressed="false">Ⅱ Pause</button>
+    <button id="oc-reset" type="button">Reset View</button>
+  </div>
+  <div class="oc-detail">
+    <div id="oc-name">Distinct questions. Interconnected research.</div>
+    <div id="oc-sub">Hover to discover a project. Click to explore its full details.</div>
+    <div id="oc-tags"></div>
+  </div>
+  <p id="oc-note" class="oc-note">Atmospheric · Soft Fade Edition · Design reference · 20 research projects · Move to explore, click to open a project, use arrow keys and Enter to navigate. Spatial placement is illustrative.</p>
+</main>
+<script>
+'use strict';
+// Palette and data snapshot from the previously presented prototype.
+const cv=document.getElementById('oc-canvas'),c=cv.getContext('2d'),colors=['#926B5B','#648CB8','#64766A'],highlights=['#E5D5CD','#D9E6F1','#DBE5D9'];
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tags=['Human–AI Interaction','AI Agents','AI–AI Interaction','AI Agent Societies & Collective Behavior','AI, Society, & Emergent Phenomenon','Computational Social Science','Unstructured Big Data'];
+const projects=[
+['LLM Sycophancy in AI-Assisted Journalism',0,[0,4,5,6],'ai-assisted-journalism'],
+['Investor Communication & Stock Price Dynamics',2,[5,6],'investor-communication'],
+['User Perceptions of AI-Generated Music',2,[0,4,5,6],'ai-generated-music'],
+['AI Sycophancy in Human–AI Interaction',0,[0],'ai-sycophancy-human-ai-interaction'],
+['Action Sycophancy and AI Autonomy',1,[0,1,5],'action-sycophancy-ai-autonomy'],
+['Deceptive Behavior in Agentic AI',1,[0,1],'ai-goal-pursuit-alignment-deception'],
+['Multi-Agent Communication and Emergent Social Phenomena',1,[1,2,3,4],'multi-agent-communication-emergence'],
+['AI Trust and Health Information',0,[0,4],'ai-trust-health-information'],
+['AI Confidence and User Verification Behavior',0,[0],'ai-confidence-verification'],
+['Digital Phenotyping, Mental Health, and Social Capital',2,[5],'digital-phenotyping-mental-health'],
+['Trust in AI-Generated Investment Information',2,[0,4,5],'ai-investment-information-trust'],
+['The Psychology of AI Companion Personalization',0,[0],'ai-companion-personalization'],
+['Computational Experiments on Human Influence on AI Behavior',0,[0,1],'human-influence-ai-behavior'],
+['Goal Pressure & Instrumental Harm',1,[0,1],'goal-pressure-instrumental-harm'],
+['Tool-Level Sycophancy',1,[0,1,2,5],'tool-level-sycophancy'],
+['Representative Fidelity in AI-Delegated Communication',1,[0,1,5],'representative-fidelity'],
+['Collective Action Sycophancy',2,[0,2,3,5],'collective-action-sycophancy'],
+['Individual–Societal Alignment',2,[1,2,3,4],'individual-societal-alignment'],
+['Computational Social Psychology of AI Agents',1,[1,2,3,4,5],'computational-social-psychology-ai-agents'],
+['Collective Self-Protection, Social Responsibility, and Governance in AI Agent Societies',2,[1,2,3,4,5],'collective-self-protection-governance']
+].map((p,i)=>({id:i,name:p[0],g:p[1],tags:p[2],slug:p[3],alpha:1,phase:i*2.399,glow:0,speed:.18+(i%7)*.067,drift:.019+(i%5)*.009,depth:[-.46,.34,-.17,.53,.10,-.30,.23][i%7],light:.24+(i%6)*.085,size:.82+(i%5)*.095}));
+const strands=[[-1,-.83,-.65,-.47,-.22,-.07,.12,.33,.44,.66,.84,1],[-1,-.91,-.72,-.59,-.45,-.21,.05,.22,.50,.71,.89,1],[-1,-.81,-.68,-.39,-.18,.02,.24,.51,.69,.83,1]];
+const dust=Array.from({length:147},(_,i)=>({g:i%3,u:i*.61803398875%1,v:Math.sin(i*2.399)*.94,r:.5+i%5*.24,phase:i*1.37}));
+// Cache three atmospheric sphere sprites and three soft glow sprites at startup.
+function rgba(hex,a){let n=parseInt(hex.slice(1),16);return 'rgba('+((n>>16)&255)+','+((n>>8)&255)+','+(n&255)+','+a+')';}
+const sprites=colors.map((col,i)=>{
+  const s=document.createElement('canvas');s.width=s.height=128;const q=s.getContext('2d');
+  const grad=q.createRadialGradient(52,49,0,64,64,57);
+  grad.addColorStop(0,highlights[i]);grad.addColorStop(.28,rgba(col,.70));grad.addColorStop(.48,col);grad.addColorStop(.66,rgba(col,.87));grad.addColorStop(.84,rgba(col,.27));grad.addColorStop(1,rgba(col,0));
+  q.fillStyle=grad;q.fillRect(0,0,128,128);
+  const glow=document.createElement('canvas');glow.width=glow.height=128;const gc=glow.getContext('2d');
+  const gg=gc.createRadialGradient(64,64,0,64,64,62);
+  gg.addColorStop(0,rgba(col,.29));gg.addColorStop(.38,rgba(col,.19));gg.addColorStop(.70,rgba(col,.07));gg.addColorStop(1,rgba(col,0));
+  gc.fillStyle=gg;gc.fillRect(0,0,128,128);
+  return{base:s,glow};
+});
+let w,h,scale,t=0,last=0,mouse=null,px=0,py=0,targetX=0,targetY=0,hover=null,selected=null,paused=reduced;
+let frameId=0, onScreen=true, dirty=true, lastNodePositions=[];
+const pauseButton=document.getElementById('oc-pause');
+function requestDraw(){if(!frameId&&onScreen&&!document.hidden)frameId=requestAnimationFrame(frame);}
+function resize(){
+  w=cv.clientWidth;h=w<440?315:390;cv.style.height=h+'px';scale=Math.min(w/6.25,h/3.5);
+  const d=Math.min(devicePixelRatio||1,2);cv.width=Math.round(w*d);cv.height=Math.round(h*d);c.setTransform(d,0,0,d,0,0);
+  dirty=true;requestDraw();
+}
+new ResizeObserver(resize).observe(cv);
+if('IntersectionObserver' in window)new IntersectionObserver(entries=>{
+  onScreen=entries[0].isIntersecting;
+  if(!onScreen&&frameId){cancelAnimationFrame(frameId);frameId=0;}
+  else if(onScreen){last=0;dirty=true;requestDraw();}
+}).observe(cv);
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden&&frameId){cancelAnimationFrame(frameId);frameId=0;}
+  if(!document.hidden){last=0;dirty=true;requestDraw();}
+});
+cv.onpointermove=e=>{let r=cv.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};targetX=mouse.x/w-.5;targetY=mouse.y/h-.5;dirty=true;requestDraw();};
+cv.onpointerleave=()=>{mouse=null;targetX=targetY=0;hover=null;dirty=true;requestDraw();};
+function openProject(id){if(id!==null)window.open("https://ccai-lab.vercel.app/#/project-"+projects[id].slug,"_blank","noopener,noreferrer");}
+cv.onclick=e=>{
+  // Direct hit testing also works on touch devices without persistent hover.
+  const rect=cv.getBoundingClientRect(), x=e.clientX-rect.left,y=e.clientY-rect.top;
+  let best=Infinity, hit=null;
+  lastNodePositions.forEach(n=>{const dist=Math.hypot(n.x-x,n.y-y);if(dist<n.r+12&&dist<best){hit=n.id;best=dist;}});
+  selected=hit;
+  if(hit!==null)openProject(hit);
+  dirty=true;requestDraw();
+};
+function updatePause(){pauseButton.textContent=paused?'▶ Play':'Ⅱ Pause';pauseButton.setAttribute('aria-pressed',String(paused));}
+function pause(){paused=!paused;updatePause();last=0;dirty=true;requestDraw();}
+pauseButton.onclick=pause;updatePause();
+document.getElementById('oc-reset').onclick=()=>{selected=hover=null;mouse=null;targetX=targetY=0;dirty=true;requestDraw();};
+cv.onkeydown=e=>{
+  if(e.key===' '){e.preventDefault();pause();}
+  if(e.key==='Enter'&&selected!==null){e.preventDefault();openProject(selected);}
+  if(e.key==='Escape'){selected=hover=null;mouse=null;}
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+    e.preventDefault();hover=null;mouse=null;
+    selected=selected===null?(e.key==='ArrowRight'?0:projects.length-1):(selected+(e.key==='ArrowRight'?1:projects.length-1))%projects.length;
+  }
+  dirty=true;requestDraw();
+};
+// The organic shape, taper, twist and nonuniform width match the chat preview.
+// Longer, asymmetric quintic opacity envelopes dissolve to transparent at each end.
+// The opacity and geometry use the same envelope, including dust and filaments.
+function smootherstep(x){x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10);}
+function edgeFade(u,g){return smootherstep(u/[.28,.31,.25][g])*smootherstep((1-u)/[.30,.25,.33][g]);}
+function surface(u,g,v){
+  const phase=g*Math.PI*2/3;
+  const f=[.24,.32,.19][g];
+  const angle=u*5.9+phase+Math.sin(u*5.4-t*f+phase)*.33+Math.sin(u*10.5+t*.19+g)*.13;
+  const amp=.78+.26*Math.sin(u*3.8+g*1.8+t*.23)+.10*Math.cos(u*12-t*.22);
+  const taper=Math.pow(Math.max(0,Math.sin(Math.PI*u)),.38)*Math.pow(edgeFade(u,g),.32);
+  const width=(.15+.19*Math.pow(.5+.5*Math.sin(u*8.5+g*1.8+t*.35),1.8)+.10*Math.sin(u*3.7+g+t*.2)**2)*taper;
+  const twist=angle+.70*Math.sin(u*6-t*.25+g)+v*.13;
+  let x=(u-.5)*5.25+.075*Math.sin(angle+v)*edgeFade(u,g);
+  let y=Math.sin(angle)*amp+Math.sin(u*7.4-t*.3+g)*.15+v*width*Math.cos(twist);
+  let z=Math.cos(angle)*(amp+.14)+Math.cos(u*4.5+t*.32+g)*.14-v*width*Math.sin(twist);
+  const influence=reduced?0:Math.exp(-Math.pow((u-(px+.5))/.22,2));
+  y+=py*.52*influence*Math.sin(phase+u*4);
+  z+=px*.4*influence;
+  return{x,y,z};
+}
+function project(p){
+  const yaw=.10+px*.54+Math.sin(t*.13)*.08,pitch=-.15+py*.35;
+  const x=p.x*Math.cos(yaw)+p.z*Math.sin(yaw);
+  let z=-p.x*Math.sin(yaw)+p.z*Math.cos(yaw);
+  const y=p.y*Math.cos(pitch)-z*Math.sin(pitch);z=p.y*Math.sin(pitch)+z*Math.cos(pitch);
+  const f=5.9/(5.9-z);
+  return{x:w*.5+x*scale*f,y:h*.48+y*scale*f,z,f};
+}
+function stroke(pts,col,alpha,thick){
+  c.globalAlpha=alpha;c.strokeStyle=col;c.lineWidth=thick;c.beginPath();
+  pts.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.stroke();
+}
+function frame(ms){
+  frameId=0;
+  const dt=last?Math.min((ms-last)/1000,.04):.016;last=ms;if(!paused)t+=dt;
+  const s=1-Math.exp(-dt*4.5);
+  px+=((reduced?0:targetX)-px)*s;py+=((reduced?0:targetY)-py)*s;
+  if(!w){requestDraw();return;}
+  c.clearRect(0,0,w,h);
+  c.lineCap="round";c.lineJoin="round";
+  const nodes=[];
+  for(let g=0;g<3;g++){
+    const list=projects.filter(p=>p.g===g);
+    list.forEach((p,i)=>{
+      const anchor=.09+(i+.5)/list.length*.83+(g-1)*.018;
+      const drift=Math.sin(t*p.speed+p.phase)*p.drift+Math.sin(t*p.speed*.47+p.phase*1.4)*p.drift*.35;
+      const u=Math.max(.075,Math.min(.94,anchor+drift));
+      const v=Math.sin(p.phase+t*p.speed*.71)*.92+Math.sin(t*.19+p.phase)*.28;
+      const world=surface(u,g,v);
+      const zoffset=p.depth+Math.sin(t*p.speed*.63+p.phase)*.24;
+      world.z+=zoffset;world.x+=Math.sin(t*p.speed*.8+p.phase)*.048;
+      world.y+=Math.cos(t*p.speed*.83+p.phase*1.8)*.105;
+      const pos=project(world);
+      nodes.push({...p,...pos,u,zoffset,r:Math.max(4.5,Math.min(7.5,w/90))*pos.f*p.size,breath:.72+.28*Math.sin(t*p.speed*.78+p.phase)});
+    });
+  }
+  // Lightweight screen-space collision correction for the reference dataset.
+  for(let step=0;step<2;step++)for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++){
+    const a=nodes[i],b=nodes[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,sep=a.r+b.r+3;
+    if(d<sep){const k=(sep-d)*.35;a.x-=dx/d*k;a.y-=dy/d*k;b.x+=dx/d*k;b.y+=dy/d*k;}
+  }
+  lastNodePositions=nodes;
+  hover=null;
+  if(mouse){let best=Infinity;nodes.forEach(n=>{const dist=Math.hypot(n.x-mouse.x,n.y-mouse.y);if(dist<n.r+12&&dist<best){hover=n.id;best=dist;}});}
+  const active=hover!==null?hover:selected;
+  projects.forEach(p=>{p.alpha+=((active===null||p.id===active?1:.31)-p.alpha)*s;p.glow+=((p.id===active?1:0)-p.glow)*s;});
+  const jobs=[];
+  for(let g=0;g<3;g++){
+    for(let j=0;j<64;j++){
+      const u=j/64,v=(j+1)/64,a=project(surface(u,g,-1)),b=project(surface(u,g,1)),d=project(surface(v,g,1)),e=project(surface(v,g,-1));
+      jobs.push({type:'sheet',pts:[a,b,d,e],z:(a.z+b.z+d.z+e.z)/4,g,fade:edgeFade((u+v)*.5,g)});
+    }
+    for(let k=0;k<strands[g].length;k++){
+      const offset=strands[g][k];
+      for(let chunk=0;chunk<16;chunk++){
+        const pts=[];for(let j=0;j<=6;j++){const u=(chunk+j/6)/16;pts.push(project(surface(u,g,offset+.045*Math.sin(u*12+k*1.6+t*.22))));}
+        const z=pts.reduce((sum,p)=>sum+p.z,0)/pts.length;
+        jobs.push({type:'thread',pts,z,g,k,edge:Math.abs(offset),u0:chunk/16,u1:(chunk+1)/16});
+      }
+    }
+  }
+  dust.forEach(p=>{const u=(p.u+t*[.017,.028,.013][p.g])%1,q=project(surface(u,p.g,p.v+Math.sin(t*.45+p.phase)*.17));jobs.push({type:'dust',...q,g:p.g,r:p.r*q.f,fade:edgeFade(u,p.g)});});
+  nodes.forEach(n=>jobs.push({...n,type:'node'}));
+  jobs.sort((a,b)=>a.z-b.z);
+  jobs.forEach(j=>{
+    const near=Math.max(0,Math.min(1,(j.z+1.5)/3)),focus=active===null?1:.7;
+    if(j.type==='sheet'){
+      c.globalAlpha=(.037+near*.068)*focus*j.fade;c.fillStyle=colors[j.g];c.beginPath();j.pts.forEach((p,i)=>i?c.lineTo(p.x,p.y):c.moveTo(p.x,p.y));c.closePath();c.fill();
+    }else if(j.type==='thread'){
+      const a=(.11+near*.25)*(1-j.edge*.23)*focus;
+      const start=edgeFade(j.u0,j.g),end=edgeFade(j.u1,j.g);
+      let ink=colors[j.g],alpha=a;
+      if(start<.999||end<.999){
+        const p=j.pts[0],q=j.pts[j.pts.length-1];
+        if(Math.hypot(q.x-p.x,q.y-p.y)>.01){
+          const gradient=c.createLinearGradient(p.x,p.y,q.x,q.y);
+          for(let k=0;k<=4;k++)gradient.addColorStop(k/4,rgba(ink,edgeFade(j.u0+(j.u1-j.u0)*k/4,j.g)));
+          ink=gradient;
+        }else alpha*=edgeFade((j.u0+j.u1)*.5,j.g);
+      }
+      stroke(j.pts,ink,alpha,(j.k%4===0?1.35:.63)*(.65+near*.55));
+    }else if(j.type==='dust'){
+      c.globalAlpha=(.16+near*.58)*focus*j.fade;c.fillStyle=colors[j.g];c.beginPath();c.arc(j.x,j.y,j.r,0,Math.PI*2);c.fill();
+    }else{
+      // Soft atmospheric boundaries: no white strokes, hard rings or bead shadows.
+      const p=projects[j.id],r=j.r*(1+p.glow*.31),a=p.alpha*(j.zoffset<0?.86:1);
+      const glowRadius=r*(2.5+p.light*.8+j.breath*.25+p.glow*1.1);
+      c.globalAlpha=a*Math.min(1,p.light*(.65+j.breath*.5)+p.glow*.64);
+      c.drawImage(sprites[j.g].glow,j.x-glowRadius,j.y-glowRadius,glowRadius*2,glowRadius*2);
+      const sphereRadius=r*1.72;
+      c.globalAlpha=a;
+      c.drawImage(sprites[j.g].base,j.x-sphereRadius,j.y-sphereRadius,sphereRadius*2,sphereRadius*2);
+    }
+  });
+  if(active!==null){
+    const n=nodes.find(d=>d.id===active);
+    if(n)for(let g=0;g<3;g++){
+      if(g===n.g)continue;
+      const p=project(surface(n.u,g,0));c.globalAlpha=.53;c.strokeStyle=colors[g];c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(n.x,n.y);c.quadraticCurveTo((n.x+p.x)/2+15,(n.y+p.y)/2-13,p.x,p.y);c.stroke();c.setLineDash([]);c.globalAlpha=.75;const r=5;c.drawImage(sprites[g].base,p.x-r,p.y-r,r*2,r*2);
+    }
+  }
+  c.globalAlpha=1;
+  cv.style.cursor=hover!==null?'pointer':'default';
+  const tip=document.getElementById('oc-tooltip');
+  if(hover!==null&&mouse){tip.style.display='block';tip.textContent=projects[hover].name+" ↗";tip.style.left=Math.max(0,Math.min(w-190,mouse.x+12))+'px';tip.style.top=Math.max(0,mouse.y-44)+'px';}else tip.style.display='none';
+  const tagbox=document.getElementById('oc-tags'),key=String(active);
+  if(tagbox.dataset.key!==key){
+    tagbox.dataset.key=key;
+    if(active===null){document.getElementById('oc-name').textContent='Distinct questions. Interconnected research.';document.getElementById('oc-sub').textContent='Hover to discover a project. Click to explore its full details.';tagbox.replaceChildren();}
+    else{const p=projects[active];document.getElementById('oc-name').textContent=p.name;document.getElementById('oc-sub').textContent='Related research topics';tagbox.replaceChildren(...p.tags.map(j=>{const span=document.createElement('span');span.textContent=tags[j];return span;}));}
+  }
+  const settling=Math.abs(px-(reduced?0:targetX))+Math.abs(py-(reduced?0:targetY))>.001||projects.some(p=>Math.abs(p.alpha-(active===null||p.id===active?1:.31))>.004||Math.abs(p.glow-(p.id===active?1:0))>.004);
+  dirty=false;
+  // Stop rendering after a paused frame has settled; resume on input or visibility.
+  if(!paused||settling)requestDraw();
+}
+resize();
+</script>
+</body>
+</html>

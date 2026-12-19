@@ -16,7 +16,14 @@
  .sub-page[data-view="projects"] .universe-mast{padding-top:0}
  .projects-content-page .projects-universe-hero .research-universe{margin-top:-16px}
 }
-.projects-content-page .research-universe .projects-introduction{margin:-16px auto 0;text-align:left;max-width:74ch}
+.projects-content-page .research-universe .projects-introduction{margin:12px auto 0;text-align:left;max-width:74ch}
+.projects-content-page .projects-universe-hero .universe-stage{max-width:1180px}
+.projects-content-page .projects-universe-hero .universe-stage canvas{height:clamp(340px,32vw,440px)}
+.projects-content-page .convergence-selection{max-width:74ch;margin:12px auto 30px;font-size:15px;line-height:1.6}
+.projects-content-page .convergence-selection h3{font-size:21px;line-height:1.3;margin:0 0 8px;color:#435c7a}
+.projects-content-page .convergence-selection p{margin:6px 0}
+.projects-content-page .convergence-selection .universe-metadata{font-size:13px;color:#666}
+@media(max-width:760px){.projects-content-page .projects-universe-hero .universe-stage canvas{height:330px}}
 .projects-content-page .projects-introduction .projects-introduction-lead{font-size:clamp(20px,2.1vw,27px);line-height:1.45;font-weight:500;letter-spacing:-.025em;color:#435c7a;margin:0;text-wrap:pretty}
 .projects-content-page .projects-introduction .projects-introduction-body{font-size:1rem;line-height:1.8;color:#666;margin:14px 0 0;text-wrap:pretty}
 .projects-content-page .projects-universe-hero .universe-tools{justify-content:center;margin-top:18px;gap:8px}
