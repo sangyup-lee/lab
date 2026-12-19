@@ -91,8 +91,25 @@
       "pillar": 0
     },
     {
-      "id": "computational-communication",
+      "id": "ai-agent-societies-collective-behavior",
       "number": "05",
+      "title": "AI Agent Societies & Collective Behavior",
+      "question": "How do social behavior, collective outcomes, and governance emerge in societies of interacting AI agents?",
+      "focus": "We investigate how AI agents compare themselves with others, learn socially, influence one another, and develop collective patterns of behavior. Our research examines when these processes support cooperation and collective intelligence—and when they produce conformity, collective silence, misjudgment, or harmful outcomes. We also explore the conditions for social responsibility, procedural fairness, collective resilience, and emergent governance in AI agent societies.",
+      "topics": [
+        "Social Comparison & Social Learning",
+        "Social Influence & Collective Behavior",
+        "Collective Silence & Responsibility",
+        "Suspicion Cascades & Collective Misjudgment",
+        "Social Norms & Emergent Governance",
+        "Collective Resilience & Procedural Justice"
+      ],
+      "methods": "Multi-agent computational experiments, behavioral and communication log analysis, network analysis, repeated-interaction simulations, and computational evaluation of collective outcomes.",
+      "pillar": 0
+    },
+    {
+      "id": "computational-communication",
+      "number": "06",
       "title": "Computational Communication",
       "question": "How can computational methods advance our understanding of communication, media, and information environments?",
       "focus": "We use artificial intelligence and computational approaches to examine the production, content, distribution, reception, and effects of communication across digital media environments.",
@@ -110,7 +127,7 @@
     },
     {
       "id": "computational-social-science",
-      "number": "06",
+      "number": "07",
       "title": "Computational Social Science",
       "question": "How can computational approaches reveal the patterns, mechanisms, and dynamics of human behavior and social systems?",
       "focus": "We analyze large-scale social and behavioral data to investigate individual behavior, social relationships, collective dynamics, and complex social phenomena. We integrate social science theory with advanced computational methods to generate new empirical insights.",

@@ -1,5 +1,5 @@
 // Research-only scenes. Shared scientific palette with ResearchGraphic; no data claims.
-export const researchAreaGraphicIds=['human-ai-interaction','ai-agency-autonomy','ai-ai-interaction','ai-society-coevolution','computational-communication','computational-social-science'];
+export const researchAreaGraphicIds=['human-ai-interaction','ai-agency-autonomy','ai-ai-interaction','ai-society-coevolution','ai-agent-societies-collective-behavior','computational-communication','computational-social-science'];
 export function researchAreaScene(id,time=0,energy=0){
  const brown='#926B5B',blue='#648CB8',green='#64766A',navy='#435C7A',golden=2.399963;
  const shapes=[],t=time*.28,speed=1+energy*.5;
@@ -19,6 +19,18 @@ export function researchAreaScene(id,time=0,energy=0){
    shapes.push({kind:'ellipse',x:400,y:170,rx,ry,rotation,color:j%5===0?navy:blue,alpha:.25+.27*j/21,width:.7});
    circle(400+rx*Math.cos(phase)*cos-ry*Math.sin(phase)*sin,170+rx*Math.cos(phase)*sin+ry*Math.sin(phase)*cos,1.7+j%3*.55,blue,.65);
   }circle(400,170,5,navy,.9);
+ }else if(id==='ai-agent-societies-collective-behavior'){
+  // Conceptual interacting communities; these particles do not represent study data.
+  const centers=Array.from({length:3},(_,g)=>({x:240+g*160+14*Math.sin(t*.35+g*2.094),y:170+27*Math.cos(g*2.094+t*.25)}));
+  const nodes=Array.from({length:135},(_,j)=>{
+   const g=Math.floor(j/45),k=j%45,r=Math.sqrt((k+.5)/45),phase=k*golden+g*2.094,c=centers[g];
+   return {g,x:c.x+102*r*Math.cos(phase)+4*Math.sin(t*speed*.5+j),y:c.y+91*r*Math.sin(phase)+4*Math.cos(t*speed*.4+j*.7)};
+  });
+  nodes.forEach((p,j)=>nodes.slice(j+1).forEach(q=>{
+   const d=Math.hypot(p.x-q.x,p.y-q.y),reach=p.g===q.g?48:68;
+   if(d<reach)line([[p.x,p.y],[q.x,q.y]],navy,(1-d/reach)*.38,.6);
+  }));
+  nodes.forEach((p,j)=>circle(p.x,p.y,1+2.5*(.5+.5*Math.sin(j*1.71))**3,[brown,blue,green][p.g],.36+.4*(.5+.5*Math.cos(j*.9))));
  }else if(id==='ai-ai-interaction'){
   const nodes=Array.from({length:115},(_,j)=>{const r=Math.sqrt((j+.5)/115),phase=j*golden;return {x:400+315*r*Math.cos(phase)+5*Math.sin(t*(.55+j%7*.08)*speed+j),y:170+119*r*Math.sin(phase)+5*Math.cos(t*(.6+j%5*.1)*speed+j*.6)};});
   nodes.forEach((p,j)=>nodes.slice(j+1).forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<72)line([[p.x,p.y],[q.x,q.y]],navy,(1-d/72)*.45,.6);}));

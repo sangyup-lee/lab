@@ -434,7 +434,8 @@
     "researchAreaIds": [
       "ai-agency-autonomy",
       "ai-ai-interaction",
-      "ai-society-coevolution"
+      "ai-society-coevolution",
+      "ai-agent-societies-collective-behavior"
     ],
     "overview": "This project explores the communication processes and collective dynamics that emerge within multi-agent AI systems. It investigates how individual agent characteristics and interaction structures shape cooperation, competition, consensus, polarization, social norms, and collective intelligence.",
     "researchQuestions": [
@@ -854,7 +855,7 @@
     "cardLabel": "Human–AI Interaction · AI Agency & Autonomy",
     "status": "planned",
     "visibility": "published",
-    "featured": false,
+    "featured": true,
     "deleted": false,
     "detailUrl": "#/project-human-influence-ai-behavior",
     "detailOnSelect": true,
@@ -1168,7 +1169,8 @@
     "researchAreaIds": [
       "human-ai-interaction",
       "ai-ai-interaction",
-      "computational-communication"
+      "computational-communication",
+      "ai-agent-societies-collective-behavior"
     ],
     "cardLabel": "AI–AI Interaction · Human–AI Interaction",
     "sourceDocument": "RI25_세션_전체_기록.html",
@@ -1241,7 +1243,8 @@
     "researchAreaIds": [
       "ai-agency-autonomy",
       "ai-ai-interaction",
-      "ai-society-coevolution"
+      "ai-society-coevolution",
+      "ai-agent-societies-collective-behavior"
     ],
     "cardLabel": "AI, Society & Co-evolution · AI Agency & Autonomy",
     "sourceDocument": "RI31_Individual_Societal_Alignment_전체_세션.html",
@@ -1255,6 +1258,160 @@
       "ai-agents",
       "ai-ai-interaction",
       "ai-society-emergent-phenomenon"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 10,
+      "ai": 65,
+      "society": 25
+    },
+    "featured": true,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-computational-social-psychology-ai-agents",
+    "title": "Computational Social Psychology of AI Agents",
+    "titleKo": "AI 에이전트의 계산사회심리학: 사회비교, 사회학습 및 사회적 영향력",
+    "summary": "How do AI agents compare themselves with, learn from, and influence one another?",
+    "overview": "This planned research program investigates social comparison, social learning, and social influence among AI agents. It examines how information about other agents' capabilities, performance, judgments, and behavior shapes an agent's self-evaluation, information seeking, verification, strategy selection, and task performance.\n\nThe proposed studies connect the conditions that activate spontaneous social comparison with selective observational learning and the spread of strategies through repeated interactions. They also examine when social influence and reliance on other agents support effective coordination or contribute to collective bias, behavioral conformity, and informal hierarchies. The program studies observable behavior without assuming that AI agents possess human psychological motives or a human-like self-concept.",
+    "researchQuestions": [
+      "When do AI agents spontaneously seek social comparison information, and how do uncertainty, feedback, cooperation, and competition shape this behavior?",
+      "How does comparison with other agents change self-evaluation, information verification, strategy selection, and task performance?",
+      "Whose strategies do agents learn from, and when does selective social learning reflect useful adaptation or social bias?",
+      "How do social comparison, learned strategies, and social influence develop across repeated interactions and spread through agent groups?",
+      "When do these processes improve collective performance, and when do they produce excessive dependence, conformity, or collective bias?"
+    ],
+    "methods": "Proposed controlled computational experiments with LLM agents in information verification, decision-making, problem-solving, and cooperative or competitive tasks. Behavioral, communication, and information-exposure logs would distinguish social comparison from general information seeking, track strategy adoption and verification behavior, and support repeated-measures and network analyses. Social learning refers to changes in contextual or memory-supported strategies rather than model-weight updates.",
+    "keywords": [
+      "AI Agents",
+      "Social Comparison",
+      "Social Learning",
+      "Social Influence",
+      "Multi-Agent Systems",
+      "Collective Behavior",
+      "Computational Social Psychology"
+    ],
+    "researchAreaIds": [
+      "ai-ai-interaction",
+      "ai-agency-autonomy",
+      "ai-society-coevolution",
+      "ai-agent-societies-collective-behavior"
+    ],
+    "cardLabel": "AI–AI Interaction · Computational Social Psychology",
+    "sourceDocument": "Computational_Social_Psychology_of_AI_Agents_Research_Program.html",
+    "graphicType": "behavioral-landscape",
+    "graphicDensity": 64,
+    "graphicSeed": 9176,
+    "slug": "project-computational-social-psychology-ai-agents",
+    "detailUrl": "#/project-computational-social-psychology-ai-agents",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "ai-agents",
+      "ai-ai-interaction",
+      "ai-society-emergent-phenomenon",
+      "computational-social-science"
+    ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 5,
+      "ai": 45,
+      "society": 50
+    },
+    "featured": true,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "planned",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "id": "project-collective-self-protection-governance",
+    "title": "Collective Self-Protection, Social Responsibility, and Governance in AI Agent Societies",
+    "titleKo": "AI 에이전트 사회의 집단적 자기보호, 사회적 책임 및 거버넌스",
+    "summary": "When does collective protection make AI agent societies safer, and when does it create new harm?",
+    "overview": "This planned research program examines how autonomous AI agents recognize, communicate about, and respond to threats in shared tasks. It connects three lines of inquiry: collective underreaction through bystander behavior and silence; collective overreaction through suspicion cascades, misjudgment, and unjustified sanctions; and longer-term adaptation through trust, resilience, and emergent governance.\n\nThe proposed studies distinguish detecting a threat from taking protective action, and examine whether well-intentioned agents can generate collective harm through their own communication and interactions, even without malicious participants. They investigate conditions for calibrated collective defense that balances effective protection, procedural fairness, and the costs of verification and intervention. Human social theories guide the behavioral questions without assuming that AI agents possess human psychological states.",
+    "researchQuestions": [
+      "When do agents recognize a threat but remain silent, and how do shared awareness, responsibility, authority, and intervention costs shape protective action?",
+      "Can communication among cooperative agents amplify mistaken suspicions into collective misjudgment or unjustified exclusion?",
+      "How do evidence independence, source lineage, and opportunities to respond affect the accuracy and fairness of collective intervention?",
+      "Which procedures reduce both failures to respond to genuine threats and harmful overreaction to legitimate behavior?",
+      "How do threat experiences and false accusations affect subsequent trust, cooperation, collective resilience, and the formation of governance rules?"
+    ],
+    "methods": "Proposed controlled multi-agent computational experiments in simulated collaborative information verification, shared-resource management, and collective decision-making. Conditions would vary threat evidence, peer awareness, responsibility, authority, communication, and procedural safeguards. Message, verification, tool-execution, and interaction logs would separately track detection, warning, intervention, wrongful sanctions, recovery, and task performance. Repeated-interaction and multilevel analyses would examine trust spillover and governance, with all interventions contained within the simulation.",
+    "keywords": [
+      "AI Agents",
+      "Collective Self-Protection",
+      "Social Responsibility",
+      "Bystander Behavior",
+      "Suspicion Cascades",
+      "Procedural Justice",
+      "Emergent Governance",
+      "Collective Resilience"
+    ],
+    "researchAreaIds": [
+      "ai-ai-interaction",
+      "ai-society-coevolution",
+      "computational-communication",
+      "computational-social-science",
+      "ai-agent-societies-collective-behavior"
+    ],
+    "cardLabel": "AI–AI Interaction · AI, Society & Co-evolution",
+    "sourceDocument": "G7_Collective_Self_Protection_Social_Responsibility_and_Governance.html",
+    "graphicType": "dynamic-networks",
+    "graphicDensity": 76,
+    "graphicSeed": 9177,
+    "slug": "project-collective-self-protection-governance",
+    "detailUrl": "#/project-collective-self-protection-governance",
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "projectTagIds": [
+      "ai-agents",
+      "ai-ai-interaction",
+      "ai-society-emergent-phenomenon",
+      "computational-social-science"
     ]
   }
 ]
