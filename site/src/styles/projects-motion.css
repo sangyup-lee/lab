@@ -14,6 +14,7 @@
 .universe-stage canvas[data-dragging="true"]{cursor:grabbing;}
 .universe-stage canvas[data-touch-rotate="true"]{touch-action:none;}
 .universe-tooltip{position:absolute;max-width:min(340px,85%);font-size:14px;line-height:1.4;background:#fafaf7;border:1px solid #deded9;padding:10px 12px;color:#222;pointer-events:none;z-index:2;}
+.universe-tooltip small{display:block;font-size:11px;line-height:1.5;color:#666;margin-top:6px;}
 .universe-domains{justify-content:center;align-items:center;}
 .universe-domains button{border-color:transparent;font-size:16px;}
 .universe-domains button span{font-size:13px;margin-right:4px;}

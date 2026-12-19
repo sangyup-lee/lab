@@ -1,0 +1,29 @@
+✔ Ribbon geometry is continuous, nonuniform and genuinely three dimensional (5.9162ms)
+✔ Refined surface exactly reproduces the supplied reference at equal time, cursor and unit spread (7.5564ms)
+✔ Asymmetric quintic envelopes vanish at both ends and match the authoritative fade functions (3.4068ms)
+✔ Version 4 local normals, lifted positions and perspective match the supplied equations (23.1678ms)
+✔ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (625.6443ms)
+✔ Atmospheric sprites use the exact transparent reference stops and no bead border/shadow gradient (5.8283ms)
+✔ Each sphere draws only cached base/glow images; hover interpolates enlargement, glow and contextual fading (2401.4983ms)
+✔ Sustained frame pressure lowers decoration LOD while all data spheres remain present (1395.7002ms)
+✔ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (3152.0651ms)
+✔ Collision buckets are reused and a pinned sphere is never displaced (1.2777ms)
+✔ One public node per record; only recorded weights determine membership, neutral records remain neutral (3.6371ms)
+✔ Project nodes follow their recorded dominant ribbon continuously instead of floating in an average plane (6.5341ms)
+✔ Reference depth offsets interleave foreground and background spheres with depth-sorted ribbons (966.3186ms)
+✔ 20/30/50/100 layouts preserve every project, finite projected positions and adapt decoration before data (1627.4102ms)
+✔ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (1993.5388ms)
+✔ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (173.598ms)
+✔ Only actual shared-keyword/explicit relations are rendered and feature flags do not enlarge base nodes (64.6153ms)
+✔ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (1875.5486ms)
+✔ Every project node opens its recorded page without requiring detailOnSelect (2.7034ms)
+✔ Rotation drags, empty space, mismatched pointer and canceled gestures do not navigate (0.7357ms)
+✔ Touch taps open projects while scroll gestures stay on the page; unsafe URLs fall back to the real project route (0.7474ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14525.2203

@@ -1,0 +1,53 @@
+{
+  "note": "CPU only, no native Canvas or GPU. V4 intentionally changes the old draw trace; exact V4 equations are tested separately.",
+  "cpuOnly": [
+    {
+      "mode": "baseline",
+      "count": 20,
+      "meanMs": 19.96703111111111,
+      "p95Ms": 31.920399999999972
+    },
+    {
+      "mode": "optimized",
+      "count": 20,
+      "meanMs": 9.799635555555572,
+      "p95Ms": 15.271500000000287
+    },
+    {
+      "mode": "baseline",
+      "count": 30,
+      "meanMs": 21.05351333333326,
+      "p95Ms": 32.84609999999975
+    },
+    {
+      "mode": "optimized",
+      "count": 30,
+      "meanMs": 10.581269999999929,
+      "p95Ms": 19.16780000000017
+    },
+    {
+      "mode": "baseline",
+      "count": 50,
+      "meanMs": 29.015205555555642,
+      "p95Ms": 45.21949999999924
+    },
+    {
+      "mode": "optimized",
+      "count": 50,
+      "meanMs": 15.158099999999953,
+      "p95Ms": 31.64520000000084
+    },
+    {
+      "mode": "baseline",
+      "count": 100,
+      "meanMs": 31.878545555555604,
+      "p95Ms": 56.76260000000002
+    },
+    {
+      "mode": "optimized",
+      "count": 100,
+      "meanMs": 14.00023999999992,
+      "p95Ms": 21.575199999999313
+    }
+  ]
+}
