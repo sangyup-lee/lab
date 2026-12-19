@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "description": "User-approved initial concept memberships; equal weights are layout settings, not measured relevance scores. Unknown future areas remain unclassified.",
+  "areas": {
+    "human-ai-interaction": [
+      "humans",
+      "ai"
+    ],
+    "ai-agency-autonomy": [
+      "ai"
+    ],
+    "ai-ai-interaction": [
+      "ai"
+    ],
+    "ai-society-coevolution": [
+      "humans",
+      "ai",
+      "society"
+    ],
+    "ai-agent-societies-collective-behavior": [
+      "ai",
+      "society"
+    ],
+    "computational-communication": [
+      "humans",
+      "society"
+    ],
+    "computational-social-science": [
+      "humans",
+      "society"
+    ]
+  }
+}

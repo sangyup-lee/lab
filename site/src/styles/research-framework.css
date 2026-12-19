@@ -67,3 +67,8 @@
 .research-framework-page .research-initial-communication{color:#508DC4}
 .research-framework-page .research-initial-social{color:#B27558}
 .research-framework-page .research-initial-science{color:#58856E}
+.research-areas-universe canvas[data-hover="true"]:not(.is-dragging){cursor:pointer}
+.research-areas-universe .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.research-framework-page .research-universe-focus{animation:research-universe-highlight 2.8s ease-out}
+@keyframes research-universe-highlight{0%,30%{background-color:rgba(100,140,184,.09)}100%{background-color:transparent}}
+@media(prefers-reduced-motion:reduce){.research-framework-page .research-universe-focus{animation-duration:.01s}}

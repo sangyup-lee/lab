@@ -1,0 +1,40 @@
+✔ Ribbon geometry is continuous, nonuniform and genuinely three dimensional (6.5559ms)
+✔ Refined surface exactly reproduces the supplied reference at equal time, cursor and unit spread (9.426ms)
+✔ Asymmetric quintic envelopes vanish at both ends and match the authoritative fade functions (3.1733ms)
+✔ Version 4 local normals, lifted positions and perspective match the supplied equations (26.7576ms)
+✔ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (562.3818ms)
+✔ Atmospheric sprites use the exact transparent reference stops and no bead border/shadow gradient (2.2333ms)
+✔ Each sphere draws only cached base/glow images; hover interpolates enlargement, glow and contextual fading (2121.0735ms)
+✔ Sustained frame pressure lowers decoration LOD while all data spheres remain present (1425.3244ms)
+✔ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (2670.7754ms)
+✔ Collision buckets are reused and a pinned sphere is never displaced (1.7036ms)
+✔ One public node per record; only recorded weights determine membership, neutral records remain neutral (2.334ms)
+✔ Project nodes follow their recorded dominant ribbon continuously instead of floating in an average plane (6.4196ms)
+✔ Reference depth offsets interleave foreground and background spheres with depth-sorted ribbons (792.9349ms)
+✔ 20/30/50/100 layouts preserve every project, finite projected positions and adapt decoration before data (975.3895ms)
+✔ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (941.3978ms)
+✔ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (82.2642ms)
+✔ Only actual shared-keyword/explicit relations are rendered and feature flags do not enlarge base nodes (28.4287ms)
+✔ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (1033.0367ms)
+✔ Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships (2.8916ms)
+✔ Recovered geometry source is exactly commit 18689b0, with only exports and identifier namespacing (85.7542ms)
+✔ Seven areas stay inside the three-domain world; approved mappings normalize without inferred scores (1.3443ms)
+✔ Original bead gradient is cached; all area/topic identities survive rotation and depth sorting (141.8595ms)
+✔ Hover emphasizes recorded memberships, while additions/removals preserve retained motion states (161.2574ms)
+✔ Stable IDs and data reorder do not alter layouts; 7/12/24 areas and 51/120/240 topics remain finite without omission (451.0806ms)
+✔ Keyboard selection scrolls to real content, drags do not navigate, reduced/hidden/offscreen states stop and cleanup is complete (41.5965ms)
+✔ Research orbit projection, 25 curves and 75 depth-sorted particles reproduce the supplied equations (12.4154ms)
+✔ Research hero layout follows the requested sequence without changing detailed content generation (44.5166ms)
+✔ Orbits preserve elapsed speed, pause, drag axes, visibility, reduced motion, touch cancellation and cleanup (764.5635ms)
+✔ Central dot is between clipped rear and front geometry in the fallback (11.1199ms)
+✔ Every project node opens its recorded page without requiring detailOnSelect (2.1259ms)
+✔ Rotation drags, empty space, mismatched pointer and canceled gestures do not navigate (0.7496ms)
+✔ Touch taps open projects while scroll gestures stay on the page; unsafe URLs fall back to the real project route (1.2782ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10845.2503

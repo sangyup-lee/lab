@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
+import {researchAreaUniverseFallback} from '../scripts/research-area-universe.mjs';
 import {researchOrbitPoint,researchOrbitScene,researchOrbitDepthPaths,researchOrbitFallback} from '../scripts/research-orbits.mjs';
 const read=p=>readFile(new URL(p,import.meta.url),'utf8');
 test('Research orbit projection, 25 curves and 75 depth-sorted particles reproduce the supplied equations',()=>{
@@ -14,9 +15,9 @@ test('Research orbit projection, 25 curves and 75 depth-sorted particles reprodu
  const svg=researchOrbitFallback();assert.equal((svg.match(/<path /g)||[]).length,50);assert.equal((svg.match(/<circle /g)||[]).length,76);assert.doesNotMatch(svg,/NaN|Infinity/);
 });
 test('Research hero layout follows the requested sequence without changing detailed content generation',async()=>{
- const html=await read('../src/pages/research.html');let previous=-1;for(const token of ['CCAI LAB / RESEARCH','{{text:research.001}}','{{text:research.002}}','id="research-orbits"','Humans','{{research:framework}}','{{research:content}}']){const at=html.indexOf(token);assert.ok(at>previous);previous=at;}
+ const html=await read('../src/pages/research.html');let previous=-1;for(const token of ['CCAI LAB / RESEARCH','{{text:research.001}}','{{text:research.002}}','id="research-areas-universe"','Humans','{{research:framework}}','{{research:content}}']){const at=html.indexOf(token);assert.ok(at>previous);previous=at;}
  assert.ok(html.includes('tabindex="0"'));assert.doesNotMatch(html,/signature-motion|research\.introduction/);
- const js=await read('../dist/app.js'),pages=JSON.parse(js.match(/^const pages = (.*);$/m)[1]);assert.ok(pages.research.main.includes(researchOrbitFallback()));assert.equal((pages.research.main.match(/data-research-area-graphic=/g)||[]).length,6);
+ const js=await read('../dist/app.js'),pages=JSON.parse(js.match(/^const pages = (.*);$/m)[1]);assert.ok(pages.research.main.includes(researchAreaUniverseFallback(JSON.parse(await read('../src/content/research.json')),JSON.parse(await read('../src/content/research-universe-mapping.json')))));assert.equal((pages.research.main.match(/data-research-area-graphic=/g)||[]).length,7);
  const css=await read('../src/styles/research-framework.css');assert.match(css,/touch-action:pan-y/);assert.match(css,/border-top:1px solid #926b5b/);assert.match(css,/border-top-color:#435c7a/);
 });
 test('Orbits preserve elapsed speed, pause, drag axes, visibility, reduced motion, touch cancellation and cleanup',async()=>{

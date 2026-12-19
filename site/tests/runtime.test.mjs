@@ -585,7 +585,7 @@ test('Legacy signature remains reusable and News retains the old Research networ
   const js=await read('dist/app.js'),pages=JSON.parse(js.match(/const pages = (.*);\n/)[1]);
   assert.ok(pages.index.main.includes('id="emergent-convergence"')&&!pages.index.main.includes('id="signature-motion"'),'Home uses its own new component');
   assert.ok(pages.index.main.includes('motion-stage'),'Home keeps its existing animation slot');
-  assert.ok(pages.research.main.includes('id="research-orbits"'));
+  assert.ok(pages.research.main.includes('id="research-areas-universe"'));
   const empty=environment('home','index');empty.document.querySelector=()=>null;
   vm.runInContext(code,empty.context);vm.runInContext('mountSignature();mountSub()',empty.context);assert.equal(empty.frames.size,0);
   const research=environment('subpages','research');
