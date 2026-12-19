@@ -45,3 +45,9 @@ Current topics are strings without stored IDs. IDs derive from the owning area I
 At very large counts all records remain represented, but their dots necessarily become smaller within a 60px icon; it is not a labeled topic explorer. Physical touch, actual OS reduced-motion switching, large-data frame-rate benchmarks and a full-site regression were not performed. No external dependencies, GitHub push or public deployment.
 
 Preview: http://127.0.0.1:4173/#/projects
+
+## Cluster clarity and cursor gathering refinement
+
+Increased equal core radius from 2.25 to 2.75 and reduced satellite base radius from 0.74 to 0.66 (roughly four times smaller than the core), with more compact satellite footprints. Counts, IDs and colors are unchanged. Broader cursor influence and stronger attraction move whole clusters toward the pointer; hover tightens satellites around their moving core and gently reduces inter-cluster separation. Core collision spacing, bounded travel, slower core inertia and smooth return remain. Expand mode and title layout are untouched. Updated the app cache version.
+
+Validation: nine targeted data/motion tests passed, including a new cursor-gathering and gradual-return check. Build passed (43 routes). Browser verified larger cores, visible cluster gathering, tooltip, dynamic lighting and no console errors; mobile 390×667 retained the 60px icon, all 58 particles and no horizontal overflow. Physical touch and OS reduced-motion switching were not repeated. Changed files: research-atlas adapter, particle-navigation runtime, build cache version, their two test files and this report. No push or deployment.

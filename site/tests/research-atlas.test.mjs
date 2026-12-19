@@ -14,7 +14,7 @@ test('Every registered area and topic maps to exactly one particle with stable I
   const group=p.filter(p=>p.areaId===area.id),core=group.find(p=>p.role==='core');
   assert.ok(core);assert.equal(group.length,area.topics.length+1);
   assert.deepEqual(group.filter(p=>p.role==='satellite').map(p=>p.topicId).sort(),area.topics.map(t=>t.id).sort());
-  for(const sat of group.filter(p=>p.role==='satellite'))assert.ok(core.r/sat.r>=2.5&&core.r/sat.r<=3.5);
+  for(const sat of group.filter(p=>p.role==='satellite'))assert.ok(core.r/sat.r>=3.8&&core.r/sat.r<=4.6);
  }
  assert.equal(JSON.stringify(research),before);assert.deepEqual(researchAtlasData(data),data);
  const reversed=structuredClone(research);reversed.areas.reverse();reversed.areas.forEach(a=>a.topics.reverse());

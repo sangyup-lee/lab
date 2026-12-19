@@ -81,15 +81,27 @@ test('Reduced motion starts static; touch pointer movement keeps native navigati
 test('Research Atlas matches registered areas and topics with stable group structure',()=>{
  const base=particles('converge'),cores=base.filter(p=>p.role==='core');assert.equal(cores.length,research.areas.length);
  assert.doesNotMatch(CircularParticleNavigation('converge',research),/<path|<line|<ellipse/);
- for(const core of cores){const satellites=base.filter(p=>p.role==='satellite'&&p.group===core.group);assert.equal(satellites.length,research.areas.find(a=>a.id===core.group).topics.length);for(const p of satellites)assert.ok(core.r/p.r>=2.5&&core.r/p.r<=3.5);}
+ for(const core of cores){const satellites=base.filter(p=>p.role==='satellite'&&p.group===core.group);assert.equal(satellites.length,research.areas.find(a=>a.id===core.group).topics.length);for(const p of satellites)assert.ok(core.r/p.r>=3.8&&core.r/p.r<=4.6);}
  const c=vm.createContext({particles:base});vm.runInContext(source,c);
  for(const t of [0,5,25,100])for(const pointer of [{x:0,y:0},{x:30,y:30},{x:60,y:60}]){
   c.args={t,pointer};const targets=vm.runInContext('livingParticleTargets(particles,args.t,args.pointer,1,"converge")',c);
   const coreTargets=targets.filter((p,i)=>base[i].role==='core');
-  for(let i=0;i<coreTargets.length;i++)for(let j=i+1;j<coreTargets.length;j++)assert.ok(Math.hypot(coreTargets[i].x-coreTargets[j].x,coreTargets[i].y-coreTargets[j].y)>coreTargets[i].r+coreTargets[j].r+3);
+  for(let i=0;i<coreTargets.length;i++)for(let j=i+1;j<coreTargets.length;j++)assert.ok(Math.hypot(coreTargets[i].x-coreTargets[j].x,coreTargets[i].y-coreTargets[j].y)>coreTargets[i].r+coreTargets[j].r+1);
   targets.forEach((p,i)=>{if(base[i].role!=='satellite')return;const core=targets[base.findIndex(q=>q.role==='core'&&q.group===base[i].group)];assert.ok(Math.hypot(p.x-core.x,p.y-core.y)<11);assert.ok(p.blur<core.blur);});
  }
  const h=harness(false,'converge');h.run('mountParticleNavigation()');h.visible(true);h.link.fire('pointermove',{pointerType:'mouse',clientX:5,clientY:5});h.step(180);
  for(const p of h.nodes)assert.ok(Number.isFinite(+p.attrs.cx)&&Number.isFinite(+p.attrs.r));
  h.run('disposeParticleNavigation()');assert.equal(h.frames.size,0);
+});
+
+test('Hover gathers distinct research clusters toward the cursor and returns them smoothly on leave',()=>{
+ const h=harness(false,'converge');h.run('mountParticleNavigation()');h.visible(true);h.step(120);
+ const cores=h.nodes.filter(n=>n.dataset.particleRole==='core'),cursor={x:43,y:24};
+ const distance=()=>cores.reduce((sum,n)=>sum+Math.hypot(+n.attrs.cx-cursor.x,+n.attrs.cy-cursor.y),0);
+ const resting=distance(),before=cores.map(n=>({x:+n.attrs.cx,y:+n.attrs.cy}));
+ h.link.fire('pointermove',{pointerType:'mouse',clientX:cursor.x,clientY:cursor.y});h.step();
+ assert.ok(Math.hypot(+cores[0].attrs.cx-before[0].x,+cores[0].attrs.cy-before[0].y)<.15);
+ h.step(240);assert.ok(distance()<resting-8,'Cluster centers should visibly approach the cursor');
+ h.link.fire('pointerleave');h.step(300);assert.ok(distance()>resting-3,'Clusters should return toward their ambient arrangement');
+ h.run('disposeParticleNavigation()');
 });

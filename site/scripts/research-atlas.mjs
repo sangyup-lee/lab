@@ -24,11 +24,11 @@ export function researchAtlasParticles(research){
  const {areas}=researchAtlasData(research);
  if(!areas.length)return [];
  // Scale to the available circular footprint, never truncate areas or topics.
- const demand=areas.reduce((n,a)=>n+Math.PI*(2.25+.74*1.9*Math.sqrt(a.topics.length)+.5)**2,0);
+ const demand=areas.reduce((n,a)=>n+Math.PI*(2.75+.66*1.65*Math.sqrt(a.topics.length)+.5)**2,0);
  const scale=Math.min(1,Math.sqrt(Math.PI*23**2*.72/demand));
- const coreRadius=2.25*scale,satelliteRadius=.74*scale;
+ const coreRadius=2.75*scale,satelliteRadius=.66*scale;
  const groups=areas.map((area,i)=>{
-  const extent=coreRadius+satelliteRadius*1.9*Math.sqrt(area.topics.length)+.5*scale;
+  const extent=coreRadius+satelliteRadius*1.65*Math.sqrt(area.topics.length)+.5*scale;
   const phase=i*2.399963+.22,radial=Math.sqrt((i+.5)/areas.length)*Math.max(0,26-extent);
   return {area,extent,x:30+radial*Math.cos(phase),y:30+radial*Math.sin(phase)};
  });

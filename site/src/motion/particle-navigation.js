@@ -2,13 +2,13 @@ let disposeParticleNavigation=()=>{};
 
 function livingSatelliteTarget(p,i,particles,time,pointer,energy){
  const core=p.role==='core'?p:particles.find(q=>q.role==='core'&&q.group===p.group);
- const g=core.seed??p.group,phase=(p.seed??i)*2.399963,scale=p.motionScale??1,near=Math.exp(-((core.x-pointer.x)**2+(core.y-pointer.y)**2)/400);
- const reaction=p.id?.startsWith('atlas-')?.12:.045;
+ const g=core.seed??p.group,phase=(p.seed??i)*2.399963,scale=p.motionScale??1,near=Math.exp(-((core.x-pointer.x)**2+(core.y-pointer.y)**2)/1200);
+ const reaction=.32;
  const cx=core.x+scale*(.5*Math.sin(time*(.19+g*.025)+g*1.7)+energy*(pointer.x-core.x)*reaction*near);
  const cy=core.y+scale*(.45*Math.cos(time*(.17+g*.02)+g*1.3)+energy*(pointer.y-core.y)*reaction*near);
  const isCore=p.role==='core',depth=isCore?.78+.17*(.5+.5*Math.sin(g*1.9)):.2+.45*(.5+.5*Math.sin(phase));
  if(isCore)return {x:cx,y:cy,r:p.r*(1+energy*(.12+.08*near)),opacity:p.opacity,depth,phase};
- const anchor=core.current||{x:cx,y:cy},rx=p.x-core.x,ry=p.y-core.y,converge=energy*(.1+.08*near);
+ const anchor=core.current||{x:cx,y:cy},rx=p.x-core.x,ry=p.y-core.y,converge=energy*(.16+.1*near);
  return {x:anchor.x+rx*(1-converge)+scale*(.45*Math.sin(time*(.28+(p.seed??i)%5*.04)+phase)+energy*(pointer.x-p.x)*near*.04),
   y:anchor.y+ry*(1-converge)+scale*(.4*Math.cos(time*(.25+(p.seed??i)%7*.03)+phase*.83)+energy*(pointer.y-p.y)*near*.04),
   r:p.r*(1+.12*depth*energy),opacity:p.opacity*(1-.06*(1-depth)*energy),depth,phase};
@@ -32,14 +32,14 @@ function livingParticleTargets(particles,time,pointer,energy,mode){
  // Local separation keeps the converging field from collapsing into a single point.
  for(let pass=0;pass<3;pass++)for(let i=0;i<targets.length;i++)for(let j=i+1;j<targets.length;j++){
   const a=targets[i],b=targets[j],pa=particles[i],pb=particles[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
-  const min=clustered&&pa.role==='core'&&pb.role==='core'&&pa.extent&&pb.extent?(pa.extent+pb.extent)*.84:(a.r+b.r+.25*(clustered?(pa.motionScale??1):1))*.9;
+  const min=clustered&&pa.role==='core'&&pb.role==='core'&&pa.extent&&pb.extent?Math.max((pa.extent+pb.extent)*(.9-.2*energy),a.r+b.r+1.3*(pa.motionScale??1)):(a.r+b.r+.25*(clustered?(pa.motionScale??1):1))*.9;
   if(d<min){const ux=d>1e-5?dx/d:Math.cos(a.phase),uy=d>1e-5?dy/d:Math.sin(a.phase),push=(min-d)*.5;
    a.x-=ux*push;a.y-=uy*push;b.x+=ux*push;b.y+=uy*push;
   }
  }
  return targets.map((q,i)=>{
   const p=particles[i],dx=q.x-p.x,dy=q.y-p.y,d=Math.hypot(dx,dy);
-  const maxMove=clustered?(p.role==='core'?Math.min(3.2,(p.extent??9)*.4):Math.min(8.5,(p.extent??9)*.75)):8.5;
+  const maxMove=clustered?(p.role==='core'?Math.min(5.5,(p.extent??9)*.85):Math.min(8.5,(p.extent??9)*1.3)):8.5;
   if(d>maxMove){q.x=p.x+dx/d*maxMove;q.y=p.y+dy/d*maxMove;}
   const r=Math.hypot(q.x-30,q.y-30),limit=27-q.r;
   if(r>limit){q.x=30+(q.x-30)/r*limit;q.y=30+(q.y-30)/r*limit;}
