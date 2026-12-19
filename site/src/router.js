@@ -11,6 +11,7 @@ function renderPage() {
   disposeResearchUniverse();
   disposeResearchGraphics();
   disposeResearchAreaGraphics();
+  disposeParticleNavigation();
   const [, requested = 'index', anchor] = location.hash.split('/');
   const key = Object.hasOwn(pages, requested) ? requested : 'index';
   const page = requested.startsWith('person-')&&!Object.hasOwn(pages,requested)?{title:'Profile unavailable · CCAI Lab',active:'people',main:'<section class="wrap section"><h1>Profile unavailable</h1><a href="#/people">Back to People</a></section>'}:!Object.hasOwn(pages,requested)&&requested.startsWith('project-')?{title:'Project unavailable · CCAI Lab',active:'projects',main:'<section class="wrap section"><h1>Project unavailable</h1><p>This project is not available to visitors.</p><a href="#/projects">View projects</a></section>'}:pages[key];
@@ -38,6 +39,7 @@ function renderPage() {
   mountPeople();
   mountResearchGraphics();
   mountResearchAreaGraphics();
+  mountParticleNavigation();
   requestAnimationFrame(() => {
     if (anchor) document.getElementById(decodeURIComponent(anchor))?.scrollIntoView();
     else window.scrollTo(0, 0);

@@ -43,3 +43,27 @@ Build and whitespace checks passed. Actual browser verified transparent idle bac
 
 ## Tooltip navigation arrow
 Appended a decorative diagonal arrow (↗) after the existing tooltip text in both modes. Accessible names, tooltip visibility/nowrap/auto-width, icon graphics and destinations unchanged. Build and two-mode output checks passed; browser visual checks were not rerun for this text-only change. No push/deployment.
+
+
+## Right-side tooltip placement
+Moved the shared tooltip to 10px right of the 60px disc, vertically centered. Narrow screens (600px or less) retain below-icon placement to avoid clipping while keeping a single line and the existing icon position. Wording, arrow, graphics and link targets unchanged. Build passed; browser measurements confirm 10px gap and center difference under 0.01px. Mobile 390 x 667 has no horizontal overflow. No push/deployment.
+
+
+## Option 04 Particle Shadows
+Removed the Hover disc background entirely. Each SVG circle now has size-dependent CSS drop-shadow parameters: Navy alpha 0.12–0.18, blur 3–4.2px, X offset 1–1.6px, Y offset 2–2.8px. Transparent shadows at rest transition with particle movement over 350ms (existing stagger preserved). Disc and SVG overflow allow shadows to render without clipping; no whole-icon box-shadow or glow. Existing reduced-motion, focus, tooltip and routing behavior retained.
+
+Build/whitespace checks passed. Compared both component modes against HEAD: 28 particles, coordinates, radii, fill, opacity and movement variables identical. Browser verified transparent background at rest and Hover, independent per-circle shadows and movement, visible overflow, tooltip text, focus indicator and navigation in both directions. The stale Hover background rule found during inspection was removed and rechecked. Physical touch and full-site regression not rerun. No push/deployment.
+
+
+## Interactive Depth & Dynamic Lighting
+Added `site/src/motion/particle-navigation.js`, mounted and disposed through the existing router. Shared SVG component retains its 28 original particles, base radii, palette and positions. A single requestAnimationFrame loop adds independent ambient phases, local cursor repulsion/attraction, depth-scaled parallax and up to 22% foreground enlargement. Frame-rate-independent interpolation smooths cursor, particle and shadow changes; local separation and radial/movement limits constrain crowding and displacement. Every particle casts its own shadow away from the cursor, with 1–4px offsets, 2–6px blur and 0.15–0.25 target alpha during interaction. Background stays transparent.
+
+IntersectionObserver suspends offscreen work; document visibility and reduced-motion changes cancel RAF. Routing disposes observers and event handlers. Touch pointer movement does not intercept native link navigation; keyboard focus retains the visual interaction and existing focus indicator. No external dependencies. Existing Hero animation files, page content, CSS sizing and title-side layout untouched. Build integration includes new runtime and cache version.
+
+Validation:
+- Build: 43 routes, passed. Whitespace check passed.
+- `node --test site/tests/particle-navigation.test.mjs site/tests/universe-navigation.test.mjs`: model/lifecycle tests and existing node-navigation tests passed (6 total).
+- Automated tests cover both modes, finite center/edge calculations, bounded geometry and enlargement, differing ambient positions, shadow direction, spacing, pointer response, return to zero shadow, offscreen/document-hidden/reduced-motion suspension, touch ignoring, listener cleanup and restoration on disposal.
+- Actual browser: both modes initialized; top-left and bottom-right cursor positions produce opposite smoothly changing shadow vectors; depth changes particle radius; background remains transparent; leaving clears shadow alpha. Original 60px disc and title center alignment verified. Scrolling icon offscreen leaves particle markup unchanged. Both navigation directions work; mobile 390 x 667 has no horizontal overflow. No captured browser errors.
+- Physical touch, actual OS reduced-motion switching and full-site performance benchmarks not performed; lifecycle settings tested with a controlled runtime harness.
+- No GitHub push or public deployment for this update.
