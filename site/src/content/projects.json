@@ -463,7 +463,8 @@
     "projectTagIds": [
       "ai-agents",
       "ai-ai-interaction",
-      "ai-society-emergent-phenomenon"
+      "ai-society-emergent-phenomenon",
+      "ai-agent-societies-collective-behavior"
     ]
   },
   {
@@ -1183,7 +1184,8 @@
     "projectTagIds": [
       "human-ai-interaction",
       "ai-ai-interaction",
-      "computational-social-science"
+      "computational-social-science",
+      "ai-agent-societies-collective-behavior"
     ]
   },
   {
@@ -1257,7 +1259,8 @@
     "projectTagIds": [
       "ai-agents",
       "ai-ai-interaction",
-      "ai-society-emergent-phenomenon"
+      "ai-society-emergent-phenomenon",
+      "ai-agent-societies-collective-behavior"
     ]
   },
   {
@@ -1333,7 +1336,8 @@
       "ai-agents",
       "ai-ai-interaction",
       "ai-society-emergent-phenomenon",
-      "computational-social-science"
+      "computational-social-science",
+      "ai-agent-societies-collective-behavior"
     ]
   },
   {
@@ -1411,7 +1415,8 @@
       "ai-agents",
       "ai-ai-interaction",
       "ai-society-emergent-phenomenon",
-      "computational-social-science"
+      "computational-social-science",
+      "ai-agent-societies-collective-behavior"
     ]
   }
 ]
