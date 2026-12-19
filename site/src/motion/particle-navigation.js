@@ -2,8 +2,8 @@ let disposeParticleNavigation=()=>{};
 
 function livingSatelliteTarget(p,i,particles,time,pointer,energy){
  const core=p.role==='core'?p:particles.find(q=>q.role==='core'&&q.group===p.group);
- const g=core.seed??p.group,phase=(p.seed??i)*2.399963,scale=p.motionScale??1,near=Math.exp(-((core.x-pointer.x)**2+(core.y-pointer.y)**2)/1200);
- const reaction=.32;
+ const g=core.seed??p.group,phase=(p.seed??i)*2.399963,scale=p.motionScale??1,near=Math.exp(-((core.x-pointer.x)**2+(core.y-pointer.y)**2)/1800);
+ const reaction=.55;
  const cx=core.x+scale*(.5*Math.sin(time*(.19+g*.025)+g*1.7)+energy*(pointer.x-core.x)*reaction*near);
  const cy=core.y+scale*(.45*Math.cos(time*(.17+g*.02)+g*1.3)+energy*(pointer.y-core.y)*reaction*near);
  const isCore=p.role==='core',depth=isCore?.78+.17*(.5+.5*Math.sin(g*1.9)):.2+.45*(.5+.5*Math.sin(phase));
@@ -30,16 +30,16 @@ function livingParticleTargets(particles,time,pointer,energy,mode){
   return {x:p.x+ax+dx,y:p.y+ay+dy,r:p.r*(1+.22*depth*energy),opacity:p.opacity*(1-.1*(1-depth)*energy),depth,phase};
  });
  // Local separation keeps the converging field from collapsing into a single point.
- for(let pass=0;pass<3;pass++)for(let i=0;i<targets.length;i++)for(let j=i+1;j<targets.length;j++){
+ for(let pass=0;pass<(clustered?6:3);pass++)for(let i=0;i<targets.length;i++)for(let j=i+1;j<targets.length;j++){
   const a=targets[i],b=targets[j],pa=particles[i],pb=particles[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
-  const min=clustered&&pa.role==='core'&&pb.role==='core'&&pa.extent&&pb.extent?Math.max((pa.extent+pb.extent)*(.9-.2*energy),a.r+b.r+1.3*(pa.motionScale??1)):(a.r+b.r+.25*(clustered?(pa.motionScale??1):1))*.9;
+  const min=clustered&&pa.role==='core'&&pb.role==='core'&&pa.extent&&pb.extent?Math.max((pa.extent+pb.extent)*(.9-.2*energy),a.r+b.r+2.2*(pa.motionScale??1)):(a.r+b.r+.25*(clustered?(pa.motionScale??1):1))*.9;
   if(d<min){const ux=d>1e-5?dx/d:Math.cos(a.phase),uy=d>1e-5?dy/d:Math.sin(a.phase),push=(min-d)*.5;
    a.x-=ux*push;a.y-=uy*push;b.x+=ux*push;b.y+=uy*push;
   }
  }
  return targets.map((q,i)=>{
   const p=particles[i],dx=q.x-p.x,dy=q.y-p.y,d=Math.hypot(dx,dy);
-  const maxMove=clustered?(p.role==='core'?Math.min(5.5,(p.extent??9)*.85):Math.min(8.5,(p.extent??9)*1.3)):8.5;
+  const maxMove=clustered?(p.role==='core'?Math.min(8,(p.extent??9)*1.25):Math.min(11,(p.extent??9)*1.8)):8.5;
   if(d>maxMove){q.x=p.x+dx/d*maxMove;q.y=p.y+dy/d*maxMove;}
   const r=Math.hypot(q.x-30,q.y-30),limit=27-q.r;
   if(r>limit){q.x=30+(q.x-30)/r*limit;q.y=30+(q.y-30)/r*limit;}
@@ -85,12 +85,13 @@ function mountParticleNavigation(){
   const dt=last===null?1/60:Math.min(.05,(now-last)/1000);last=now;
   const ease=1-Math.exp(-dt*4.8),lightEase=1-Math.exp(-dt*4.2);
   for(const e of entries)if(e.visible&&!e.link.hidden){
-   e.time+=dt;e.energy+=((e.hover||e.focus?1:0)-e.energy)*(1-Math.exp(-dt*6));
+   const active=e.hover||e.focus,returning=e.mode==='converge'&&!active;
+   e.time+=dt;e.energy+=((active?1:0)-e.energy)*(1-Math.exp(-dt*(returning?1.6:6)));
    e.pointer.x+=(e.target.x-e.pointer.x)*ease;e.pointer.y+=(e.target.y-e.pointer.y)*ease;
    const targets=livingParticleTargets(e.particles,e.time,e.pointer,e.energy,e.mode);
    targets.forEach((q,i)=>{const p=e.particles[i];
     if(!p.current)p.current={...q,x:p.x,y:p.y,r:p.r,opacity:p.opacity,shadowX:0,shadowY:0,alpha:0};
-    const positionEase=p.role==='core'?1-Math.exp(-dt*2.8/(p.inertia||1)):p.role==='satellite'?1-Math.exp(-dt*4.8/(p.inertia||1)):ease;
+    const positionEase=p.role==='core'?1-Math.exp(-dt*(returning?1.2:2.8)/(p.inertia||1)):p.role==='satellite'?1-Math.exp(-dt*(returning?1.8:4.8)/(p.inertia||1)):ease;
     for(const key of ['x','y','r','opacity','shadowX','shadowY','blur','alpha'])p.current[key]+=(q[key]-p.current[key])*(key.startsWith('shadow')?lightEase:(key==='x'||key==='y')?positionEase:ease);
     const c=p.current;p.el.setAttribute('cx',c.x.toFixed(3));p.el.setAttribute('cy',c.y.toFixed(3));p.el.setAttribute('r',c.r.toFixed(3));p.el.setAttribute('opacity',c.opacity.toFixed(3));
     p.el.style.filter=`drop-shadow(${c.shadowX.toFixed(3)}px ${c.shadowY.toFixed(3)}px ${c.blur.toFixed(3)}px rgba(67,92,122,${c.alpha.toFixed(4)}))`;
@@ -101,8 +102,9 @@ function mountParticleNavigation(){
  for(const e of entries){e.link.dataset.living='true';for(const p of e.particles){p.el.style.transition='none';p.el.style.transform='none';p.el.style.filter='none';}io.observe(e.link);
   const move=event=>{if(event.pointerType==='touch')return;const r=e.disc.getBoundingClientRect();if(!r.width||!r.height)return;e.target={x:Math.max(0,Math.min(60,(event.clientX-r.left)*60/r.width)),y:Math.max(0,Math.min(60,(event.clientY-r.top)*60/r.height))};e.hover=true;sync();};
   listen(e.link,'pointerenter',move);listen(e.link,'pointermove',move);
-  listen(e.link,'pointerleave',()=>{e.hover=false;e.target={x:30,y:30};});
-  listen(e.link,'pointercancel',()=>{e.hover=false;e.target={x:30,y:30};});
+  const leave=()=>{e.hover=false;if(e.mode!=='converge')e.target={x:30,y:30};};
+  listen(e.link,'pointerleave',leave);
+  listen(e.link,'pointercancel',leave);
   listen(e.link,'focus',()=>{e.focus=true;sync();});listen(e.link,'blur',()=>{e.focus=false;});
  }
  listen(document,'visibilitychange',()=>{sync();refreshAtlas();});

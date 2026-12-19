@@ -18,7 +18,7 @@ test('Both fields retain bounded geometry, varied ambient phases and depth; ligh
    result.forEach((p,i)=>{
     for(const k of ['x','y','r','opacity','shadowX','shadowY','blur','alpha'])assert.ok(Number.isFinite(p[k]));
     assert.ok(Math.hypot(p.x-30,p.y-30)+p.r<=27.001);
-    assert.ok(Math.hypot(p.x-base[i].x,p.y-base[i].y)<=8.501);
+    assert.ok(Math.hypot(p.x-base[i].x,p.y-base[i].y)<=(mode==='converge'?11.001:8.501));
     assert.ok(p.r<=base[i].r*1.221);assert.ok(p.alpha>=0&&p.alpha<=.25);
     if(!energy)assert.equal(p.alpha,0);
     if(pointer.x===0)assert.ok(p.shadowX>0&&p.shadowY>0);
@@ -101,7 +101,11 @@ test('Hover gathers distinct research clusters toward the cursor and returns the
  const resting=distance(),before=cores.map(n=>({x:+n.attrs.cx,y:+n.attrs.cy}));
  h.link.fire('pointermove',{pointerType:'mouse',clientX:cursor.x,clientY:cursor.y});h.step();
  assert.ok(Math.hypot(+cores[0].attrs.cx-before[0].x,+cores[0].attrs.cy-before[0].y)<.15);
- h.step(240);assert.ok(distance()<resting-8,'Cluster centers should visibly approach the cursor');
- h.link.fire('pointerleave');h.step(300);assert.ok(distance()>resting-3,'Clusters should return toward their ambient arrangement');
+ h.step(240);assert.ok(distance()<resting-16,'Cluster centers should visibly approach the cursor');
+ const gathered=cores.map(n=>({x:+n.attrs.cx,y:+n.attrs.cy}));
+ h.link.fire('pointerleave');h.step(12);
+ assert.ok(cores.reduce((sum,n,i)=>sum+Math.hypot(+n.attrs.cx-gathered[i].x,+n.attrs.cy-gathered[i].y),0)/cores.length<.3,'First 200ms of release should retain inertia');
+ assert.ok(distance()<resting-10,'Gathering should persist briefly rather than snap back');
+ h.step(360);assert.ok(distance()>resting-3,'Clusters should return toward their ambient arrangement');
  h.run('disposeParticleNavigation()');
 });
