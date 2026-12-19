@@ -1,3 +1,4 @@
+import {CircularParticleNavigation} from './circular-particle-navigation.mjs';
 import {particleModeControl} from './particle-mode-control.mjs';
 import {projectTagDefinitions} from './project-tags.mjs';
 import {CCAIBrand} from './ccai-brand.mjs';
@@ -40,6 +41,7 @@ const pages = {};
 for (const [key,route] of Object.entries(routes)) {
   if(projects.some(p=>p.id===key)&&!publicIds.has(key))continue;
   let html = await read(`src/pages/${route.template}`);
+  html=html.replace('{{navigation:particles:expand}}',CircularParticleNavigation('expand')).replace('{{navigation:particles:converge}}',CircularParticleNavigation('converge'));
   if(key==='people')html=html.replace('{{people:sections}}',renderPeopleSections([...peopleSeed,...peoplePreviewSamples],research,publicProjects,publications));
   if(key==='publications')html=html.replace('{{publications:selected}}',renderSelectedPapers(publications,publicationPreviewSamples,research.areas)).replace('{{publications:all}}',renderAllPapers(publications,research.areas,publicProjects)).replace('{{publications:count}}',publications.length+' publications');
   if(key==='index')html=html.replace('{{home:research}}',renderHomeResearch(research)).replace('{{home:projects}}',renderHomeProjects(publicProjects)).replace('{{home:publications}}',renderHomePublications(publications,publicationPreviewSamples)).replace('{{home:people}}',renderHomePeople(peopleSeed));
@@ -84,6 +86,7 @@ await cp(path.join(root,'scripts/project-tags.mjs'),path.join(root,'dist/admin/p
 await cp(path.join(root,'src/styles/approved.css'),path.join(root,'dist/styles.css'));
 await cp(path.join(root,'src/styles/home-hero.css'),path.join(root,'dist/home-hero.css'));
 await cp(path.join(root,'src/styles/particle-mode-control.css'),path.join(root,'dist/particle-mode-control.css'));
+await cp(path.join(root,'src/styles/circular-particle-navigation.css'),path.join(root,'dist/circular-particle-navigation.css'));
 await cp(path.join(root,'src/styles/about-hero.css'),path.join(root,'dist/about-hero.css'));
 await cp(path.join(root,'src/styles/projects-motion.css'),path.join(root,'dist/projects-motion.css'));
 await cp(path.join(root,'src/styles/relocated-motion.css'),path.join(root,'dist/relocated-motion.css'));
@@ -100,7 +103,7 @@ await writeFile(path.join(root,'dist/app.js'),js);
 await writeFile(path.join(root,'dist/projects.json'),JSON.stringify(publicProjects));
 await writeFile(path.join(root,'dist/people.json'),JSON.stringify(peopleSeed));
 await writeFile(path.join(root,'dist/publications.json'),JSON.stringify(publications));
-const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css?v=particle-icons-1"><link rel="stylesheet" href="./particle-mode-control.css?v=2"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css"><link rel="stylesheet" href="./project-content.css"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css?v=particle-icons-1"><link rel="stylesheet" href="./contact.css"><link rel="stylesheet" href="./brand.css"></head><body>' +
+const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css?v=particle-icons-1"><link rel="stylesheet" href="./particle-mode-control.css?v=2"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css?v=particle-navigation-1"><link rel="stylesheet" href="./project-content.css"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css?v=particle-icons-1"><link rel="stylesheet" href="./contact.css"><link rel="stylesheet" href="./brand.css"><link rel="stylesheet" href="./circular-particle-navigation.css?v=1"></head><body>' +
   (await read('src/components/header.html')) + '<main id="main">' + pages.index.main + '</main>' +
   (await read('src/components/footer.html')) + '<script src="./app.js"></script></body></html>';
 await writeFile(path.join(root,'dist/index.html'),html.replaceAll('{{brand:ccai}}',CCAIBrand()));

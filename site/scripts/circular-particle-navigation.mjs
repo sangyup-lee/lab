@@ -1,0 +1,13 @@
+// Decorative particles only; native links keep navigation usable without JavaScript.
+export function CircularParticleNavigation(mode){
+ if(!['expand','converge'].includes(mode))throw new Error('Unknown particle navigation mode');
+ const expand=mode==='expand',label=expand?'Projects':'Areas',href=expand?'#/projects':'#/research';
+ const colors=['#315579','#648CB8','#926B5B','#64766A'];
+ const dots=Array.from({length:28},(_,i)=>{
+  const phase=i*2.399963,r=(expand?21:12)*Math.sqrt((i+.5)/28);
+  const x=r*Math.cos(phase),y=r*Math.sin(phase),scale=expand?1.12+.07*Math.sin(i*1.7):.54+.13*Math.cos(i*.9);
+  const f=n=>n.toFixed(3);
+  return `<circle cx="${f(30+x)}" cy="${f(30+y)}" r="${f(.8+1.15*(.5+.5*Math.sin(i*1.71))**3)}" fill="${colors[i%4]}" opacity="${f(.5+.38*(.5+.5*Math.cos(i*.73)))}" style="--particle-dx:${f(x*(scale-1))}px;--particle-dy:${f(y*(scale-1))}px;--particle-delay:${i%5*6}ms"/>`;
+ }).join('');
+ return `<a class="circular-particle-navigation" data-particle-navigation="${mode}" href="${href}" aria-label="Explore research ${expand?'projects':'areas'}"><span class="circular-particle-navigation-disc"><svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true" focusable="false">${dots}</svg></span><span class="circular-particle-navigation-label">${label} ↗</span></a>`;
+}
