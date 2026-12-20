@@ -1,7 +1,7 @@
 let projectCatalogSignature=JSON.stringify(projectSeed),projectCatalogStarted=false,projectCatalogRequest=null;
 function applyProjectCatalogView(){
  const home=document.querySelector('.hy-home .hy-projects');
- if(home)home.innerHTML=visitorProjects(projectSeed).filter(p=>p.featured).map(p=>renderProjectCard(p,false,true)).join('');
+ if(home)home.innerHTML=visitorProjects(projectSeed).filter(p=>p.featured).reverse().map(p=>renderProjectCard(p,false,true)).join('');
  document.querySelectorAll('[data-research-related]').forEach(slot=>{
    const related=visitorProjects(projectSeed).filter(p=>p.researchAreaIds?.includes(slot.dataset.researchRelated));
    slot.innerHTML=related.length?'<div class="research-related"><h4>Related Projects</h4><ul class="related">'+related.map(p=>`<li><a class="textlink" href="#/${projectEscape(p.slug)}">${projectEscape(p.title)}<span aria-hidden="true">↗</span></a></li>`).join('')+'</ul></div>':'';
