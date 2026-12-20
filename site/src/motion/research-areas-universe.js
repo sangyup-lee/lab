@@ -8,7 +8,7 @@ class ResearchAreasUniverse {
  }
  setData(data){
   this.data=data;this.lastFocus=undefined;this.areas=areaUniverseLayout(data);this.groups=areaLegacyDomains;
-  this.nodes=this.areas.map(a=>({...a,key:'area:'+a.id,role:'area',areaIds:[a.id],radius:6}));
+  this.nodes=this.areas.map(a=>({...a,key:'area:'+a.id,role:'area',areaIds:[a.id],radius:areaUniverseAreaRadius}));
   this.topics=areaUniverseTopicSlots(data,this.areas);this.nodes.push(...this.topics);
   this.byId=new Map(this.nodes.map(n=>[n.key,n]));this.byArea=new Map(this.areas.map(a=>[a.id,a]));
   const keep=new Set(this.nodes.map(n=>n.key));for(const key of this.states.keys())if(!keep.has(key))this.states.delete(key);
@@ -28,7 +28,7 @@ class ResearchAreasUniverse {
   const g=c.createRadialGradient(23,21,2,32,32,31);g.addColorStop(0,tone(.68));g.addColorStop(.32,tone(.22));g.addColorStop(.64,color);g.addColorStop(1,tone(-.36));
   c.fillStyle=g;c.beginPath();c.arc(32,32,31,0,Math.PI*2);c.fill();this.sprites.set(color,sprite);return sprite;
  }
- render({w,h,time,dt,yaw,pitch,zoom,pointer,focus,reduced}){
+ render({w,h,time,dt,yaw,pitch,zoom,pointer,focus,hovered=null,reduced}){
   const start=performance.now(),ctx=this.ctx,rotation=areaLegacyAutoRotation(time,this.axes),turn=yaw+rotation[0],tilt=pitch+rotation[1],roll=rotation[2];
   const referenceHeight=areaLegacyReferenceHeight(typeof window==='undefined'?w:window.innerWidth),domains=areaLegacyDomainPositions(time,this.axes.map(a=>a.phase));
   const verticalOffset=areaLegacyViewportOffset(domains,w,h,referenceHeight,turn,tilt,zoom,roll);
@@ -48,9 +48,17 @@ class ResearchAreasUniverse {
   };
   for(const n of this.nodes)if(n.role==='area'){
    const s=this.states.get(n.key),target=areaLegacyProjectTarget(n,domains,time);
-   if(!s.ready){Object.assign(s,target);s.ready=true;}else stepAreaLegacyProjectMotion(s,target,reduced?0:dt);
-   const p=project(s),entry=s.entry,desired=active?(parents.has(n.id)?1:.16):1;s.alpha+=(desired-s.alpha)*ease;if(Math.abs(s.alpha-desired)>.002)this.settling=true;
-   Object.assign(entry,p,{r:6*p.scale*mobileFit*(n.key===focus?1.3:1),alpha:s.alpha*Math.max(.35,Math.min(1,.8+p.depth*.55))});
+   const holding=n.key===hovered,entry=s.entry;
+   if(holding&&!s.pin&&Number.isFinite(entry.x)){s.pin={x:entry.x/w,y:entry.y/h,depth:entry.depth,scale:entry.scale};s.vx=s.vy=s.vz=0;}
+   if(!s.ready){Object.assign(s,target);s.ready=true;}else if(!holding)stepAreaLegacyProjectMotion(s,target,reduced?0:dt);
+   const p=project(s);
+   if(holding&&s.pin){Object.assign(p,{x:s.pin.x*w,y:s.pin.y*h,depth:s.pin.depth,scale:s.pin.scale});s.returning=false;}
+   else {
+    if(s.pin){s.pin=null;s.returning=true;}
+    if(s.returning){const k=reduced?1:1-Math.exp(-dt*3);for(const axis of ['x','y','depth','scale'])p[axis]=entry[axis]+(p[axis]-entry[axis])*k;if(Math.hypot(p.x-entry.x,p.y-entry.y)>.01)this.settling=true;else if(dt>0)s.returning=false;}
+   }
+   const desired=active?(parents.has(n.id)?1:.16):1;s.alpha+=(desired-s.alpha)*ease;if(Math.abs(s.alpha-desired)>.002)this.settling=true;
+   Object.assign(entry,p,{r:n.radius*p.scale*mobileFit*(n.key===focus?1.3:1),alpha:s.alpha*Math.max(.35,Math.min(1,.8+p.depth*.55))});
    this.screen.push(entry);this.jobs.push(entry);lookup.set(entry.key,entry);
   }
   for(const dot of this.shell){
@@ -78,7 +86,7 @@ class ResearchAreasUniverse {
   return this.screen;
  }
  dispose(){this.states.clear();this.sprites.clear();this.jobs.length=this.screen.length=this.decoration.length=this.shell.length=0;}
- reset(){for(const s of this.states.values()){s.ready=false;s.dx=s.dy=0;}}
+ reset(){for(const s of this.states.values()){s.ready=false;s.dx=s.dy=0;s.pin=null;s.returning=false;}}
 }
 
 let disposeResearchAreasUniverse=()=>{};
@@ -90,7 +98,7 @@ function mountResearchAreasUniverse(){
  const pointer={x:0,y:0,tx:0,ty:0,force:0,target:0},listen=(el,k,fn,options)=>{el.addEventListener(k,fn,options);cleanups.push(()=>el.removeEventListener(k,fn,options));};renderer.setData(data);
  const pending=()=>!mq.matches&&(renderer.settling||Math.abs(pointer.force-pointer.target)>.002||pointer.target>0&&Math.hypot(pointer.x-pointer.tx,pointer.y-pointer.ty)>.2);
  function draw(dt=0){
-  screen=renderer.render({w,h,time:t,dt,yaw,pitch,zoom,pointer,focus:hovered||selected,reduced:mq.matches});root.dataset.ready='true';canvas.dataset.areaCount=String(data.areas.length);canvas.dataset.domainCount='3';canvas.dataset.topicCount=String(data.topics.length);
+  screen=renderer.render({w,h,time:t,dt,yaw,pitch,zoom,pointer,focus:hovered||selected,hovered,reduced:mq.matches});root.dataset.ready='true';canvas.dataset.areaCount=String(data.areas.length);canvas.dataset.domainCount='3';canvas.dataset.topicCount=String(data.topics.length);
   const p=screen.find(p=>p.key===hovered);tooltip.hidden=!p;if(p){const title=p.role==='topic'?p.title+' — '+p.areaIds.map(id=>renderer.byArea.get(id)?.title).filter(Boolean).join(', '):p.title;if(tooltip.textContent!==title){tooltip.textContent=title;tipDirty=true;}if(tipDirty){tipWidth=tooltip.offsetWidth||250;tipHeight=tooltip.offsetHeight||50;tipDirty=false;}tooltip.style.left=Math.max(4,Math.min(w-tipWidth-4,p.x+15))+'px';tooltip.style.top=Math.max(4,Math.min(h-tipHeight-4,p.y-tipHeight-15))+'px';}
  }
  function schedule(){if(!raf&&!disposed&&visible&&!document.hidden&&(!paused||pending()))raf=requestAnimationFrame(frame);}
@@ -101,7 +109,7 @@ function mountResearchAreasUniverse(){
  function controls(){button.textContent=paused?'Play':'Pause';button.setAttribute('aria-pressed',String(paused));}
  function resize(){tipDirty=true;resolution=renderer.quality;const r=canvas.getBoundingClientRect();w=r.width;h=r.height;const d=Math.min(devicePixelRatio||1,w<600?1.25:1.5)*(renderer.quality<1?.8:1);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);draw();schedule();}
  const position=e=>{const r=canvas.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top};};
- function hit(e){const p=position(e);let found=null,best=Infinity;for(const n of screen){const d=Math.hypot(p.x-n.x,p.y-n.y),reach=Math.max(e.pointerType==='touch'?18:12,n.r+8);if(d<reach&&d/reach<best){best=d/reach;found=n;}}return found;}
+ function hit(e){const p=position(e),held=screen.find(n=>n.role==='area'&&n.key===hovered);if(e.pointerType!=='touch'&&held&&Math.hypot(p.x-held.x,p.y-held.y)<Math.max(12,held.r+8))return held;let found=null,best=Infinity;for(const n of screen){const d=Math.hypot(p.x-n.x,p.y-n.y),reach=Math.max(e.pointerType==='touch'?18:12,n.r+8);if(d<reach&&d/reach<best){best=d/reach;found=n;}}return found;}
  function choose(n){
   if(!n)return;selected=n.key;live.textContent=n.title;const area=document.getElementById(n.role==='area'?n.id:n.areaIds[0]);if(!area)return;
   const topic=n.role==='topic'?[...area.querySelectorAll('.research-topics li')].find(el=>el.textContent.trim()===n.title):null,target=topic||area;target.classList.remove('research-universe-focus');void target.offsetWidth;target.classList.add('research-universe-focus');target.addEventListener('animationend',()=>target.classList.remove('research-universe-focus'),{once:true});area.scrollIntoView({behavior:mq.matches?'auto':'smooth',block:'start'});area.focus({preventScroll:true});draw();

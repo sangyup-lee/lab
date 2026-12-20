@@ -44,6 +44,21 @@ test('Hover emphasizes recorded memberships, while additions/removals preserve r
  const next=model.researchAreaUniverseData({...research,areas:[...research.areas,{id:'test-area',title:'TEST ONLY',topics:['TEST topic']}]},mapping);r.setData(next);r.render(options());assert.equal(r.states.get(area.key),state);assert.equal(r.screen.find(n=>n.key===area.key).color,color);assert.equal(r.screen.length,60);
  const removed=model.researchAreaUniverseData({...research,areas:research.areas.filter(a=>a.id!==area.id)},mapping);r.setData(removed);r.render(options());assert.equal(r.states.has(area.key),false);r.dispose();assert.equal(r.states.size,0);assert.equal(r.sprites.size,0);
 });
+
+test('Larger area nodes hold their screen position on hover while domains keep moving, then resume smoothly',()=>{
+ const c=context(),r=new c.Engine(canvasContext());r.setData(data);r.render(options());
+ const area={...r.screen.find(n=>n.role==='area')},other={...r.screen.find(n=>n.role==='area'&&n.key!==area.key)};
+ assert.equal(area.r/area.scale,7.5);const shell={...r.jobs.find(n=>n.role==='decoration')};
+ for(let i=1;i<=120;i++)r.render(options({time:i/60,focus:area.key,hovered:area.key}));
+ const held=r.screen.find(n=>n.key===area.key);for(const axis of ['x','y','depth','scale'])assert.equal(held[axis],area[axis]);
+ assert.ok(Math.hypot(r.screen.find(n=>n.key===other.key).x-other.x,r.screen.find(n=>n.key===other.key).y-other.y)>1);
+ assert.ok(r.jobs.some(n=>n.role==='decoration'&&Math.hypot(n.x-shell.x,n.y-shell.y)>1));assert.equal(r.groups.length,3);
+ r.render(options({time:2.02}));const released={...r.screen.find(n=>n.key===area.key)};
+ assert.ok(Math.hypot(released.x-area.x,released.y-area.y)>0);assert.ok(Math.hypot(released.x-area.x,released.y-area.y)<15);
+ for(let i=1;i<=180;i++)r.render(options({time:2.02+i/60,focus:area.key}));
+ assert.ok(Math.hypot(r.screen.find(n=>n.key===area.key).x-area.x,r.screen.find(n=>n.key===area.key).y-area.y)>5);
+ assert.equal(r.states.get(area.key).pin,null);r.reset();assert.ok([...r.states.values()].every(s=>!s.pin&&!s.returning));
+});
 test('Stable IDs and data reorder do not alter layouts; 7/12/24 areas and 51/120/240 topics remain finite without omission',()=>{
  const reverse=model.researchAreaUniverseData({...research,areas:[...research.areas].reverse()},mapping);assert.deepEqual(model.areaUniverseLayout(reverse),model.areaUniverseLayout(data));
  for(const count of [7,12,24]){

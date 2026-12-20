@@ -1,5 +1,6 @@
 import {researchAtlasData,researchAtlasHash} from './research-atlas.mjs';
 import {areaLegacyDomains,areaLegacyDomainPositions,areaLegacyProjectTarget,projectAreaLegacyViewport,areaLegacyReferenceHeight,areaLegacyViewportOffset} from './research-universe-legacy.mjs';
+export const areaUniverseAreaRadius=7.5;
 export function areaUniverseSmooth(x){x=Math.max(0,Math.min(1,x));return x*x*x*(x*(x*6-15)+10);}
 // Data adapter only. No relation is inferred from titles, prose, pillars or project tags.
 export function researchAreaUniverseData(research,mapping={areas:{}}){
@@ -44,6 +45,6 @@ export function researchAreaUniverseFallback(research,mapping){
  const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
  const project=p=>projectAreaLegacyViewport(p,900,400,areaLegacyReferenceHeight(1000),0,-.12,1,0),parts=[];
  for(let g=0;g<3;g++){const d=domains[g];for(let i=0;i<125;i++){const s=areaUniverseShell(i,125,0),p=project({x:d.x+s.x,y:d.y+s.y,z:d.z+s.z});parts.push(`<circle cx="${p.x}" cy="${p.y}" r="${(.78+3.32*Math.pow(.5+.5*Math.sin(i*1.71+g*.83),2.5))*Math.pow(p.scale,1.5)}" fill="${d.color}" opacity=".6"/>`);}const p=project(d);parts.push(`<text x="${p.x}" y="${p.y-65*p.scale}" text-anchor="middle" fill="${d.color}" font-family="Arial, sans-serif" font-size="16">${d.label}</text>`);}
- for(const a of areas){const p=project(areaLegacyProjectTarget(a,domains,0));for(let g=0;g<3;g++)if(a.weights[g]){const q=project(domains[g]);parts.push(`<path d="M${p.x} ${p.y}L${q.x} ${q.y}" stroke="#435C7A" opacity=".3"/>`);}parts.push(`<circle cx="${p.x}" cy="${p.y}" r="${6*p.scale}" fill="${a.color}"><title>${esc(a.title)}</title></circle>`);}
+ for(const a of areas){const p=project(areaLegacyProjectTarget(a,domains,0));for(let g=0;g<3;g++)if(a.weights[g]){const q=project(domains[g]);parts.push(`<path d="M${p.x} ${p.y}L${q.x} ${q.y}" stroke="#435C7A" opacity=".3"/>`);}parts.push(`<circle cx="${p.x}" cy="${p.y}" r="${areaUniverseAreaRadius*p.scale}" fill="${a.color}"><title>${esc(a.title)}</title></circle>`);}
  return `<svg viewBox="0 0 900 400" role="img" aria-label="${data.areas.length} research areas and ${data.topics.length} registered topics in Humans, AI and Society">${parts.join('')}</svg>`;
 }

@@ -110,7 +110,7 @@ await writeFile(path.join(root,'dist/people.json'),JSON.stringify(peopleSeed));
 await writeFile(path.join(root,'dist/publications.json'),JSON.stringify(publications));
 const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css?v=particle-icons-1"><link rel="stylesheet" href="./particle-mode-control.css?v=2"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css?v=area-universe-1"><link rel="stylesheet" href="./project-content.css?v=convergence-1"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css?v=particle-icons-1"><link rel="stylesheet" href="./contact.css"><link rel="stylesheet" href="./brand.css"><link rel="stylesheet" href="./circular-particle-navigation.css?v=11"></head><body>' +
   (await read('src/components/header.html')) + '<main id="main">' + pages.index.main + '</main>' +
-  (await read('src/components/footer.html')) + '<script src="./app.js?v=research-area-universe-has-2"></script></body></html>';
+  (await read('src/components/footer.html')) + '<script src="./app.js?v=research-area-universe-hover-3"></script></body></html>';
 await writeFile(path.join(root,'dist/index.html'),html.replaceAll('{{brand:ccai}}',CCAIBrand()));
 await writeFile(path.join(root,'dist/build-info.json'),JSON.stringify({routes:Object.keys(pages),source:JSON.parse(await read('src/content/provenance.json'))},null,2));
 console.log(`Built ${Object.keys(pages).length} visitor routes and local project editor. No database or external dependencies.`);
