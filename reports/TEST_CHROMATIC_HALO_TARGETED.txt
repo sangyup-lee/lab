@@ -1,0 +1,25 @@
+✔ Ring RGBA pixels and neutral core gradient exactly match the supplied Soft Ring reference (811.1727ms)
+✔ Deeper ring colors preserve every alpha value and leave the diffuse Halo pixels unchanged (181.7395ms)
+✔ Cached sprites keep the reference .61 core radius, translucent ring and slow per-ID rotation (1.5144ms)
+✔ Build-only fallback PNG retains every original ring pixel including its soft alpha envelope (167.6497ms)
+✔ Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships (4.358ms)
+✔ Recovered geometry source is exactly commit 18689b0, with only exports and identifier namespacing (134.5337ms)
+✔ Seven areas stay inside the three-domain world; approved mappings normalize without inferred scores (3.5487ms)
+✔ Original bead gradient is cached; all area/topic identities survive rotation and depth sorting (466.6447ms)
+✔ Hover emphasizes recorded memberships, while additions/removals preserve retained motion states (449.4849ms)
+✔ Larger area nodes hold their screen position on hover while domains keep moving, then resume smoothly (1063.2757ms)
+✔ Stable IDs and data reorder do not alter layouts; 7/12/24 areas and 51/120/240 topics remain finite without omission (1255.8487ms)
+✔ Keyboard selection scrolls to real content, drags do not navigate, reduced/hidden/offscreen states stop and cleanup is complete (273.5666ms)
+✔ Halo replacement preserves every node coordinate, radius, small-dot color and connection geometry from the previous renderer (704.2188ms)
+✔ Research orbit projection, 25 curves and 75 depth-sorted particles reproduce the supplied equations (41.1809ms)
+✔ Research hero layout follows the requested sequence without changing detailed content generation (92.7094ms)
+✔ Orbits preserve elapsed speed, pause, drag axes, visibility, reduced motion, touch cancellation and cleanup (1763.8531ms)
+✔ Central dot is between clipped rear and front geometry in the fallback (13.3167ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4622.7872

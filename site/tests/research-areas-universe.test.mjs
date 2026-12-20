@@ -5,12 +5,13 @@ import {readFileSync} from 'node:fs';
 import {performance} from 'node:perf_hooks';
 import * as model from '../scripts/research-area-universe.mjs';
 import * as legacy from '../scripts/research-universe-legacy.mjs';
+import * as halo from '../scripts/chromatic-halo.mjs';
 import {execFileSync} from 'node:child_process';
 import {researchAtlasHash} from '../scripts/research-atlas.mjs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const research=JSON.parse(read('src/content/research.json')),mapping=JSON.parse(read('src/content/research-universe-mapping.json')),data=model.researchAreaUniverseData(research,mapping),source=read('src/motion/research-areas-universe.js');
-function canvasContext(){return {...Object.fromEntries(['clearRect','beginPath','moveTo','lineTo','stroke','fill','arc','drawImage','fillText','setTransform'].map(k=>[k,()=>{}])),createRadialGradient(){return {addColorStop(){}};}};}
-function context(extras={}){const c=vm.createContext({performance,...model,...legacy,researchUniverseMapping:mapping,researchAtlasHash,document:{createElement:()=>({getContext:()=>canvasContext()})},...extras});vm.runInContext(source+';this.Engine=ResearchAreasUniverse;',c);return c;}
+function canvasContext(){return {...Object.fromEntries(['clearRect','beginPath','moveTo','lineTo','stroke','fill','arc','drawImage','fillText','setTransform','fillRect','save','restore','translate','rotate','putImageData'].map(k=>[k,()=>{}])),createImageData(w,h){return {data:new Uint8ClampedArray(w*h*4)};},createRadialGradient(){return {addColorStop(){}};}};}
+function context(extras={},script=source){const c=vm.createContext({performance,...model,...legacy,...halo,researchUniverseMapping:mapping,researchAtlasHash,document:{createElement:()=>({getContext:()=>canvasContext()})},...extras});vm.runInContext(script+';this.Engine=ResearchAreasUniverse;',c);return c;}
 const options=(extra={})=>({w:1100,h:489,time:0,dt:1/60,yaw:0,pitch:-.12,zoom:1,pointer:{x:550,y:244.5,force:0},focus:null,reduced:false,...extra});
 test('Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships',()=>{
  assert.equal(data.areas.length,7);assert.equal(data.topics.length,51);assert.equal(data.links.length,51);assert.ok(data.links.every(l=>l.kind==='membership'));
@@ -29,12 +30,16 @@ test('Recovered geometry source is exactly commit 18689b0, with only exports and
 test('Seven areas stay inside the three-domain world; approved mappings normalize without inferred scores',()=>{
  const areas=model.areaUniverseLayout(data);assert.equal(areas.length,7);assert.ok(areas.every(a=>Math.abs(a.weights.reduce((s,v)=>s+v,0)-1)<1e-10));
  assert.deepEqual(areas.find(a=>a.id==='human-ai-interaction').weights,[.5,.5,0]);
+ assert.equal(areas.find(a=>a.id==='human-ai-interaction').color,'#7b7c8a');
+ assert.equal(areas.find(a=>a.id==='ai-society-coevolution').color,'#737a7f');
+ assert.equal(areas.find(a=>a.id==='ai-agency-autonomy').color,'#648cb8');
+ assert.ok(model.areaUniverseTopicSlots(data,areas).every(t=>t.g<0||t.color===legacy.areaLegacyDomains[t.g].color));
  const unset=model.areaUniverseLayout(model.researchAreaUniverseData(research));assert.ok(unset.every(a=>!a.classified&&a.weights.every(w=>w===0)));
  for(const t of [0,6,12,35]){const domains=legacy.areaLegacyDomainPositions(t,[0,2.094,4.188]);assert.equal(domains.length,3);for(const a of areas)assert.ok(Object.values(legacy.areaLegacyProjectTarget(a,domains,t)).every(Number.isFinite));}
 });
 test('Original bead gradient is cached; all area/topic identities survive rotation and depth sorting',()=>{
- let gradients=0;const spriteContext={...canvasContext(),createRadialGradient(...args){gradients++;assert.deepEqual(args,[23,21,2,32,32,31]);return {addColorStop(){}};}},c=context({document:{createElement:()=>({getContext:()=>spriteContext})}}),r=new c.Engine(canvasContext());r.setData(data);
- r.render(options());const cached=gradients;for(let i=1;i<100;i++)r.render(options({time:i/30}));assert.equal(gradients,cached);assert.equal(cached,new Set(data.areas.map(a=>a.color)).size);
+ let gradients=0;const spriteContext={...canvasContext(),createRadialGradient(...args){gradients++;assert.deepEqual(args,args[0]===23?[23,21,2,32,32,31]:[480*.48,480*.46,480*.025,240,240,240]);return {addColorStop(){}};}},c=context({document:{createElement:()=>({getContext:()=>spriteContext})}}),r=new c.Engine(canvasContext());r.setData(data);
+ r.render(options());const cached=gradients;for(let i=1;i<100;i++)r.render(options({time:i/30}));assert.equal(gradients,cached);assert.equal(cached,new Set(r.jobs.filter(p=>p.role!=='area').map(p=>p.color)).size+1);assert.ok(r.halo?.ring&&r.halo?.core);
  assert.equal(r.screen.filter(n=>n.role==='area').length,7);assert.equal(r.screen.filter(n=>n.role==='topic').length,51);assert.equal(r.screen.length,58);assert.equal(r.groups.length,3);assert.equal(r.jobs.filter(n=>n.role!=='area').length,375);assert.ok(r.jobs.some(n=>n.role==='decoration'));assert.ok(r.screen.every(n=>n.role!=='decoration'));
  for(let i=1;i<r.jobs.length;i++)assert.ok(r.jobs[i].depth>=r.jobs[i-1].depth);assert.ok(Math.max(...r.screen.map(n=>n.depth))-Math.min(...r.screen.map(n=>n.depth))>.4);
 });
@@ -90,4 +95,18 @@ test('Keyboard selection scrolls to real content, drags do not navigate, reduced
  h.observers[0].f([{isIntersecting:false}]);assert.equal(h.frames.size,0);h.observers[0].f([{isIntersecting:true}]);h.step(2);
  h.mq.matches=true;h.mq.fire('change');h.step(2);assert.equal(h.frames.size,0);h.run('disposeResearchAreasUniverse()');assert.equal(h.frames.size,0);assert.equal(h.timers.size,0);assert.ok(h.observers.every(o=>o.disconnected));
  for(const el of [h.canvas,h.doc,h.button,h.mq])for(const list of el.listeners.values())assert.equal(list.size,0);
+});
+
+
+test('Halo replacement preserves every node coordinate, radius, small-dot color and connection geometry from the previous renderer',()=>{
+ const previous=execFileSync('git',['show','e951d7f:site/src/motion/research-areas-universe.js'],{cwd:new URL('../../',import.meta.url),encoding:'utf8'});
+ const beforeContext=context({},previous),afterContext=context(),before=new beforeContext.Engine(canvasContext()),after=new afterContext.Engine(canvasContext());before.setData(data);after.setData(data);
+ const fields=['x','y','r','depth','scale','color','alpha'];
+ for(let i=0;i<60;i++){
+  const o=options({time:i/15});before.render(o);after.render(o);
+  assert.equal(before.screen.length,after.screen.length);
+  for(let j=0;j<before.screen.length;j++)for(const field of fields)assert.equal(after.screen[j][field],before.screen[j][field]);
+  const a=after.jobs.filter(p=>p.role!=='area'),b=before.jobs.filter(p=>p.role!=='area');assert.equal(a.length,b.length);
+  for(let j=0;j<a.length;j++)for(const field of fields)assert.equal(a[j][field],b[j][field]);
+ }
 });

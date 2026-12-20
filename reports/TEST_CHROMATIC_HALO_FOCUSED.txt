@@ -1,0 +1,173 @@
+✔ Ring RGBA pixels and neutral core gradient exactly match the supplied Soft Ring reference (839.8672ms)
+✔ Cached sprites keep the reference .61 core radius, translucent ring and slow per-ID rotation (0.9139ms)
+✔ Build-only fallback PNG retains every original ring pixel including its soft alpha envelope (204.4815ms)
+✔ Ribbon geometry is continuous, nonuniform and genuinely three dimensional (23.9359ms)
+✔ Refined surface exactly reproduces the supplied reference at equal time, cursor and unit spread (36.5767ms)
+✔ Asymmetric quintic envelopes vanish at both ends and match the authoritative fade functions (5.9858ms)
+✔ Version 4 local normals, lifted positions and perspective match the supplied equations (56.2209ms)
+✖ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (1326.1338ms)
+✔ Atmospheric sprites use the exact transparent reference stops and no bead border/shadow gradient (2.9679ms)
+✔ Each sphere draws only cached base/glow images; hover interpolates enlargement, glow and contextual fading (4246.9956ms)
+✔ Sustained frame pressure lowers decoration LOD while all data spheres remain present (2885.1431ms)
+✖ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (5457.5759ms)
+✔ Collision buckets are reused and a pinned sphere is never displaced (3.5697ms)
+✖ One public node per record; only recorded weights determine membership, neutral records remain neutral (4.5779ms)
+✔ Project nodes follow their recorded dominant ribbon continuously instead of floating in an average plane (13.9409ms)
+✔ Reference depth offsets interleave foreground and background spheres with depth-sorted ribbons (1617.1645ms)
+✔ 20/30/50/100 layouts preserve every project, finite projected positions and adapt decoration before data (1950.2292ms)
+✖ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (2012.1093ms)
+✖ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (129.8083ms)
+✔ Only actual shared-keyword/explicit relations are rendered and feature flags do not enlarge base nodes (76.2094ms)
+✖ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (145.6205ms)
+✔ Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships (4.551ms)
+✔ Recovered geometry source is exactly commit 18689b0, with only exports and identifier namespacing (129.5348ms)
+✔ Seven areas stay inside the three-domain world; approved mappings normalize without inferred scores (4.2728ms)
+✔ Original bead gradient is cached; all area/topic identities survive rotation and depth sorting (501.5104ms)
+✔ Hover emphasizes recorded memberships, while additions/removals preserve retained motion states (513.9232ms)
+✔ Larger area nodes hold their screen position on hover while domains keep moving, then resume smoothly (1017.8233ms)
+✔ Stable IDs and data reorder do not alter layouts; 7/12/24 areas and 51/120/240 topics remain finite without omission (1016.6841ms)
+✔ Keyboard selection scrolls to real content, drags do not navigate, reduced/hidden/offscreen states stop and cleanup is complete (169.4396ms)
+✔ Halo replacement preserves every node coordinate, radius, small-dot color and connection geometry from the previous renderer (520.1964ms)
+✔ Research orbit projection, 25 curves and 75 depth-sorted particles reproduce the supplied equations (37.4787ms)
+✔ Research hero layout follows the requested sequence without changing detailed content generation (122.4738ms)
+✔ Orbits preserve elapsed speed, pause, drag axes, visibility, reduced motion, touch cancellation and cleanup (1810.9454ms)
+✔ Central dot is between clipped rear and front geometry in the fallback (12.4907ms)
+✔ Every project node opens its recorded page without requiring detailOnSelect (4.5351ms)
+✔ Rotation drags, empty space, mismatched pointer and canceled gestures do not navigate (4.5314ms)
+✔ Touch taps open projects while scroll gestures stay on the page; unsafe URLs fall back to the real project route (3.796ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 31
+ℹ fail 6
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20356.0784
+
+✖ failing tests:
+
+test at site\tests\organic-convergence.test.mjs:53:1
+✖ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (1326.1338ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  22 !== 21
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:62:138)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 21,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:92:1
+✖ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (5457.5759ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:105:82)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:113:1
+✖ One public node per record; only recorded weights determine membership, neutral records remain neutral (4.5779ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:115:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:157:1
+✖ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (2012.1093ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  20 !== 19
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:163:124)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 20,
+    expected: 19,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:166:1
+✖ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (129.8083ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:170:70)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:202:1
+✖ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (145.6205ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  '21' !== '20'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:204:140)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '21',
+    expected: '20',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

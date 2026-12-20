@@ -1,0 +1,590 @@
+✔ Ring RGBA pixels and neutral core gradient exactly match the supplied Soft Ring reference (2323.7349ms)
+✔ Cached sprites keep the reference .61 core radius, translucent ring and slow per-ID rotation (4.3054ms)
+✔ Build-only fallback PNG retains every original ring pixel including its soft alpha envelope (542.6411ms)
+✖ Companion personalization is a single ongoing project; existing eleven projects and unknown metadata survive (10.3361ms)
+✔ Personalized Intelligence has 180 + 3×95 cloud particles, 42 curve particles, and a wider detail view (67.9462ms)
+✔ Focus is explicit and potential variables, filtering, Related Projects and classified Universe agree (63.3547ms)
+✔ CON-04 preserves the supplied 170-particle positions, attraction, palette and distance links (139.3431ms)
+✔ Contact uses supplied copy and registered email without fabricated location or contacts (229.3065ms)
+✔ Contact runtime smooths attraction, restores it, pauses offscreen and cleans up; reduced motion is static (1977.9342ms)
+﹣ Contact-only work keeps every other preview route unchanged (1.1286ms) # SKIP
+✖ Only four previously unclassified relevance fields change; existing content and configured scores survive (19.4964ms)
+✖ Universe classifies all public nodes using the recorded scores, weights sum to one and Unclassified filter excludes them (74.3628ms)
+✔ Home uses all six canonical research areas and the exact shared research graphics (366.5645ms)
+✔ Home shows at most six newest featured cards, reuses graphics and excludes hidden or unfeatured records (83.7601ms)
+✔ Home previews are labeled, real featured publications replace samples, and People excludes demo/private records (15.2243ms)
+✔ Built Home retains its hero and every overview links to an existing destination (265.244ms)
+✔ Desktop pointer hover opens Research and leaving closes; mobile and touch use disclosure clicks (16.9939ms)
+✔ Keyboard opens and focuses links; Escape, outside click and focus departure close it (14.5656ms)
+✔ Route remount disposes prior listeners and does not double-toggle the dropdown (8.3729ms)
+✖ Three new records and one de-duplicated ongoing update preserve all unrelated projects and existing editorial scores (36.3092ms)
+✔ Four distinct graphics animate smoothly and new content appears in details, area links, filters and classified universe nodes (190.5238ms)
+✔ Ribbon geometry is continuous, nonuniform and genuinely three dimensional (47.9866ms)
+✔ Refined surface exactly reproduces the supplied reference at equal time, cursor and unit spread (66.0075ms)
+✔ Asymmetric quintic envelopes vanish at both ends and match the authoritative fade functions (21.5753ms)
+✔ Version 4 local normals, lifted positions and perspective match the supplied equations (224.2181ms)
+✖ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (3699.9572ms)
+✔ Atmospheric sprites use the exact transparent reference stops and no bead border/shadow gradient (6.3846ms)
+✔ Each sphere draws only cached base/glow images; hover interpolates enlargement, glow and contextual fading (7299.5127ms)
+✔ Sustained frame pressure lowers decoration LOD while all data spheres remain present (3575.3264ms)
+✖ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (5843.9781ms)
+✔ Collision buckets are reused and a pinned sphere is never displaced (2.7601ms)
+✖ One public node per record; only recorded weights determine membership, neutral records remain neutral (4.4923ms)
+✔ Project nodes follow their recorded dominant ribbon continuously instead of floating in an average plane (15.9504ms)
+✔ Reference depth offsets interleave foreground and background spheres with depth-sorted ribbons (1653.7527ms)
+✔ 20/30/50/100 layouts preserve every project, finite projected positions and adapt decoration before data (1867.1968ms)
+✖ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (1930.0808ms)
+✖ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (77.4901ms)
+✔ Only actual shared-keyword/explicit relations are rendered and feature flags do not enlarge base nodes (63.1395ms)
+✖ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (140.8458ms)
+✔ Both fields retain bounded geometry, varied ambient phases and depth; light points away from cursor (537.1475ms)
+✔ RAF pauses offscreen, while hidden and for reduced motion; routing disposal removes listeners and restores particles (1084.4998ms)
+✔ Data changes reuse retained SVG nodes and animated positions while adding and removing exact topic records (1700.543ms)
+✔ Reduced motion starts static; touch pointer movement keeps native navigation without activating the field (119.6229ms)
+✔ Research Atlas matches registered areas and topics with stable group structure (1913.6885ms)
+✔ Hover gathers distinct research clusters toward the cursor and returns them smoothly on leave (4080.8656ms)
+✔ 15 supplied members have unique bilingual identities and the correct groups (8.6599ms)
+✔ Only supplied interests are stored; absent profile information remains empty (1.7906ms)
+✔ Cards and profile pages display every supplied bilingual name and Digital Analytics group (49.8753ms)
+✔ Preview build has actual members and profile routes without legacy demo members (199.7137ms)
+✔ People visual and community modes share a canvas; selecting a member highlights their profile and clearing restores it (151.283ms)
+✔ People animation stops offscreen, in hidden documents, under reduced motion and after route disposal (123.6175ms)
+✔ Live approved member edits update cards, Community buttons, profile routes and recorded research links; private records disappear (167.3442ms)
+✔ People hover displaces the scene smoothly and releases slowly; satellite motion alone is slowed (3783.4385ms)
+✔ Individual satellite wandering is bounded, smooth and different for each particle (2.0454ms)
+✔ Large nodes change separation smoothly; satellites and ties follow the same centers (27.4766ms)
+✔ Expanded cluster movement stays inside the frame, including full mouse repulsion and satellites (621.8148ms)
+✔ Distance links fade in and out using final node positions, while Community keeps only recorded ties (6.1446ms)
+✔ Community switches and Space pauses without the removed labels, member buttons or controls (69.0372ms)
+✔ Attract switch pulls nodes toward the cursor, bounds the pull and resets on remount (343.8097ms)
+✔ PE-03 exactly preserves 12 centers, 276 satellites, orbit equations, colors and Bezier link distance rules (19.1895ms)
+✔ PI facts are preserved; five supplied demos stay separate from public member data (11.5465ms)
+✔ Community nodes have equal size and no fabricated collaboration, including demo links (9.8057ms)
+✔ Legacy lists merge without overwriting or duplicating registered member records (2.031ms)
+✔ People and profile render only supplied facts, safely escape content and link only recorded research (49.5176ms)
+✖ People-only redesign leaves all previously built non-People route HTML unchanged (474.4734ms)
+✖ All eight projects are published by user approval; unknown status/relevance and existing editorial flags survive (39.6085ms)
+✔ Search, pillar, area, domain, status and featured filters compose using a single predicate (18.6781ms)
+✔ Details show provided content and real relationships while hiding missing optional fields and private links (133.528ms)
+✖ A catalog refresh updates Home, Research and detail pages without exposing drafts (121.3139ms)
+✔ Hero pauses offscreen, on document hiding and Pause; reduced motion draws static and cleanup removes frames and polling (314.7634ms)
+✔ Empty Timeline does not keep an animation loop, and returning to Visual resumes without changing layout (51.4501ms)
+✔ Pointer displaces nearby particles smoothly while preserving every layer outline; leaving restores the exact orbit (8819.6322ms)
+✔ Reduced motion and touch scroll do not introduce particle displacement (46.6259ms)
+✔ Mouse drag rotates the intact column while paused, captures/release the pointer, and keyboard resets it (38.4769ms)
+✔ Removing the visible pause button keeps animation and Space pause/play working without a Visual caption (42.898ms)
+✔ Knowledge Strata renders real nodes, decorative tooltip, drag and year filtering without affecting Visual (22.4145ms)
+✔ PUB-03 keeps 16 layers and 640 particles on their layer lines with original sizes, opacity and colors (80.3289ms)
+✔ Timeline has one node per dated real paper, years older below recent, recorded domain colors and decorative accents (20.2046ms)
+✔ Search and year/type/area/domain filters intersect without samples or private records (1.3507ms)
+✔ Selected samples are explicit, disabled, exact graphic densities, and automatically replaced by real featured papers (60.1307ms)
+✔ Real bibliography, DOI, abstract, escaped content and explicit project relations survive rendering (9.9637ms)
+✔ Built visitor bundle parses as a classic script, not an accidental ES module (361.4299ms)
+✔ Axis drift is a continuous rigid rotation, keeps all layers in the same canvas and preserves particle identity (728.2903ms)
+✔ Ten labeled Timeline preview samples stay excluded from real publication lists and counts (21.6129ms)
+✔ Strata preserves all 50 publication identities, stable accent colors, layer orbits and perspective under rotation (186.1347ms)
+✖ Six research graphics have exact requested geometry, palette, independent forms and stable static rendering (106.8913ms)
+✔ All scenes keep curves, moving nodes and orbital extents inside the logical frame (239.8774ms)
+✖ Only six old image wrappers change; all research prose, layout, project links and original image files survive (298.5145ms)
+✔ Research animation stops offscreen/hidden, resumes without a time jump, supports reduced motion and disposes cleanly (94.0816ms)
+✔ Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships (18.07ms)
+✔ Recovered geometry source is exactly commit 18689b0, with only exports and identifier namespacing (415.307ms)
+✔ Seven areas stay inside the three-domain world; approved mappings normalize without inferred scores (13.1096ms)
+✔ Original bead gradient is cached; all area/topic identities survive rotation and depth sorting (1381.0666ms)
+✔ Hover emphasizes recorded memberships, while additions/removals preserve retained motion states (1306.6672ms)
+✔ Larger area nodes hold their screen position on hover while domains keep moving, then resume smoothly (2239.1159ms)
+✔ Stable IDs and data reorder do not alter layouts; 7/12/24 areas and 51/120/240 topics remain finite without omission (1876.2568ms)
+✔ Keyboard selection scrolls to real content, drags do not navigate, reduced/hidden/offscreen states stop and cleanup is complete (272.4473ms)
+✔ Halo replacement preserves every node coordinate, radius, small-dot color and connection geometry from the previous renderer (939.87ms)
+✔ Every registered area and topic maps to exactly one particle with stable IDs, equal cores and no fabricated topics (108.7077ms)
+✔ Data additions, removals, empty topics, visibility and color overrides automatically change atlas output (5.4532ms)
+✔ Higher density scales all particles without omission; exported SVG safely carries source identities (54.8885ms)
+✖ Twelve distinct project concepts have the requested geometry counts, palette and SVG ratio (19.676ms)
+✔ Seeded graphics reproduce static output, animate by type and return exactly to their base state (1258.3708ms)
+✔ Project cards and details share the same graphic; approved photos remain available (433.2893ms)
+✔ Card motion runs only on interaction, returns to its static graphic, and respects reduced motion and visibility (2487.6218ms)
+✔ Research orbit projection, 25 curves and 75 depth-sorted particles reproduce the supplied equations (134.6698ms)
+✔ Research hero layout follows the requested sequence without changing detailed content generation (521.2577ms)
+✔ Orbits preserve elapsed speed, pause, drag axes, visibility, reduced motion, touch cancellation and cleanup (4091.9248ms)
+✔ Central dot is between clipped rear and front geometry in the fallback (21.6557ms)
+✔ Research has two pillars and seven complete areas with working canonical and legacy targets (228.88ms)
+✔ Research links follow explicit multi-area assignments and never show private or deleted projects (0.3495ms)
+✔ New research IDs coexist with existing project filters and keep all links in the real dataset (134.8936ms)
+✖ Approved routes and published project details preserve documented content, original CSS and assets (543.7971ms)
+✔ Research signature sequence cycles color, size and random with smooth dispersion (46.8366ms)
+✔ Research signature uses 1–5 occupied clusters in every mode, preserving color/size similarity and random mixing (204.2274ms)
+✔ Research signature runs without a caption button and still respects reduced motion and cleanup (34.3609ms)
+✔ Home Emergent Convergence reproduces all 450 supplied dots and repeated group convergence (241.7165ms)
+✔ Home Emergent Earth gathers 3000 dots, completes one full 3D turn, then disperses (900.1948ms)
+✔ Earth particle data is reproducible Natural Earth geography with coastline and island coverage (69.9442ms)
+✔ Home globe-only details fade in to 4500 dots and disperse away without changing base particles (1933.8225ms)
+✔ Home details emerge from matching nearby base dots and merge back with continuous motion (108.9732ms)
+✔ Home details fade more slowly and Earth keeps rotating continuously through release (32.543ms)
+✔ Home details remain visible through breakup, fully spread with base dots, then fade slowly (496.2202ms)
+✖ Home Earth mouse drag changes yaw and pitch, holds the globe and resumes safely (17.3701ms)
+✔ Home scatter lasts longer and has wider, livelier continuous wandering (42.5214ms)
+✔ Home Earth transitions stagger particles and join the globe with smooth velocity and acceleration (33.8267ms)
+✖ Home Emergent lifecycle preserves the existing frame, exact timing, reduced motion and cleanup (14.4105ms)
+✖ Home Emergent pointer repels smoothly, releases naturally and independent wandering stays bounded (18.0025ms)
+✔ Research signature dots actually gather and disperse in all three modes without replacing particles (1053.4343ms)
+✔ Research signature fills a wide ellipse and keeps dots inside its frame during grouping and pointer input (2203.1483ms)
+✔ Research edges independently fade out and reappear even with stationary endpoints (65.7525ms)
+✔ Research replaces only a few nodes at a time with balanced births/deaths on desktop and mobile (1097.3313ms)
+✔ Moved News network color responds to connection and returns toward its base after disconnection (248.3131ms)
+✔ Research clusters form and disperse by movement without changing node identity or visibility (468.6807ms)
+✔ five unchanged subpages retain original geometry and line styling (285.3763ms)
+✔ About Diversity to Unity matches the supplied 72 curves and 90 dots exactly (109.8405ms)
+✔ About wave uses elapsed milliseconds and preserves reduced-motion, visibility and cleanup (474.693ms)
+✔ About pointer locally bends the wave at the center and smoothly releases it on leave (29620.5721ms)
+✔ Legacy signature remains reusable and News retains the old Research network alongside the independent Home and Research heroes (231.9535ms)
+✔ Legacy Hybrid Motion D algorithm remains available without changing other pages (92.211ms)
+✔ Projects symbiosis has equal peers, mixed groups, and reciprocal signals across all pair types (7096.5509ms)
+✔ Projects gradually replaces small balanced node pairs and independently rewires ties (4445.899ms)
+✔ Projects starts with peripheral loners and swaps existing identities between linked and unlinked states (3578.7624ms)
+✔ Projects peripheral nodes orbit and mouse dragging rotates the entire rendered network (154.3432ms)
+✔ Projects XYZ rotation uses perspective, distinct yaw/pitch and depth-dependent scale (6.1856ms)
+✔ Research signature and Projects visibly repel nodes when the mouse is at the exact canvas center (66.3053ms)
+✔ home/index: pause, pointer, visibility, reduced-motion and repeated mount cleanup (13.0836ms)
+✔ home: reduced-motion starts paused and still draws (2.8354ms)
+✔ subpages/news: pause, pointer, visibility, reduced-motion and repeated mount cleanup (62.5648ms)
+✔ subpages/people: pause, pointer, visibility, reduced-motion and repeated mount cleanup (19.927ms)
+✔ subpages/projects: pause, pointer, visibility, reduced-motion and repeated mount cleanup (64.5129ms)
+✔ subpages: reduced-motion starts paused and still draws (3.7245ms)
+✔ publication search combines text, year and area using isolated synthetic records (4.9296ms)
+✔ Every project node opens its recorded page without requiring detailOnSelect (24.1566ms)
+✔ Rotation drags, empty space, mismatched pointer and canceled gestures do not navigate (1.4144ms)
+✔ Touch taps open projects while scroll gestures stay on the page; unsafe URLs fall back to the real project route (6.2802ms)
+✔ Universe preserves current editorial data and leaves absent scores/keywords unknown (56.4613ms)
+✖ Confirmed relevance alone controls barycentric placement, dominant palette, and classification (39.0329ms)
+✔ Project links require shared recorded keywords or explicit IDs; private/deleted records never become nodes (7.6282ms)
+✔ Camera yaw/pitch and depth affect projection independently; no-script detail rendering escapes content (16.4495ms)
+✔ All three domains rotate together around their centroid with continuous three-axis motion (11.7432ms)
+✔ Domain distances vary smoothly while the shared center and editorial relevance weights stay intact (10.468ms)
+✔ Random convergence covers every pair within original distances while inclined orbits remain continuous (285.5197ms)
+✔ Project nodes follow weighted group motion with damped inertia, stable timing and no pause drift (14.4122ms)
+✔ Project drift independently leaves the domain plane while retaining bounded relevance anchors and repeatable timing (22.0117ms)
+✔ Each domain travels through a volume on an independent inclined orbit with bounded framing and weighted project targets (74.6038ms)
+✔ Default camera keeps orbital particle envelopes inside desktop and mobile canvases (8457.7247ms)
+✔ Compact viewport changes only vertical placement and preserves world size, perspective and bead scale (4.6082ms)
+✔ A rebuild adds new public projects and excludes private/draft/deleted content from the entire visitor bundle (2764.9082ms)
+ℹ tests 169
+ℹ suites 0
+ℹ pass 147
+ℹ fail 21
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 58878.5334
+
+✖ failing tests:
+
+test at site\tests\companion-project.test.mjs:5:1
+✖ Companion personalization is a single ongoing project; existing eleven projects and unknown metadata survive (10.3361ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 12
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/companion-project.test.mjs:5:129)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 12,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\content-classification.test.mjs:5:1
+✖ Only four previously unclassified relevance fields change; existing content and configured scores survive (19.4964ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  12 !== 21
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/content-classification.test.mjs:5:126)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 12,
+    expected: 21,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\content-classification.test.mjs:6:1
+✖ Universe classifies all public nodes using the recorded scores, weights sum to one and Unclassified filter excludes them (74.3628ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 12
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/content-classification.test.mjs:6:331)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 12,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\ongoing-projects.test.mjs:6:1
+✖ Three new records and one de-duplicated ongoing update preserve all unrelated projects and existing editorial scores (36.3092ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+
+    {
+      approach: 'An experimental study of AI-assisted writing and fact-checking behavior.',
+      areaIds: [
+        'ai'
+      ],
+  ...
+      projectMedia: 'graphic',
+  +   projectTagIds: [
+  +     'human-ai-interaction',
+  +     'ai-society-emergent-phenomenon',
+  +     'computational-social-science',
+  +     'unstructured-big-data'
+  +   ],
+      publicationStatus: 'requires-rights-review',
+      question: 'When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?',
+      relatedProjectIds: [
+        'project-investor-communication',
+        'project-ai-generated-music'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/ongoing-projects.test.mjs:8:94)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: { id: 'project-ai-assisted-journalism', slug: 'project-ai-assisted-journalism', title: 'LLM Sycophancy in AI-Assisted Journalism', areaIds: [ 'ai' ], summary: 'How agreement from an AI assistant can shape journalists’ fact-checking behavior.', question: 'When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?', approach: 'An experimental study of AI-assisted writing and fact-checking behavior.', source: 'approved-prototype', publicationStatus: 'requires-rights-review', keywords: [ 'Journalism', 'Sycophancy', 'Hallucination', 'Fact-Checking' ], relevance: { humans: 30, ai: 60, society: 10 }, featured: true, status: 'ongoing', visibility: 'published', deleted: false, detailUrl: '#/project-ai-assisted-journalism', image: './assets/cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp', cardLabel: 'AI Use & Social Impact', relatedProjectIds: [ 'project-investor-communication', 'project-ai-generated-music' ], researchAreaIds: [ 'human-ai-interaction', 'ai-society-coevolution', 'computational-communication' ], candidateTitle: 'LLM Sycophancy in AI-Assisted Journalism', overview: "This project investigates the implications of AI sycophancy and factual inaccuracies in AI-assisted news production. It examines how AI responses that align with journalists' existing viewpoints influence perceived credibility, fact-checking behavior, and the incorporation of AI-generated information into news articles.", researchQuestions: [ "Does AI agreement influence journalists' trust in AI-generated information?", 'How does viewpoint alignment affect the detection of factual inaccuracies?', 'When are AI-generated inaccuracies incorporated into news content?' ], methods: 'Controlled journalist experiments, AI-assisted writing tasks, behavioral log analysis, and computational content analysis.', contributions: '', findings: '', researchers: [], funding: '', relatedPublicationIds: [], researchTools: [], graphicType: 'information-flows', graphicDensity: 48, graphicColors: [ '#926B5B', '#648CB8' ], graphicSeed: 1006, graphicMotion: true, graphicAnimationSpeed: 0.4, projectMedia: 'graphic', projectTagIds: [ 'human-ai-interaction', 'ai-society-emergent-phenomenon', 'computational-social-science', 'unstructured-big-data' ] },
+    expected: { id: 'project-ai-assisted-journalism', slug: 'project-ai-assisted-journalism', title: 'LLM Sycophancy in AI-Assisted Journalism', areaIds: [ 'ai' ], summary: 'How agreement from an AI assistant can shape journalists’ fact-checking behavior.', question: 'When journalists think AI-generated information is more likely to influence others than themselves, does AI agreement change how that perception translates into fact-checking?', approach: 'An experimental study of AI-assisted writing and fact-checking behavior.', source: 'approved-prototype', publicationStatus: 'requires-rights-review', keywords: [ 'Journalism', 'Sycophancy', 'Hallucination', 'Fact-Checking' ], relevance: { humans: 30, ai: 60, society: 10 }, featured: true, status: 'ongoing', visibility: 'published', deleted: false, detailUrl: '#/project-ai-assisted-journalism', image: './assets/cdcee3a38b97ef31d3c1414fcb1ddbbf141be01c33f90d76b51eca7b46fe7195.webp', cardLabel: 'AI Use & Social Impact', relatedProjectIds: [ 'project-investor-communication', 'project-ai-generated-music' ], researchAreaIds: [ 'human-ai-interaction', 'ai-society-coevolution', 'computational-communication' ], candidateTitle: 'LLM Sycophancy in AI-Assisted Journalism', overview: "This project investigates the implications of AI sycophancy and factual inaccuracies in AI-assisted news production. It examines how AI responses that align with journalists' existing viewpoints influence perceived credibility, fact-checking behavior, and the incorporation of AI-generated information into news articles.", researchQuestions: [ "Does AI agreement influence journalists' trust in AI-generated information?", 'How does viewpoint alignment affect the detection of factual inaccuracies?', 'When are AI-generated inaccuracies incorporated into news content?' ], methods: 'Controlled journalist experiments, AI-assisted writing tasks, behavioral log analysis, and computational content analysis.', contributions: '', findings: '', researchers: [], funding: '', relatedPublicationIds: [], researchTools: [], graphicType: 'information-flows', graphicDensity: 48, graphicColors: [ '#926B5B', '#648CB8' ], graphicSeed: 1006, graphicMotion: true, graphicAnimationSpeed: 0.4, projectMedia: 'graphic' },
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:53:1
+✖ Surface-constrained motion stays on the local normal, small radii match V4 and stable IDs survive edits (3699.9572ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  22 !== 21
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:62:138)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 22,
+    expected: 21,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:92:1
+✖ Hover pins screen position and depth across flowing ribbons, camera changes and neighbouring collisions; release rejoins smoothly (5843.9781ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:105:82)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:113:1
+✖ One public node per record; only recorded weights determine membership, neutral records remain neutral (4.4923ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:115:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:157:1
+✖ Filtering fades nodes without changing identity or restarting motion; updates preserve retained states (1930.0808ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  20 !== 19
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:163:124)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 20,
+    expected: 19,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:166:1
+✖ Pointer parallax, drag axes and mobile fitting affect depth without dropping nodes (77.4901ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 20
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:170:70)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 20,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\organic-convergence.test.mjs:202:1
+✖ Repeated routes retain one animation loop and clean resources; hidden/offscreen/reduced-motion pause correctly (140.8458ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  '21' !== '20'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/organic-convergence.test.mjs:204:140)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '21',
+    expected: '20',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\people.test.mjs:11:1
+✖ People-only redesign leaves all previously built non-People route HTML unchanged (474.4734ms)
+  AssertionError [ERR_ASSERTION]: about
+  + actual - expected
+
+  + '0008fae93c4b5ae94e263bb434e40177989dd10c20e8d0bdaf5bdb2930af0d0c'
+  - '061d9bd046c0c549a537ad0b25421fa7cf9ca5966f9facc4d6a84e85b0abbc0f'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/people.test.mjs:11:508)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '0008fae93c4b5ae94e263bb434e40177989dd10c20e8d0bdaf5bdb2930af0d0c',
+    expected: '061d9bd046c0c549a537ad0b25421fa7cf9ca5966f9facc4d6a84e85b0abbc0f',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\project-content.test.mjs:8:1
+✖ All eight projects are published by user approval; unknown status/relevance and existing editorial flags survive (39.6085ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  21 !== 8
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/project-content.test.mjs:10:9)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 21,
+    expected: 8,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\project-content.test.mjs:36:1
+✖ A catalog refresh updates Home, Research and detail pages without exposing drafts (121.3139ms)
+  evalmachine.<anonymous>:65
+  import {projectTagIds} from './project-tags.mjs';
+  ^^^^^^
+
+  SyntaxError: Cannot use import statement outside a module
+      at new Script (node:vm:118:7)
+      at createScript (node:vm:270:10)
+      at Object.runInContext (node:vm:301:10)
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/project-content.test.mjs:43:5)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at site\tests\research-area-graphic.test.mjs:9:1
+✖ Six research graphics have exact requested geometry, palette, independent forms and stable static rendering (106.8913ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  809 !== 36
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/research-area-graphic.test.mjs:17:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 809,
+    expected: 36,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\research-area-graphic.test.mjs:31:1
+✖ Only six old image wrappers change; all research prose, layout, project links and original image files survive (298.5145ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+
+  + '<section class="wrap research-overview" aria-labelledby="research-framework-title"><h2 id="research-framework-title">Our Research Framework</h2><div class="research-pillar-index"><nav aria-label="Research Pillar I"><p class="hy-label">Research Pillar I</p><h3><span class="research-humans">Humans</span>, <span class="research-ai">AI</span> &amp; <span class="research-society">Society</span></h3><ul><li><a href="#/research/human-ai-interaction" data-research-target="human-ai-interaction"><span>01.</span> Human–AI Interaction</a></li><li><a href="#/research/ai-agency-autonomy" data-research-target="ai-agency-autonomy"><span>02.</span> AI Agency &amp; Autonomy</a></li><li><a href="#/research/ai-ai-interaction" data-research-target="ai-ai-interaction"><span>03.</span> AI–AI Interaction</a></li><li><a href="#/research/ai-society-coevolution" data-research-target="ai-society-coevolution"><span>04.</span> AI, Society &amp; Co-evolution</a></li><li><a href="#/research/ai-agent-societies-collective-behavior" data-research-target="ai-agent-societies-collective-behavior"><span>05.</span> AI Agent Societies &amp; Collective Behavior</a></li></ul></nav><nav aria-label="Research Pillar II"><p class="hy-label">Research Pillar II</p><h3><span class="research-modern-classic"><span class="research-initial-computational">C</span>omputational <span class="research-initial-communication">C</span>ommunication &amp; <span class="research-initial-social">S</span>ocial <span class="research-initial-science">S</span>cience</span></h3><ul><li><a href="#/research/computational-communication" data-research-target="computational-communication"><span>06.</span> Computational Communication</a></li><li><a href="#/research/computational-social-science" data-research-target="computational-social-science"><span>07.</span> Computational Social Science</a></li></ul></nav></div></section>'
+  - '<section class="wrap research-overview" aria-labelledby="research-framework-title"><h2 id="research-framework-title">Our Research Framework</h2><div class="research-pillar-index"><nav aria-label="Research Pillar I"><p class="hy-label">Research Pillar I</p><h3><span class="research-humans">Humans</span>, <span class="research-ai">AI</span> &amp; <span class="research-society">Society</span></h3><ul><li><a href="#/research/human-ai-interaction" data-research-target="human-ai-interaction"><span>01.</span> Human–AI Interaction</a></li><li><a href="#/research/ai-agency-autonomy" data-research-target="ai-agency-autonomy"><span>02.</span> AI Agency &amp; Autonomy</a></li><li><a href="#/research/ai-ai-interaction" data-research-target="ai-ai-interaction"><span>03.</span> AI–AI Interaction</a></li><li><a href="#/research/ai-society-coevolution" data-research-target="ai-society-coevolution"><span>04.</span> AI, Society &amp; Co-evolution</a></li><li><a href="#/research/ai-agent-societies-collective-behavior" data-research-target="ai-agent-societies-collective-behavior"><span>05.</span> AI Agent Societies &amp; Collective Behavior</a></li></ul></nav><nav aria-label="Research Pillar II"><p class="hy-label">Research Pillar II</p><h3>Computational Communication &amp; Social Science</h3><ul><li><a href="#/research/computational-communication" data-research-target="computational-communication"><span>06.</span> Computational Communication</a></li><li><a href="#/research/computational-social-science" data-research-target="computational-social-science"><span>07.</span> Computational Social Science</a></li></ul></nav></div></section>'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/research-area-graphic.test.mjs:34:9)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '<section class="wrap research-overview" aria-labelledby="research-framework-title"><h2 id="research-framework-title">Our Research Framework</h2><div class="research-pillar-index"><nav aria-label="Research Pillar I"><p class="hy-label">Research Pillar I</p><h3><span class="research-humans">Humans</span>, <span class="research-ai">AI</span> &amp; <span class="research-society">Society</span></h3><ul><li><a href="#/research/human-ai-interaction" data-research-target="human-ai-interaction"><span>01.</span> Human–AI Interaction</a></li><li><a href="#/research/ai-agency-autonomy" data-research-target="ai-agency-autonomy"><span>02.</span> AI Agency &amp; Autonomy</a></li><li><a href="#/research/ai-ai-interaction" data-research-target="ai-ai-interaction"><span>03.</span> AI–AI Interaction</a></li><li><a href="#/research/ai-society-coevolution" data-research-target="ai-society-coevolution"><span>04.</span> AI, Society &amp; Co-evolution</a></li><li><a href="#/research/ai-agent-societies-collective-behavior" data-research-target="ai-agent-societies-collective-behavior"><span>05.</span> AI Agent Societies &amp; Collective Behavior</a></li></ul></nav><nav aria-label="Research Pillar II"><p class="hy-label">Research Pillar II</p><h3><span class="research-modern-classic"><span class="research-initial-computational">C</span>omputational <span class="research-initial-communication">C</span>ommunication &amp; <span class="research-initial-social">S</span>ocial <span class="research-initial-science">S</span>cience</span></h3><ul><li><a href="#/research/computational-communication" data-research-target="computational-communication"><span>06.</span> Computational Communication</a></li><li><a href="#/research/computational-social-science" data-research-target="computational-social-science"><span>07.</span> Computational Social Science</a></li></ul></nav></div></section>',
+    expected: '<section class="wrap research-overview" aria-labelledby="research-framework-title"><h2 id="research-framework-title">Our Research Framework</h2><div class="research-pillar-index"><nav aria-label="Research Pillar I"><p class="hy-label">Research Pillar I</p><h3><span class="research-humans">Humans</span>, <span class="research-ai">AI</span> &amp; <span class="research-society">Society</span></h3><ul><li><a href="#/research/human-ai-interaction" data-research-target="human-ai-interaction"><span>01.</span> Human–AI Interaction</a></li><li><a href="#/research/ai-agency-autonomy" data-research-target="ai-agency-autonomy"><span>02.</span> AI Agency &amp; Autonomy</a></li><li><a href="#/research/ai-ai-interaction" data-research-target="ai-ai-interaction"><span>03.</span> AI–AI Interaction</a></li><li><a href="#/research/ai-society-coevolution" data-research-target="ai-society-coevolution"><span>04.</span> AI, Society &amp; Co-evolution</a></li><li><a href="#/research/ai-agent-societies-collective-behavior" data-research-target="ai-agent-societies-collective-behavior"><span>05.</span> AI Agent Societies &amp; Collective Behavior</a></li></ul></nav><nav aria-label="Research Pillar II"><p class="hy-label">Research Pillar II</p><h3>Computational Communication &amp; Social Science</h3><ul><li><a href="#/research/computational-communication" data-research-target="computational-communication"><span>06.</span> Computational Communication</a></li><li><a href="#/research/computational-social-science" data-research-target="computational-social-science"><span>07.</span> Computational Social Science</a></li></ul></nav></div></section>',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\research-graphic.test.mjs:8:1
+✖ Twelve distinct project concepts have the requested geometry counts, palette and SVG ratio (19.676ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  13 !== 12
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/research-graphic.test.mjs:10:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 13,
+    expected: 12,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\runtime.test.mjs:17:1
+✖ Approved routes and published project details preserve documented content, original CSS and assets (543.7971ms)
+  AssertionError [ERR_ASSERTION]: about
+  + actual - expected
+
+  + 'ba18bae76990bedb1480578cd276bef4b2ce3319b3823186a65c088e0a3df8be'
+  - 'bb97f400ba301c80f9634c2446e8e514fc3a5ba4c0f3149cf4a85e2a84a6aa7c'
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/runtime.test.mjs:57:12)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'ba18bae76990bedb1480578cd276bef4b2ce3319b3823186a65c088e0a3df8be',
+    expected: 'bb97f400ba301c80f9634c2446e8e514fc3a5ba4c0f3149cf4a85e2a84a6aa7c',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at site\tests\runtime.test.mjs:270:1
+✖ Home Earth mouse drag changes yaw and pitch, holds the globe and resumes safely (17.3701ms)
+  evalmachine.<anonymous>:175
+   const modes=[...document.querySelectorAll('#emergent-convergence [data-pointer-mode]')];
+                            ^
+
+  TypeError: document.querySelectorAll is not a function or its return value is not iterable
+      at mountEmergentConvergence (evalmachine.<anonymous>:175:27)
+      at evalmachine.<anonymous>:1:172
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/runtime.test.mjs:274:6)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at site\tests\runtime.test.mjs:335:1
+✖ Home Emergent lifecycle preserves the existing frame, exact timing, reduced motion and cleanup (14.4105ms)
+  evalmachine.<anonymous>:175
+   const modes=[...document.querySelectorAll('#emergent-convergence [data-pointer-mode]')];
+                            ^
+
+  TypeError: document.querySelectorAll is not a function or its return value is not iterable
+      at mountEmergentConvergence (evalmachine.<anonymous>:175:27)
+      at evalmachine.<anonymous>:1:154
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/runtime.test.mjs:338:42)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at site\tests\runtime.test.mjs:358:1
+✖ Home Emergent pointer repels smoothly, releases naturally and independent wandering stays bounded (18.0025ms)
+  evalmachine.<anonymous>:175
+   const modes=[...document.querySelectorAll('#emergent-convergence [data-pointer-mode]')];
+                            ^
+
+  TypeError: document.querySelectorAll is not a function or its return value is not iterable
+      at mountEmergentConvergence (evalmachine.<anonymous>:175:27)
+      at evalmachine.<anonymous>:1:1
+      at Script.runInContext (node:vm:150:12)
+      at Object.runInContext (node:vm:302:6)
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/runtime.test.mjs:361:74)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at site\tests\universe.test.mjs:24:1
+✖ Confirmed relevance alone controls barycentric placement, dominant palette, and classification (39.0329ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+    assert.ok(Math.abs(nodes[0].x-(-.55*.8+.55*.2))<1e-12)
+
+      at TestContext.<anonymous> (file:///D:/1.%20Yonsei/5.%20CCAI/CCAI-Lab-Website/site/tests/universe.test.mjs:27:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

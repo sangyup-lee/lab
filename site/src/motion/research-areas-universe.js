@@ -58,7 +58,8 @@ class ResearchAreasUniverse {
     if(s.returning){const k=reduced?1:1-Math.exp(-dt*3);for(const axis of ['x','y','depth','scale'])p[axis]=entry[axis]+(p[axis]-entry[axis])*k;if(Math.hypot(p.x-entry.x,p.y-entry.y)>.01)this.settling=true;else if(dt>0)s.returning=false;}
    }
    const desired=active?(parents.has(n.id)?1:.16):1;s.alpha+=(desired-s.alpha)*ease;if(Math.abs(s.alpha-desired)>.002)this.settling=true;
-   Object.assign(entry,p,{r:n.radius*p.scale*mobileFit*(n.key===focus?1.3:1),alpha:s.alpha*Math.max(.35,Math.min(1,.8+p.depth*.55))});
+   const haloTarget=n.key===focus?1:0;s.haloHover=(s.haloHover||0)+(haloTarget-(s.haloHover||0))*(reduced?1:1-Math.exp(-dt*8));if(Math.abs(s.haloHover-haloTarget)>.001)this.settling=true;
+   Object.assign(entry,p,{r:n.radius*p.scale*mobileFit*(1+.3*s.haloHover),haloHover:s.haloHover,alpha:s.alpha*Math.max(.35,Math.min(1,.8+p.depth*.55))});
    this.screen.push(entry);this.jobs.push(entry);lookup.set(entry.key,entry);
   }
   for(const dot of this.shell){
@@ -77,16 +78,22 @@ class ResearchAreasUniverse {
   for(const a of this.areas){const p=lookup.get('area:'+a.id);a.weights.forEach((weight,i)=>{if(weight>0)line(p,centers[i],active&&!parents.has(a.id)?.04:.12+weight*.32,.5+weight*1.3);});}
   for(const l of this.data.links){const a=lookup.get('area:'+(l.areaId||l.a)),b=lookup.get(l.kind==='membership'?'topic:'+l.topicId:'area:'+l.b);if(a&&b)line(a,b,active?(a.key===focus||b.key===focus||parents.has(l.areaId)?.47:.055):.22,l.kind==='membership'?.65:1);}
   this.jobs.sort((a,b)=>a.depth-b.depth);
-  for(const p of this.jobs){ctx.globalAlpha=p.alpha;const sprite=this.sprite(p.color),r=p.r*32/31;if(sprite)ctx.drawImage(sprite,p.x-r,p.y-r,r*2,r*2);
-   if(p.role==='area'||p.key===focus){ctx.strokeStyle=p.color;ctx.lineWidth=p.key===focus?2:1;ctx.beginPath();ctx.arc(p.x,p.y,p.r+(p.key===focus?5:2)*mobileFit,0,Math.PI*2);ctx.stroke();}
+  for(const p of this.jobs){
+   if(p.role==='area'){
+    if(!this.halo)this.halo=createResearchAreaHaloSprites(()=>document.createElement('canvas'),128);
+    if(this.halo)drawResearchAreaHalo(ctx,this.halo,p,researchAreaHaloAngle(p.id,time,reduced));
+    continue;
+   }
+   ctx.globalAlpha=p.alpha;const sprite=this.sprite(p.color),r=p.r*32/31;if(sprite)ctx.drawImage(sprite,p.x-r,p.y-r,r*2,r*2);
+   if(p.key===focus){ctx.strokeStyle=p.color;ctx.lineWidth=2;ctx.beginPath();ctx.arc(p.x,p.y,p.r+5*mobileFit,0,Math.PI*2);ctx.stroke();}
   }
   ctx.textAlign='center';ctx.font=`${w<500?14:16}px Arial, sans-serif`;
   areaLegacyDomains.forEach((d,i)=>{ctx.fillStyle=d.color;const p=centers[i];ctx.globalAlpha=Math.max(.45,Math.min(1,.85+p.depth*.6));const y=p.y-Math.min(w*.41,referenceHeight*.39)*zoom*.31*p.scale*mobileFit;ctx.fillText(d.label,p.x,Math.max(16,y));});ctx.globalAlpha=1;
   this.cost=this.cost*.95+(performance.now()-start)*.05;this.pressure=this.cost>10||dt>.028?this.pressure+Math.min(dt,.05):Math.max(0,this.pressure-dt*.5);if(this.pressure>3)this.quality=.8;
   return this.screen;
  }
- dispose(){this.states.clear();this.sprites.clear();this.jobs.length=this.screen.length=this.decoration.length=this.shell.length=0;}
- reset(){for(const s of this.states.values()){s.ready=false;s.dx=s.dy=0;s.pin=null;s.returning=false;}}
+ dispose(){this.states.clear();this.sprites.clear();if(this.halo){for(const sprite of Object.values(this.halo))sprite.width=sprite.height=0;this.halo=null;}this.jobs.length=this.screen.length=this.decoration.length=this.shell.length=0;}
+ reset(){for(const s of this.states.values()){s.ready=false;s.dx=s.dy=0;s.pin=null;s.returning=false;s.haloHover=0;}}
 }
 
 let disposeResearchAreasUniverse=()=>{};

@@ -1,0 +1,12 @@
+// Optional local comparison only; no production route or demo UI is added.
+import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
+const site=new URL('../',import.meta.url),dir=new URL('dist/__halo/',site);
+await mkdir(dir,{recursive:true});await copyFile(new URL('../references/Chromatic_Halo_Soft_Ring.html',site),new URL('reference.html',dir));
+const source=(await readFile(new URL('scripts/chromatic-halo.mjs',site),'utf8')).replace(/^export /gm,'');
+await writeFile(new URL('sprite.html',dir),`<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><style>body{margin:0;padding:clamp(16px,4vw,44px);background:#fafaf7;color:#435c55;font:14px/1.5 Arial}main{text-align:center}h1{font:normal 24px Georgia;margin:10px 0 6px}p{font-size:12px;margin:0 0 12px}canvas{width:100%;height:294px;display:block}</style></head><body><main><h1>Integrated Chromatic Halo sprite</h1><p>Same reference radius and draw function</p><canvas></canvas></main><script>${source}
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),sprites=createResearchAreaHaloSprites();
+const draw=ms=>{const w=canvas.clientWidth,h=294,d=Math.min(devicePixelRatio||1,2);if(canvas.width!==Math.round(w*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);}ctx.clearRect(0,0,w,h);drawResearchAreaHalo(ctx,sprites,{x:w/2,y:h/2+Math.sin(ms*.001*.65)*2,r:Math.min(117,w*.35),alpha:1,haloHover:0},ms*.001*.12);requestAnimationFrame(draw);};requestAnimationFrame(draw);
+</script></body></html>`);
+await writeFile(new URL('index.html',dir),'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Chromatic Halo reference comparison</title><style>body{background:#fafaf7;margin:16px;font:14px Arial;color:#435c7a}main{display:flex;gap:12px;flex-wrap:wrap}iframe{width:550px;height:440px;border:0}</style></head><body><h1>Chromatic Halo — reference / integrated sprite</h1><main><iframe title="Reference" src="./reference.html"></iframe><iframe title="Integrated sprite" src="./sprite.html"></iframe></main></body></html>');
+await writeFile(new URL('mobile.html',dir),'<!doctype html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>390px Research Areas</title><style>body{margin:0;background:#fafaf7}iframe{border:0;width:390px;height:844px}</style></head><body><iframe title="Mobile Research Areas" src="/#/research"></iframe></body></html>');
+console.log('http://127.0.0.1:4173/__halo/index.html');
