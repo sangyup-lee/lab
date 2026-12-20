@@ -48,7 +48,7 @@ for (const [key,route] of Object.entries(routes)) {
   if(key==='people')html=html.replace('{{people:sections}}',renderPeopleSections([...peopleSeed,...peoplePreviewSamples],research,publicProjects,publications));
   if(key==='publications')html=html.replace('{{publications:selected}}',renderSelectedPapers(publications,publicationPreviewSamples,research.areas)).replace('{{publications:all}}',renderAllPapers(publications,research.areas,publicProjects)).replace('{{publications:count}}',publications.length+' publications');
   if(key==='index')html=html.replace('{{home:research}}',renderHomeResearch(research)).replace('{{home:projects}}',renderHomeProjects(publicProjects)).replace('{{home:publications}}',renderHomePublications(publications,publicationPreviewSamples)).replace('{{home:people}}',renderHomePeople(peopleSeed));
-  if(key==='projects')html=html.replace('{{projects:featured}}',publicProjects.filter(p=>p.featured).map(p=>renderProjectCard(p,false,true)).join('')).replace('{{projects:area-options}}',projectTagDefinitions().map(a=>`<option value="${a.id}">${escapeText(a.title)}</option>`).join('')).replace('{{projects:area-buttons}}',projectTagDefinitions().map(a=>`<button aria-pressed="false" data-project-tag-filter="${a.id}" type="button">${escapeText(a.title)}</button>`).join(''));
+  if(key==='projects')html=html.replace('{{projects:featured}}',publicProjects.slice().reverse().filter(p=>p.featured).map(p=>renderProjectCard(p,false,true)).join('')).replace('{{projects:area-options}}',projectTagDefinitions().map(a=>`<option value="${a.id}">${escapeText(a.title)}</option>`).join('')).replace('{{projects:area-buttons}}',projectTagDefinitions().map(a=>`<button aria-pressed="false" data-project-tag-filter="${a.id}" type="button">${escapeText(a.title)}</button>`).join(''));
   if(key==='projects'){
     const intro=copy['projects.introduction'],at=intro.indexOf('. '),lead=at<0?intro:intro.slice(0,at+1),body=at<0?'':intro.slice(at+2);
     html=html.replace('<p class="projects-introduction">{{text:projects.introduction}}</p>',`<div class="projects-introduction"><p class="projects-introduction-lead">${escapeText(lead)}</p> ${body?`<p class="projects-introduction-body">${escapeText(body)}</p>`:''}</div>`);
@@ -67,7 +67,7 @@ for (const [key,route] of Object.entries(routes)) {
     html=html.replace(new RegExp(`<a\\b[^>]*href="#\\/${id}"[^>]*>[\\s\\S]*?<\\/a>`,'g'),'');
   }
   if(html.includes('{{universe:cards}}')){
-    const cards=publicProjects.map(p=>renderProjectCard(p,false,true)).join('');
+    const cards=publicProjects.slice().reverse().map(p=>renderProjectCard(p,false,true)).join('');
     html=html.replace('{{universe:cards}}',cards);
   }
   html = html.replace('{{controls:particle-modes:home}}',particleModeControl('data-pointer-mode')).replace('{{controls:particle-modes:people}}',particleModeControl('data-people-pointer-mode'));
@@ -110,7 +110,7 @@ await writeFile(path.join(root,'dist/people.json'),JSON.stringify(peopleSeed));
 await writeFile(path.join(root,'dist/publications.json'),JSON.stringify(publications));
 const html = (await read('src/components/head.html')) + '<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./home-hero.css?v=particle-icons-1"><link rel="stylesheet" href="./particle-mode-control.css?v=2"><link rel="stylesheet" href="./about-hero.css"><link rel="stylesheet" href="./projects-motion.css"><link rel="stylesheet" href="./relocated-motion.css"><link rel="stylesheet" href="./research-framework.css?v=area-universe-1"><link rel="stylesheet" href="./project-content.css?v=convergence-1"><link rel="stylesheet" href="./publications.css"><link rel="stylesheet" href="./people.css?v=particle-icons-1"><link rel="stylesheet" href="./contact.css"><link rel="stylesheet" href="./brand.css"><link rel="stylesheet" href="./circular-particle-navigation.css?v=11"></head><body>' +
   (await read('src/components/header.html')) + '<main id="main">' + pages.index.main + '</main>' +
-  (await read('src/components/footer.html')) + '<script src="./app.js?v=research-area-universe-hover-3"></script></body></html>';
+  (await read('src/components/footer.html')) + '<script src="./app.js?v=projects-newest-first-1"></script></body></html>';
 await writeFile(path.join(root,'dist/index.html'),html.replaceAll('{{brand:ccai}}',CCAIBrand()));
 await writeFile(path.join(root,'dist/build-info.json'),JSON.stringify({routes:Object.keys(pages),source:JSON.parse(await read('src/content/provenance.json'))},null,2));
 console.log(`Built ${Object.keys(pages).length} visitor routes and local project editor. No database or external dependencies.`);

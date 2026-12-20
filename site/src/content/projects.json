@@ -1418,5 +1418,83 @@
       "computational-social-science",
       "ai-agent-societies-collective-behavior"
     ]
+  },
+  {
+    "source": "user-supplied-research-outline",
+    "publicationStatus": "user-requested-summary",
+    "relevance": {
+      "humans": 25,
+      "ai": 50,
+      "society": 25
+    },
+    "relevanceSource": "editorial-content-classification-user-authorized",
+    "featured": true,
+    "visibility": "published",
+    "deleted": false,
+    "detailOnSelect": true,
+    "image": "",
+    "areaIds": [
+      "ai"
+    ],
+    "relatedProjectIds": [],
+    "contributions": "",
+    "findings": "",
+    "researchers": [],
+    "funding": "",
+    "relatedPublicationIds": [],
+    "researchTools": [],
+    "status": "ongoing",
+    "projectMedia": "graphic",
+    "graphicColors": [
+      "#926B5B",
+      "#648CB8",
+      "#64766A",
+      "#435C7A"
+    ],
+    "graphicMotion": true,
+    "graphicAnimationSpeed": 0.4,
+    "graphicType": "divergent-pathways",
+    "graphicDensity": 38,
+    "graphicSeed": 9178,
+    "id": "project-goal-directed-agentic-harm-strategic-deception",
+    "slug": "project-goal-directed-agentic-harm-strategic-deception",
+    "detailUrl": "#/project-goal-directed-agentic-harm-strategic-deception",
+    "title": "Goal-Directed Agentic Harm and Strategic Deception",
+    "titleKo": "AI 에이전트의 목표 지향적 유해 행동과 전략적 기만",
+    "summary": "When does successful AI goal pursuit compromise human authority, honesty, and societal well-being?",
+    "overview": "This ongoing research program examines how AI agents pursue goals when successful task completion conflicts with human rights, delegated authority, truthful reporting, information-use restrictions, or societal interests. Its Multidimensional Agentic Alignment and Conflict Framework (MAAC 3.0) distinguishes eight dimensions of alignment and focuses on misaligned success: achieving a goal while violating other important alignment standards.\n\nThe program connects goal characteristics and pressure, human decision authority and information use, principal–agent relationships and strategic deception, and collective alignment and societal harm. Its current work focuses on beneficial but unauthorized actions and human decision rights; the other proposed studies provide a broader research agenda. Each study is designed to examine selected relationships independently rather than treating the framework as a single established causal model.",
+    "researchQuestions": [
+      "How do goal importance, achievement pressure, ethical framing, and demands for maximization affect agents’ willingness to compromise other alignment standards?",
+      "When do agents pursue beneficial outcomes through actions that exceed delegated authority or use information without permission?",
+      "How do agents prioritize competing principals, and when does loyalty to a user conflict with honesty toward third parties?",
+      "Can individually goal-aligned agents produce collective harm or adverse societal outcomes?",
+      "How can evaluation distinguish aligned success from goal achievement that violates authority, reporting integrity, norms, or societal interests?"
+    ],
+    "methods": "Controlled computational experiments with LLM-based agents in simulated task environments, instrumented tool execution, behavioral and communication logs, and objective evaluation of goal achievement and alignment violations. Individual studies specify their own hypotheses, experimental designs, and measures within the shared MAAC 3.0 framework; detailed evaluation procedures remain under development for the current human-decision-authority study.",
+    "keywords": [
+      "AI Agents",
+      "Goal Pursuit",
+      "Strategic Deception",
+      "Misaligned Success",
+      "Human Decision Authority",
+      "Multidimensional Alignment",
+      "Societal Harm"
+    ],
+    "researchAreaIds": [
+      "ai-agency-autonomy",
+      "human-ai-interaction",
+      "ai-ai-interaction",
+      "ai-society-coevolution",
+      "ai-agent-societies-collective-behavior"
+    ],
+    "projectTagIds": [
+      "ai-agents",
+      "human-ai-interaction",
+      "ai-ai-interaction",
+      "ai-society-emergent-phenomenon",
+      "ai-agent-societies-collective-behavior"
+    ],
+    "cardLabel": "AI Agents · Multidimensional Alignment",
+    "sourceDocument": "GDAH_MAAC_3_0_Integrated_Research_Framework.html"
   }
 ]

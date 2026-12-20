@@ -46,8 +46,10 @@ function mountResearchUniverse(){
  }
  function cards(){
    grid.replaceChildren();
-   document.querySelector('[data-featured-projects]').innerHTML=model.nodes.filter(p=>p.featured).map(p=>renderProjectCard(p,true,true)).join('');
-   grid.innerHTML=model.nodes.map(p=>renderProjectCard(p,true,true)).join('');
+   // New records are appended to the canonical catalog; reverse only the card view.
+   const newest=model.nodes.slice().reverse();
+   document.querySelector('[data-featured-projects]').innerHTML=newest.filter(p=>p.featured).map(p=>renderProjectCard(p,true,true)).join('');
+   grid.innerHTML=newest.map(p=>renderProjectCard(p,true,true)).join('');
    applyFilters();mountResearchGraphics();
  }
  function updateTooltip(){
