@@ -82,6 +82,37 @@ function lifecycle(){
  const c=context({document:doc,researchData:research,devicePixelRatio:2,matchMedia:()=>mq,requestAnimationFrame:f=>{frames.set(++serial,f);return serial;},cancelAnimationFrame:id=>frames.delete(id),setInterval:f=>{timers.set(++serial,f);return serial;},clearInterval:id=>timers.delete(id),AbortController,fetch:async()=>({ok:false}),ResizeObserver:class{constructor(f){this.f=f;observers.push(this);}observe(){this.f();}disconnect(){this.disconnected=true;}},IntersectionObserver:class{constructor(f){this.f=f;observers.push(this);}observe(){}disconnect(){this.disconnected=true;}}});
  const run=s=>vm.runInContext(s,c),step=n=>{for(let i=0;i<n;i++){now+=1000/60;const jobs=[...frames.values()];frames.clear();jobs.forEach(f=>f(now));}};return {run,step,frames,timers,observers,canvas,doc,button,mq,areas,tooltip};
 }
+test('Clicking a hovered gold node releases the hold and restores the scene without requiring pointer leave',()=>{
+ const h=lifecycle();
+ h.run(`
+  const originalRender=ResearchAreasUniverse.prototype.render;
+  let rendered=[];
+  ResearchAreasUniverse.prototype.render=function(options){
+   rendered=originalRender.call(this,options);
+   return rendered;
+  };
+  mountResearchAreasUniverse();
+ `);
+ const snapshot=()=>h.run("rendered.filter(node=>node.role==='area').map(node=>({...node}))");
+ const target=snapshot()[0];
+ const cursor={pointerType:'mouse',pointerId:1,button:0,clientX:target.x,clientY:target.y};
+ h.canvas.fire('pointermove',cursor);
+ h.step(60);
+ const held=snapshot();
+ assert.equal(h.tooltip.hidden,false);
+ assert.ok(held.find(node=>node.key!==target.key).alpha<.6);
+ assert.equal(held.find(node=>node.key===target.key).angle,target.angle);
+ h.canvas.fire('pointerdown',cursor);
+ h.canvas.fire('pointerup',cursor);
+ assert.equal(h.areas.get(target.id).scrolled,true);
+ assert.equal(h.tooltip.hidden,true);
+ assert.equal(h.canvas.dataset.hover,'false');
+ h.step(120);
+ const restored=snapshot();
+ assert.ok(restored.every(node=>node.alpha>.99&&node.haloHover<.01));
+ assert.notEqual(restored.find(node=>node.key===target.key).angle,target.angle);
+ h.run('disposeResearchAreasUniverse()');
+});
 test('Keyboard selection scrolls to real content, drags do not navigate, reduced/hidden/offscreen states stop and cleanup is complete',()=>{
  const h=lifecycle();h.run('mountResearchAreasUniverse()');h.step(3);assert.equal(h.canvas.dataset.areaCount,'7');assert.equal(h.canvas.dataset.topicCount,'51');assert.equal(h.frames.size,1);
  h.canvas.fire('keydown',{key:']',preventDefault(){}});assert.ok(h.tooltip.textContent);h.canvas.fire('keydown',{key:'Enter',preventDefault(){}});assert.equal([...h.areas.values()].filter(a=>a.scrolled).length,1);
