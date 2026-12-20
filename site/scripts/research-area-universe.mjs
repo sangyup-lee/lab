@@ -1,3 +1,4 @@
+import {ecosystemGroups,ecosystemGroupPos,ecosystemParticle,ecosystemParticlePoint,ecosystemAreaTarget,ecosystemProject} from './living-social-ecosystem.mjs';
 import {researchAtlasData,researchAtlasHash} from './research-atlas.mjs';
 import {researchAreaHaloSVGDefinitions,researchAreaHaloSVGNode} from './chromatic-halo.mjs';
 import {areaLegacyDomains,areaLegacyDomainPositions,areaLegacyProjectTarget,projectAreaLegacyViewport,areaLegacyReferenceHeight,areaLegacyViewportOffset} from './research-universe-legacy.mjs';
@@ -46,10 +47,18 @@ export function areaUniverseShell(i,count,t,out={}){
  out.x=r*circle*Math.cos(theta)+.01*Math.sin(t*.7+i);out.y=r*v;out.z=r*circle*Math.sin(theta);return out;
 }
 export function researchAreaUniverseFallback(research,mapping){
- const data=researchAreaUniverseData(research,mapping),areas=areaUniverseLayout(data),domains=areaLegacyDomainPositions(0,[0,2.094,4.188]);
+ const data=researchAreaUniverseData(research,mapping),areas=areaUniverseLayout(data),groups=ecosystemGroups.map((g,i)=>ecosystemGroupPos(g,i,0));
  const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
- const project=p=>projectAreaLegacyViewport(p,900,400,areaLegacyReferenceHeight(1000),0,-.12,1,0),parts=[researchAreaHaloSVGDefinitions()];
- for(let g=0;g<3;g++){const d=domains[g];for(let i=0;i<125;i++){const s=areaUniverseShell(i,125,0),p=project({x:d.x+s.x,y:d.y+s.y,z:d.z+s.z});parts.push(`<circle cx="${p.x}" cy="${p.y}" r="${(.78+3.32*Math.pow(.5+.5*Math.sin(i*1.71+g*.83),2.5))*Math.pow(p.scale,1.5)}" fill="${d.color}" opacity=".6"/>`);}const p=project(d);parts.push(`<text x="${p.x}" y="${p.y-65*p.scale}" text-anchor="middle" fill="${d.color}" font-family="Arial, sans-serif" font-size="16">${d.label}</text>`);}
- for(const a of areas){const p=project(areaLegacyProjectTarget(a,domains,0));for(let g=0;g<3;g++)if(a.weights[g]){const q=project(domains[g]);parts.push(`<path d="M${p.x} ${p.y}L${q.x} ${q.y}" stroke="#435C7A" opacity=".3"/>`);}parts.push(`<g><title>${esc(a.title)}</title>${researchAreaHaloSVGNode(p.x,p.y,areaUniverseAreaRadius*p.scale,a.id)}</g>`);}
+ const project=p=>ecosystemProject(p,900,400,0),parts=[researchAreaHaloSVGDefinitions()],jobs=[];
+ for(let g=0;g<3;g++){const count=g===2?174:64;for(let i=0;i<count;i++){
+  const d=ecosystemParticle(g,i,count),p=project(ecosystemParticlePoint(d,groups[g],0));jobs.push({depth:p.depth,svg:`<circle cx="${p.x}" cy="${p.y}" r="${Math.max(1,p.unit*d.r*p.scale)*(g===2?1.52:1.4)}" fill="${ecosystemGroups[g].color}" opacity="${g===2?.22+.64*Math.max(0,Math.min(1,(p.depth+2.1)/4.2)):.7}"/>`});
+ }}
+ for(const a of areas){const p=project(ecosystemAreaTarget(a,groups,0,researchAtlasHash(a.id)));jobs.push({depth:p.depth,svg:`<g><title>${esc(a.title)}</title>${researchAreaHaloSVGNode(p.x,p.y,Math.max(7,p.unit*.193)*p.scale,a.id)}</g>`});}
+ for(const topic of areaUniverseTopicSlots(data,areas)){
+  const g=topic.g<0?2:topic.g,d=ecosystemParticle(g,topic.seed%100003,100004),p=project(ecosystemParticlePoint(d,groups[g],0));
+  jobs.push({depth:p.depth,svg:`<g><title>${esc(topic.title)}</title><circle cx="${p.x}" cy="${p.y}" r="${Math.max(1,p.unit*d.r*p.scale)*(g===2?1.52:1.4)}" fill="${ecosystemGroups[g].color}" opacity=".7"/></g>`});
+ }
+ for(const job of jobs.sort((a,b)=>a.depth-b.depth))parts.push(job.svg);
+ ecosystemGroups.forEach((g,i)=>{const p=project(groups[i]);parts.push(`<text x="${i===2?450:p.x}" y="${i===2?17:p.y-50}" text-anchor="middle" fill="${g.color}" font-family="Arial, sans-serif" font-size="16">${g.label}</text>`);});
  return `<svg viewBox="0 0 900 400" role="img" aria-label="${data.areas.length} research areas and ${data.topics.length} registered topics in Humans, AI and Society">${parts.join('')}</svg>`;
 }

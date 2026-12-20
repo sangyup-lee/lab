@@ -5,7 +5,7 @@ const duration=Math.max(5000,Math.min(60000,Number(process.argv[2])||60000));
 let app=await read('dist/app.js'),html=await read('dist/index.html');
 const metrics=`<script>
 const areaBenchStart=performance.now(),areaBenchCosts=[],areaBenchFrames=[],areaBenchHeap=[];let areaBenchDone=false,areaBenchLast=0;
-const areaBenchTimer=setInterval(()=>{if(performance.memory)areaBenchHeap.push(performance.memory.usedJSHeapSize/1048576);},5000);
+const areaBenchTimer=setInterval(()=>{document.getElementById('area-benchmark').dataset.elapsed=String(Math.floor((performance.now()-areaBenchStart)/1000/5)*5);if(performance.memory)areaBenchHeap.push(performance.memory.usedJSHeapSize/1048576);},5000);
 setTimeout(()=>{areaBenchDone=true;clearInterval(areaBenchTimer);const mean=a=>a.reduce((n,v)=>n+v,0)/Math.max(1,a.length),p95=a=>[...a].sort((a,b)=>a-b)[Math.floor(a.length*.95)];document.getElementById('area-benchmark').textContent=JSON.stringify({sceneMean:mean(areaBenchCosts),sceneP95:p95(areaBenchCosts),fps:1000/mean(areaBenchFrames),frames:areaBenchFrames.length,heapMB:areaBenchHeap,areas:document.querySelector('#research-areas-universe canvas')?.dataset.areaCount,topics:document.querySelector('#research-areas-universe canvas')?.dataset.topicCount,viewport:[innerWidth,innerHeight],durationMS:${duration}});document.getElementById('area-benchmark').dataset.done='true';},${duration});
 </script>`;
 app=app.replace('let disposeResearchAreasUniverse=()=>{};',`const areaBenchOriginal=ResearchAreasUniverse.prototype.render;

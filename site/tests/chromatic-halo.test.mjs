@@ -6,16 +6,16 @@ import {inflateSync} from 'node:zlib';
 import {researchAreaHaloSize,researchAreaHaloRingPixels,researchAreaHaloCoreStops,createResearchAreaHaloSprites,researchAreaHaloAngle,drawResearchAreaHalo} from '../scripts/chromatic-halo.mjs';
 import {researchAreaHaloPNG} from '../scripts/chromatic-halo-png.mjs';
 
-test('Ring RGBA pixels and neutral core gradient exactly match the supplied Soft Ring reference',()=>{
- const reference=readFileSync(new URL('../../references/Chromatic_Halo_Soft_Ring.html',import.meta.url),'utf8');
+test('Ring RGBA pixels and Rich Gold sprite layers exactly match the latest Living Ecosystem reference',()=>{
+ const reference=readFileSync(new URL('../../references/Research_Area_Antique_Gold.html',import.meta.url),'utf8');
  const canvases=[],makeCanvas=()=>{const canvas={stops:[]};const ctx={createImageData:(w,h)=>({data:new Uint8ClampedArray(w*h*4)}),putImageData:image=>canvas.pixels=image.data,createRadialGradient:(...args)=>{canvas.gradient=args;return {addColorStop:(...stop)=>canvas.stops.push(stop)};},fillRect(){}};canvas.getContext=()=>ctx;canvases.push(canvas);return canvas;};
  const context=vm.createContext({document:{createElement:makeCanvas}});
- vm.runInContext(reference.slice(reference.indexOf('const N=480'),reference.indexOf('let w=0'))+';this.referenceRing=ring;this.referenceCore=core;',context);
+ vm.runInContext(reference.slice(reference.indexOf('const N=480'),reference.indexOf('const groups='))+';this.referenceRing=ring;this.referenceCore=core;',context);
  const actual=createResearchAreaHaloSprites(makeCanvas,480,0);
  assert.equal(researchAreaHaloSize,480);assert.equal(Buffer.compare(Buffer.from(actual.ring.pixels),Buffer.from(context.referenceRing.pixels)),0);
  assert.deepEqual(actual.core.gradient,Array.from(context.referenceCore.gradient));
  assert.deepEqual(actual.core.stops,context.referenceCore.stops.map(a=>Array.from(a)));
- assert.deepEqual(actual.core.stops,researchAreaHaloCoreStops);
+ assert.deepEqual(actual.core.stops.slice(0,8),researchAreaHaloCoreStops);
  const data=researchAreaHaloRingPixels(),alpha=(x,y)=>data[(y*480+x)*4+3];
  assert.equal(alpha(240,240),0);assert.equal(alpha(0,0),0);assert.ok(alpha(434,240)>150);
 });

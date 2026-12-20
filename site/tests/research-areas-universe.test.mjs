@@ -5,13 +5,14 @@ import {readFileSync} from 'node:fs';
 import {performance} from 'node:perf_hooks';
 import * as model from '../scripts/research-area-universe.mjs';
 import * as legacy from '../scripts/research-universe-legacy.mjs';
+import * as ecosystem from '../scripts/living-social-ecosystem.mjs';
 import * as halo from '../scripts/chromatic-halo.mjs';
 import {execFileSync} from 'node:child_process';
 import {researchAtlasHash} from '../scripts/research-atlas.mjs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const research=JSON.parse(read('src/content/research.json')),mapping=JSON.parse(read('src/content/research-universe-mapping.json')),data=model.researchAreaUniverseData(research,mapping),source=read('src/motion/research-areas-universe.js');
 function canvasContext(){return {...Object.fromEntries(['clearRect','beginPath','moveTo','lineTo','stroke','fill','arc','drawImage','fillText','setTransform','fillRect','save','restore','translate','rotate','putImageData'].map(k=>[k,()=>{}])),createImageData(w,h){return {data:new Uint8ClampedArray(w*h*4)};},createRadialGradient(){return {addColorStop(){}};}};}
-function context(extras={},script=source){const c=vm.createContext({performance,...model,...legacy,...halo,researchUniverseMapping:mapping,researchAtlasHash,document:{createElement:()=>({getContext:()=>canvasContext()})},...extras});vm.runInContext(script+';this.Engine=ResearchAreasUniverse;',c);return c;}
+function context(extras={},script=source){const c=vm.createContext({performance,...model,...legacy,...ecosystem,...halo,researchUniverseMapping:mapping,researchAtlasHash,document:{createElement:()=>({getContext:()=>canvasContext()})},...extras});vm.runInContext(script+';this.Engine=ResearchAreasUniverse;',c);return c;}
 const options=(extra={})=>({w:1100,h:489,time:0,dt:1/60,yaw:0,pitch:-.12,zoom:1,pointer:{x:550,y:244.5,force:0},focus:null,reduced:false,...extra});
 test('Canonical areas and registered topics map exactly to real nodes; no inferred area or topic relationships',()=>{
  assert.equal(data.areas.length,7);assert.equal(data.topics.length,51);assert.equal(data.links.length,51);assert.ok(data.links.every(l=>l.kind==='membership'));
@@ -37,15 +38,15 @@ test('Seven areas stay inside the three-domain world; approved mappings normaliz
  const unset=model.areaUniverseLayout(model.researchAreaUniverseData(research));assert.ok(unset.every(a=>!a.classified&&a.weights.every(w=>w===0)));
  for(const t of [0,6,12,35]){const domains=legacy.areaLegacyDomainPositions(t,[0,2.094,4.188]);assert.equal(domains.length,3);for(const a of areas)assert.ok(Object.values(legacy.areaLegacyProjectTarget(a,domains,t)).every(Number.isFinite));}
 });
-test('Original bead gradient is cached; all area/topic identities survive rotation and depth sorting',()=>{
- let gradients=0;const spriteContext={...canvasContext(),createRadialGradient(...args){gradients++;assert.deepEqual(args,args[0]===23?[23,21,2,32,32,31]:[480*.48,480*.46,480*.025,240,240,240]);return {addColorStop(){}};}},c=context({document:{createElement:()=>({getContext:()=>spriteContext})}}),r=new c.Engine(canvasContext());r.setData(data);
- r.render(options());const cached=gradients;for(let i=1;i<100;i++)r.render(options({time:i/30}));assert.equal(gradients,cached);assert.equal(cached,new Set(r.jobs.filter(p=>p.role!=='area').map(p=>p.color)).size+1);assert.ok(r.halo?.ring&&r.halo?.core);
- assert.equal(r.screen.filter(n=>n.role==='area').length,7);assert.equal(r.screen.filter(n=>n.role==='topic').length,51);assert.equal(r.screen.length,58);assert.equal(r.groups.length,3);assert.equal(r.jobs.filter(n=>n.role!=='area').length,375);assert.ok(r.jobs.some(n=>n.role==='decoration'));assert.ok(r.screen.every(n=>n.role!=='decoration'));
+test('Reference particle and gold gradients are cached; all area/topic identities survive rotation and depth sorting',()=>{
+ let gradients=0;const spriteContext={...canvasContext(),createRadialGradient(...args){gradients++;return {addColorStop(){}};}},c=context({document:{createElement:()=>({getContext:()=>spriteContext})}}),r=new c.Engine(canvasContext());r.setData(data);
+ r.render(options());const cached=gradients;for(let i=1;i<100;i++)r.render(options({time:i/30}));assert.equal(gradients,cached);assert.equal(cached,new Set(r.jobs.filter(p=>p.role!=='area').map(p=>p.color)).size+3);assert.ok(r.halo?.ring&&r.halo?.core);
+ assert.equal(r.screen.filter(n=>n.role==='area').length,7);assert.equal(r.screen.filter(n=>n.role==='topic').length,51);assert.equal(r.screen.length,58);assert.equal(r.groups.length,3);assert.equal(r.jobs.filter(n=>n.role==='topic').length,51);assert.ok(r.jobs.some(n=>n.role==='decoration'));assert.ok(r.screen.every(n=>n.role!=='decoration'));
  for(let i=1;i<r.jobs.length;i++)assert.ok(r.jobs[i].depth>=r.jobs[i-1].depth);assert.ok(Math.max(...r.screen.map(n=>n.depth))-Math.min(...r.screen.map(n=>n.depth))>.4);
 });
 test('Hover emphasizes recorded memberships, while additions/removals preserve retained motion states',()=>{
  const c=context(),r=new c.Engine(canvasContext());r.setData(data);r.render(options());const area=r.screen.find(n=>n.role==='area'),state=r.states.get(area.key),color=area.color;
- for(let i=0;i<90;i++)r.render(options({focus:area.key}));assert.ok(r.screen.filter(n=>!n.areaIds.includes(area.id)).every(n=>n.alpha<.4));assert.ok(r.screen.filter(n=>n.areaIds.includes(area.id)).every(n=>n.alpha>.35));
+ for(let i=0;i<90;i++)r.render(options({focus:area.key}));assert.ok(r.screen.filter(n=>!n.areaIds.includes(area.id)).every(n=>n.alpha<.5));assert.ok(r.screen.filter(n=>n.areaIds.includes(area.id)).every(n=>n.alpha>.35));
  const next=model.researchAreaUniverseData({...research,areas:[...research.areas,{id:'test-area',title:'TEST ONLY',topics:['TEST topic']}]},mapping);r.setData(next);r.render(options());assert.equal(r.states.get(area.key),state);assert.equal(r.screen.find(n=>n.key===area.key).color,color);assert.equal(r.screen.length,60);
  const removed=model.researchAreaUniverseData({...research,areas:research.areas.filter(a=>a.id!==area.id)},mapping);r.setData(removed);r.render(options());assert.equal(r.states.has(area.key),false);r.dispose();assert.equal(r.states.size,0);assert.equal(r.sprites.size,0);
 });
@@ -53,9 +54,9 @@ test('Hover emphasizes recorded memberships, while additions/removals preserve r
 test('Larger area nodes hold their screen position on hover while domains keep moving, then resume smoothly',()=>{
  const c=context(),r=new c.Engine(canvasContext());r.setData(data);r.render(options());
  const area={...r.screen.find(n=>n.role==='area')},other={...r.screen.find(n=>n.role==='area'&&n.key!==area.key)};
- assert.equal(area.r/area.scale,7.5);const shell={...r.jobs.find(n=>n.role==='decoration')};
+ assert.ok(area.r/area.scale>7.5);const shell={...r.jobs.find(n=>n.role==='decoration')};
  for(let i=1;i<=120;i++)r.render(options({time:i/60,focus:area.key,hovered:area.key}));
- const held=r.screen.find(n=>n.key===area.key);for(const axis of ['x','y','depth','scale'])assert.equal(held[axis],area[axis]);
+ const held=r.screen.find(n=>n.key===area.key);for(const axis of ['x','y','depth','scale','angle'])assert.equal(held[axis],area[axis]);
  assert.ok(Math.hypot(r.screen.find(n=>n.key===other.key).x-other.x,r.screen.find(n=>n.key===other.key).y-other.y)>1);
  assert.ok(r.jobs.some(n=>n.role==='decoration'&&Math.hypot(n.x-shell.x,n.y-shell.y)>1));assert.equal(r.groups.length,3);
  r.render(options({time:2.02}));const released={...r.screen.find(n=>n.key===area.key)};
@@ -98,15 +99,31 @@ test('Keyboard selection scrolls to real content, drags do not navigate, reduced
 });
 
 
-test('Halo replacement preserves every node coordinate, radius, small-dot color and connection geometry from the previous renderer',()=>{
- const previous=execFileSync('git',['show','e951d7f:site/src/motion/research-areas-universe.js'],{cwd:new URL('../../',import.meta.url),encoding:'utf8'});
- const beforeContext=context({},previous),afterContext=context(),before=new beforeContext.Engine(canvasContext()),after=new afterContext.Engine(canvasContext());before.setData(data);after.setData(data);
- const fields=['x','y','r','depth','scale','color','alpha'];
- for(let i=0;i<60;i++){
-  const o=options({time:i/15});before.render(o);after.render(o);
-  assert.equal(before.screen.length,after.screen.length);
-  for(let j=0;j<before.screen.length;j++)for(const field of fields)assert.equal(after.screen[j][field],before.screen[j][field]);
-  const a=after.jobs.filter(p=>p.role!=='area'),b=before.jobs.filter(p=>p.role!=='area');assert.equal(a.length,b.length);
-  for(let j=0;j<a.length;j++)for(const field of fields)assert.equal(a[j][field],b[j][field]);
+test('Reference orbital, sphere and projection equations match; Society encloses exchanging Humans and AI',()=>{
+ const reference=readFileSync(new URL('../../references/Research_Area_Antique_Gold.html',import.meta.url),'utf8');
+ const c=vm.createContext({});vm.runInContext(reference.slice(reference.indexOf('function orbitPoint('),reference.indexOf('function draw(ms)'))+';this.orbit=orbitPoint;this.group=groupPos;',c);
+ for(const t of [0,1,5,10,30,120])for(let g=0;g<2;g++){
+  const expected=c.group(ecosystem.ecosystemGroups[g],g,t),actual=ecosystem.ecosystemGroupPos(ecosystem.ecosystemGroups[g],g,t);
+  for(const a of ['x','y','z'])assert.equal(actual[a],expected[a]);
+  for(let i=0;i<125;i++){const p=ecosystem.ecosystemParticlePoint(ecosystem.ecosystemParticle(g,i,125),actual,t);assert.ok(Math.hypot(p.x,p.y,p.z)<1.99*.94);}
+ }
+ const left=ecosystem.ecosystemGroupPos(ecosystem.ecosystemGroups[0],0,0),right=ecosystem.ecosystemGroupPos(ecosystem.ecosystemGroups[0],0,10);assert.ok(left.x<0&&right.x>0);
+ const cloud=Array.from({length:174},(_,i)=>ecosystem.ecosystemParticlePoint(ecosystem.ecosystemParticle(2,i,174),{},3));assert.ok(cloud.some(p=>p.z>1.7)&&cloud.some(p=>p.z< -1.7));assert.ok(cloud.every(p=>Math.hypot(p.x,p.y,p.z)>1.7));
+ const engine=new (context().Engine)(canvasContext());engine.setData(data);engine.render(options());const society=engine.jobs.filter(n=>n.g===2),areas=engine.screen.filter(n=>n.role==='area');assert.ok(society.some(p=>p.depth>Math.max(...areas.map(a=>a.depth))));assert.ok(society.some(p=>p.depth<Math.min(...areas.map(a=>a.depth))));
+ assert.ok(engine.paint.some(n=>n.role==='line'));for(let i=1;i<engine.paint.length;i++)assert.ok(engine.paint[i].depth>=engine.paint[i-1].depth);
+ const angle=ecosystem.ecosystemAngleBlend(6.27,.01,.99);assert.ok(Math.abs(angle-6.27)<.1||Math.abs(angle+Math.PI*2-6.27)<.1);
+});
+
+test('Long holds and rapid hover changes freeze only one halo and resume by the shortest angle without a jump',()=>{
+ const r=new (context().Engine)(canvasContext());r.setData(data);r.render(options());
+ for(let cycle=0;cycle<12;cycle++){
+  const key=r.nodes[cycle%r.areas.length].key,before={...r.screen.find(n=>n.key===key)};
+  r.render(options({time:cycle*120+.2,hovered:key,focus:key}));
+  r.render(options({time:cycle*120+100,hovered:key,focus:key}));const held={...r.screen.find(n=>n.key===key)};
+  for(const axis of ['x','y','depth','scale','angle'])assert.ok(Math.abs(held[axis]-before[axis])<1e-9);
+  const otherAngles=r.screen.filter(n=>n.role==='area'&&n.key!==key).map(n=>n.angle);assert.ok(otherAngles.some(a=>a!==held.angle));
+  r.render(options({time:cycle*120+100.016}));const released=r.screen.find(n=>n.key===key);
+  const angularStep=Math.abs(Math.atan2(Math.sin(released.angle-held.angle),Math.cos(released.angle-held.angle)));assert.ok(angularStep<.2);
+  assert.ok(Math.hypot(released.x-held.x,released.y-held.y)<30);
  }
 });

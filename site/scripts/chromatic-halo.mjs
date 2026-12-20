@@ -1,9 +1,7 @@
-// Chromatic_Halo_Soft_Ring.html — exact ring kernel and neutral core stops.
+// Soft Ring kernel retained; Rich Gold lighting/mask from Research_Area_Antique_Gold.html.
 export const researchAreaHaloSize=480;
 export const researchAreaHaloCoreStops=[
- [0,'rgba(195,202,197,.96)'],[.25,'rgba(170,181,175,.98)'],
- [.52,'rgba(131,147,141,.97)'],[.73,'rgba(111,128,122,.91)'],
- [.85,'rgba(116,133,127,.54)'],[.96,'rgba(123,140,134,.12)'],[1,'rgba(123,140,134,0)']
+ [0,'rgba(238,225,190,.97)'],[.18,'rgba(221,204,158,.99)'],[.43,'rgba(168,141,81,.99)'],[.65,'rgba(144,116,62,.98)'],[.78,'rgba(122,99,50,.88)'],[.89,'rgba(154,130,76,.48)'],[.97,'rgba(168,141,81,.09)'],[1,'rgba(168,141,81,0)']
 ];
 export function researchAreaHaloRingPixels(N=researchAreaHaloSize,ringInk=.22){
  const PI=Math.PI,TAU=PI*2,palette=[[100,118,106],[146,107,91],[100,140,184]];
@@ -28,9 +26,13 @@ export function createResearchAreaHaloSprites(makeCanvas=()=>document.createElem
  const N=researchAreaHaloSize,ring=makeCanvas(),core=makeCanvas();ring.width=ring.height=core.width=core.height=N;
  const q=ring.getContext('2d'),c=core.getContext('2d');if(!q||!c)return null;
  const im=q.createImageData(N,N);im.data.set(researchAreaHaloRingPixels(N,ringInk));q.putImageData(im,0,0);
- const h=c.createRadialGradient(N*.48,N*.46,N*.025,N*.5,N*.5,N*.5);
+ const h=c.createRadialGradient(N*.34,N*.30,N*.015,N*.51,N*.51,N*.52);
  for(const [offset,color] of researchAreaHaloCoreStops)h.addColorStop(offset,color);
  c.fillStyle=h;c.fillRect(0,0,N,N);
+ const shine=c.createRadialGradient(N*.32,N*.27,N*.01,N*.34,N*.30,N*.23);
+ shine.addColorStop(0,'rgba(255,250,233,.45)');shine.addColorStop(.38,'rgba(255,250,233,.17)');shine.addColorStop(1,'rgba(255,250,233,0)');c.fillStyle=shine;c.fillRect(0,0,N,N);
+ c.globalCompositeOperation='destination-in';const mask=c.createRadialGradient(N*.5,N*.5,N*.31,N*.5,N*.5,N*.5);
+ mask.addColorStop(0,'rgba(255,255,255,1)');mask.addColorStop(.52,'rgba(255,255,255,.94)');mask.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=mask;c.fillRect(0,0,N,N);c.globalCompositeOperation='source-over';
  if(textureSize<N){
   const resize=source=>{const target=makeCanvas();target.width=target.height=textureSize;const q=target.getContext('2d');q.imageSmoothingEnabled=true;q.imageSmoothingQuality='high';q.drawImage(source,0,0,textureSize,textureSize);source.width=source.height=0;return target;};
   return {ring:resize(ring),core:resize(core)};
@@ -49,9 +51,9 @@ export function drawResearchAreaHalo(ctx,sprites,p,angle){
 }
 export function researchAreaHaloSVGDefinitions(){
  const stops=researchAreaHaloCoreStops.map(([offset,color])=>`<stop offset="${offset}" stop-color="${color}"/>`).join('');
- return `<defs><radialGradient id="research-area-halo-core" gradientUnits="userSpaceOnUse" fx=".48" fy=".46" fr=".025" cx=".5" cy=".5" r=".5">${stops}</radialGradient></defs>`;
+ return `<defs><radialGradient id="research-area-halo-core" gradientUnits="userSpaceOnUse" fx=".34" fy=".30" fr=".015" cx=".51" cy=".51" r=".52">${stops}</radialGradient><radialGradient id="research-area-gold-shine" fx=".32" fy=".27" fr=".01" cx=".34" cy=".30" r=".23"><stop offset="0" stop-color="rgba(255,250,233,.45)"/><stop offset=".38" stop-color="rgba(255,250,233,.17)"/><stop offset="1" stop-color="rgba(255,250,233,0)"/></radialGradient><radialGradient id="research-area-gold-mask" fr=".31" r=".5"><stop offset="0" stop-color="white"/><stop offset=".52" stop-color="white" stop-opacity=".94"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient><mask id="research-area-gold-feather" maskContentUnits="objectBoundingBox"><rect width="1" height="1" fill="url(#research-area-gold-mask)"/></mask></defs>`;
 }
 export function researchAreaHaloSVGNode(x,y,r,id){
  const angle=researchAreaHaloAngle(id,0)*180/Math.PI,cr=r*.61;
- return `<image href="./assets/chromatic-halo-ring.png" x="${x-r}" y="${y-r}" width="${r*2}" height="${r*2}" opacity=".94" transform="rotate(${angle} ${x} ${y})"/><rect x="0" y="0" width="1" height="1" fill="url(#research-area-halo-core)" transform="translate(${x-cr} ${y-cr}) scale(${cr*2})"/>`;
+ return `<image href="./assets/chromatic-halo-ring.png" x="${x-r}" y="${y-r}" width="${r*2}" height="${r*2}" opacity=".94" transform="rotate(${angle} ${x} ${y})"/><g transform="translate(${x-cr} ${y-cr}) scale(${cr*2})" mask="url(#research-area-gold-feather)"><rect width="1" height="1" fill="url(#research-area-halo-core)"/><rect width="1" height="1" fill="url(#research-area-gold-shine)"/></g>`;
 }

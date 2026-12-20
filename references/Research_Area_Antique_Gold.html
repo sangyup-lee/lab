@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCAI Lab — Research Universe · Society Particle Sphere and Hover Pause</title>
+<style>
+:root{color-scheme:light;--foreground:#435C55;background:#FAFAF7;color:var(--foreground)}
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(14px,3vw,34px);font:14px/1.5 Arial,sans-serif}
+main{max-width:900px;margin:0 auto;text-align:center}
+h1{font:normal 24px Georgia,serif;margin:10px 0 6px}
+p{margin:0 0 12px;color:#6c7974;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<h1>Research Universe — Living Social Ecosystem</h1>
+<p>Society particle sphere · spatial exchange · individual hover pause</p>
+<!-- Codex integration notes:
+     Selected final visual reference; this standalone demo is NOT the original production renderer.
+     Preserve production visual language, data, navigation, mouse/touch interactions and renderer.
+     Society is defined ONLY by the full 3D distribution of green spheres, not a membrane,
+     opaque fill, border or ellipse. Surface particles are depth-sorted together with interior
+     Humans, AI and research area nodes. Front particles naturally overlap interior nodes.
+     Humans and AI independently drift inside the spherical envelope, exchanging positions
+     along a changing tilted orbital frame (orbitPoint/groupPos). Preserve bounded movement.
+     Rich Gold areas retain their existing directional shading and H/A/S halo sprites.
+     Area anchors move in relation to connected clusters; links follow displayed positions.
+     On hover lock only that area's displayed position/depth/halo angle; keep all other
+     elements moving. Hit-test the held position, then ease toward the live target on exit.
+     Demo coordinates, example relationships and decorative particle counts are illustrative;
+     use the actual canonical Research Areas/Topics and existing H/A/S mappings in production.
+     Keep production routing, click/scroll, filters, accessibility, and existing RAF loop.
+     Cache sprites and group index data; reduce decorative rendering before dropping content.
+     No network resources or external libraries are required for the standalone demo.
+-->
+<div id="ccai-society-hover-pause" style="color:var(--foreground)">
+<div style="position:relative;background:#FAFAF7;border-radius:8px;overflow:hidden">
+<canvas role="img" aria-label="Society의 입체적 외곽 군집 안에 Humans와 AI, Rich Gold 연구 영역 구체가 존재하는 Research Universe" style="width:100%;height:465px;display:block;touch-action:pan-y"></canvas>
+<div data-tip style="display:none;position:absolute;pointer-events:none;padding:7px 10px;border-radius:5px;background:#43534D;color:#FAFAF7;font-size:12px;max-width:220px;line-height:1.35"></div>
+</div>
+<div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12px">
+<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#926B5B;margin-right:5px"></i>Humans</span>
+<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#648CB8;margin-right:5px"></i>AI</span>
+<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#64766A;margin-right:5px"></i>Society</span>
+<span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#A88D51;margin-right:5px"></i>Research Areas</span>
+</div>
+</div>
+<script>
+(()=>{
+const root=document.getElementById('ccai-society-hover-pause'),cv=root.querySelector('canvas'),c=cv.getContext('2d'),tip=root.querySelector('[data-tip]');
+const N=480,PI=Math.PI,TAU=PI*2;
+const palette=[[100,118,106],[146,107,91],[100,140,184]];
+const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)};
+const gauss=(x,s)=>Math.exp(-.5*(x/s)**2);
+function sprite(draw){const a=document.createElement('canvas');a.width=a.height=N;draw(a.getContext('2d'));return a;}
+const ring=sprite(q=>{
+  const im=q.createImageData(N,N);
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++){
+    const dx=(x+.5-N/2)/(N/2),dy=(y+.5-N/2)/(N/2);
+    const r=Math.hypot(dx,dy),angle=Math.atan2(dy,dx);
+    // The three 120-degree sectors have smooth shared transitions.
+    const u=((angle+PI/2+PI/3+TAU)%TAU)/(TAU/3),k=Math.floor(u)%3,f=u-Math.floor(u);
+    let a=palette[k],b=a,mix=0;
+    if(f<.12){a=palette[(k+2)%3];b=palette[k];mix=smooth((f+.12)/.24);}
+    else if(f>.88){a=palette[k];b=palette[(k+1)%3];mix=smooth((f-.88)/.24);}
+    const alpha=Math.min(.67,.51*gauss(r-.81,.055)+.14*gauss(r-.81,.12))*(1-smooth((r-.94)/.06));
+    const i=(y*N+x)*4;
+    im.data[i]=a[0]*(1-mix)+b[0]*mix;
+    im.data[i+1]=a[1]*(1-mix)+b[1]*mix;
+    im.data[i+2]=a[2]*(1-mix)+b[2]*mix;
+    im.data[i+3]=Math.round(255*alpha);
+  }
+  q.putImageData(im,0,0);
+});
+const core=sprite(q=>{
+  // Same Rich Gold hue and feathered silhouette, with directional shading.
+  const h=q.createRadialGradient(N*.34,N*.30,N*.015,N*.51,N*.51,N*.52);
+  h.addColorStop(0,'rgba(238,225,190,.97)');
+  h.addColorStop(.18,'rgba(221,204,158,.99)');
+  h.addColorStop(.43,'rgba(168,141,81,.99)');
+  h.addColorStop(.65,'rgba(144,116,62,.98)');
+  h.addColorStop(.78,'rgba(122,99,50,.88)');
+  h.addColorStop(.89,'rgba(154,130,76,.48)');
+  h.addColorStop(.97,'rgba(168,141,81,.09)');
+  h.addColorStop(1,'rgba(168,141,81,0)');
+  q.fillStyle=h;q.fillRect(0,0,N,N);
+  const shine=q.createRadialGradient(N*.32,N*.27,N*.01,N*.34,N*.30,N*.23);
+  shine.addColorStop(0,'rgba(255,250,233,.45)');
+  shine.addColorStop(.38,'rgba(255,250,233,.17)');
+  shine.addColorStop(1,'rgba(255,250,233,0)');
+  q.fillStyle=shine;q.fillRect(0,0,N,N);
+  // Feather all around the true spherical boundary.
+  q.globalCompositeOperation='destination-in';
+  const mask=q.createRadialGradient(N*.5,N*.5,N*.31,N*.5,N*.5,N*.5);
+  mask.addColorStop(0,'rgba(255,255,255,1)');mask.addColorStop(.52,'rgba(255,255,255,.94)');mask.addColorStop(1,'rgba(255,255,255,0)');
+  q.fillStyle=mask;q.fillRect(0,0,N,N);q.globalCompositeOperation='source-over';
+});
+const groups=[
+{name:'Humans',x:-1.02,y:.06,z:.12,col:'#926B5B',rgb:'146,107,91',size:.49},
+{name:'AI',x:1.02,y:.06,z:.12,col:'#648CB8',rgb:'100,140,184',size:.49},
+{name:'Society',x:0,y:0,z:0,col:'#64766A',rgb:'100,118,106',size:1.6}];
+const areas=[
+{name:'Human–AI Interaction',x:-.43,y:-.09,z:.62,links:[0,1]},
+{name:'AI Agents',x:.18,y:.32,z:.92,links:[0,1,2]},
+{name:'AI–AI Interaction',x:.66,y:.50,z:-.30,links:[1]},
+{name:'AI Agent Societies & Collective Behavior',x:.66,y:-.42,z:.30,links:[1,2]},
+{name:'AI, Society, & Emergent Phenomenon',x:.04,y:-.63,z:-.15,links:[0,1,2]},
+{name:'Computational Social Science',x:-.64,y:.54,z:.06,links:[0,2]},
+{name:'Unstructured Big Data',x:-.19,y:.08,z:-.76,links:[0,1,2]}];
+const seed=i=>{const n=Math.sin(i*127.1+311.7)*43758.5453;return n-Math.floor(n)};
+const dust=groups.flatMap((g,k)=>Array.from({length:k===2?174:64},(_,i)=>{
+ const q=seed(i+k*81),a=seed(i*3+k*99+4)*TAU,b=seed(i*7+k*71+9)*2-1;
+ if(k===2){
+   const theta=i*2.399963+q*.16,lat=Math.asin(1-2*(i+.5)/174),rad=.94+q*.09;
+   return{g:k,theta,lat,rad,r:(.017+.044*Math.pow(seed(i*9+79),1.45)),phase:seed(i+123)*TAU,speed:.13+q*.23};
+ }
+ const r=g.size*(.22+.78*Math.cbrt(q)),v=Math.sqrt(1-b*b);
+ return{g:k,x:r*v*Math.cos(a),y:r*b,z:r*v*Math.sin(a),r:.019+.049*Math.pow(seed(i*9+k*33+13),2.15),phase:seed(i+123)*TAU,speed:.20+seed(i+8)*.28};
+}));
+const particles=groups.map(g=>sprite(q=>{
+ const rgb=g.rgb, rg=q.createRadialGradient(N*.35,N*.29,N*.015,N*.5,N*.5,N*.48);
+ rg.addColorStop(0,'rgba(246,246,239,.98)');rg.addColorStop(.32,'rgba('+rgb+',.65)');rg.addColorStop(.57,'rgba('+rgb+',.93)');rg.addColorStop(.83,'rgba('+rgb+',.74)');rg.addColorStop(1,'rgba('+rgb+',0)');
+ q.fillStyle=rg;q.fillRect(0,0,N,N);
+}));
+const tail=areas.map((_,i)=>({zoom:0,phase:i*2.39,held:null,resumeFrom:null,resume:0}));
+let w=0,h=465,scale=100,mouse=null,mx=0,my=0,frame=0,positions=[],previousHit=-1,lastMs=0;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+function resize(){
+ previousHit=-1;tail.forEach(p=>{p.held=null;p.resumeFrom=null;p.resume=0;});
+ w=cv.clientWidth;h=w<440?340:465;cv.style.height=h+'px';scale=Math.min(w/4.9,h/4.9);const d=Math.min(2,devicePixelRatio||1);
+ cv.width=Math.round(w*d);cv.height=Math.round(h*d);c.setTransform(d,0,0,d,0,0);draw(0);
+}
+function project(p,t){
+ const yaw=.04+mx*.55+Math.sin(t*.19)*.095,pitch=-.02+my*.32;
+ const x=p.x*Math.cos(yaw)+p.z*Math.sin(yaw),z=-p.x*Math.sin(yaw)+p.z*Math.cos(yaw);
+ const y=p.y*Math.cos(pitch)-z*Math.sin(pitch), zz=p.y*Math.sin(pitch)+z*Math.cos(pitch),f=5.8/(5.8-zz);
+ return{x:w*.50+x*scale*f,y:h*.50+y*scale*f,z:zz,f};
+}
+// A gently changing tilted orbital frame lets Humans and AI exchange positions.
+function orbitPoint(p,t){
+ const angle=t*.30+.27*Math.sin(t*.19),co=Math.cos(angle),si=Math.sin(angle);
+ const ty=.48+.07*Math.sin(t*.14),tz=Math.sqrt(1-ty*ty);
+ const u=ty*p.y+tz*p.z,v=tz*p.y-ty*p.z;
+ const x=p.x*co-u*si,ru=p.x*si+u*co;
+ return{x,y:ty*ru+tz*v,z:tz*ru-ty*v};
+}
+function groupPos(g,i,t){
+ if(i===2)return{x:0,y:0,z:0};
+ const p=orbitPoint(g,t),phase=i===0?.15:2.65;
+ return{x:p.x+Math.sin(t*.44+phase)*.095,y:p.y+Math.sin(t*.57+phase)*.11,z:p.z+Math.cos(t*.31+phase)*.09};
+}
+function draw(ms){
+ if(!w)return;const t=reduced.matches?0:ms*.001,dt=lastMs?Math.min(.05,Math.max(.001,(ms-lastMs)/1000)):.016;lastMs=ms;
+ mx+=(!reduced.matches&&mouse?(mouse.x/w-.5)-mx:-mx)*.045;my+=(!reduced.matches&&mouse?(mouse.y/h-.5)-my:-my)*.045;
+ c.clearRect(0,0,w,h);
+ const gp=groups.map((g,i)=>groupPos(g,i,t)),centers=gp.map(g=>project(g,t));
+ const nodes=areas.map((a,i)=>{
+ const p=tail[i],phase=p.phase;
+ // Carry stable research-area anchors with the changing cluster frame.
+ const anchor=orbitPoint({x:a.x*.88,y:a.y*.88,z:a.z*.85},t);
+ let ox=0,oy=0,oz=0;
+ a.links.forEach(j=>{const base=j===2?groups[j]:orbitPoint(groups[j],t);ox+=gp[j].x-base.x;oy+=gp[j].y-base.y;oz+=gp[j].z-base.z;});
+ const response=.55/a.links.length;
+ const pos=project({x:anchor.x+ox*response+Math.sin(t*.49+phase)*.075,y:anchor.y+oy*response+Math.sin(t*.41+phase*1.3)*.085,z:anchor.z+oz*response+Math.cos(t*.38+phase)*.105},t);
+ return{...pos,i,r:Math.max(11,scale*.193)*pos.f,angle:t*.12+i*.54,kind:'area'};
+ });
+ // Lock the hovered area's rendered position, depth and halo rotation.
+ // On release, blend back into its continuously moving target instead of jumping.
+ const blend=(from,to,k)=>({...to,x:from.x*k+to.x*(1-k),y:from.y*k+to.y*(1-k),z:from.z*k+to.z*(1-k),r:from.r*k+to.r*(1-k),angle:to.angle+Math.atan2(Math.sin(from.angle-to.angle),Math.cos(from.angle-to.angle))*k});
+ for(let i=0;i<nodes.length;i++){
+  const p=tail[i];
+  if(p.held)nodes[i]={...p.held};
+  else if(p.resumeFrom){
+   p.resume=reduced.matches?0:p.resume*Math.exp(-dt*3.6);
+   if(p.resume<.008){p.resumeFrom=null;p.resume=0;}
+   else nodes[i]=blend(p.resumeFrom,nodes[i],p.resume);
+  }
+ }
+ let hit=-1,best=Infinity;
+ if(mouse){
+  if(previousHit>=0&&tail[previousHit].held){
+   const p=nodes[previousHit];if(Math.hypot(mouse.x-p.x,mouse.y-p.y)<p.r*(1+tail[previousHit].zoom*.14)+5)hit=previousHit;
+  }
+  if(hit<0)for(const p of nodes){const dist=Math.hypot(mouse.x-p.x,mouse.y-p.y);if(dist<p.r+4&&dist<best){hit=p.i;best=dist;}}
+ }
+ if(previousHit!==hit){
+  if(previousHit>=0){const p=tail[previousHit];p.resumeFrom=p.held;p.resume=1;p.held=null;}
+  if(hit>=0){const p=tail[hit];p.held={...nodes[hit]};p.resumeFrom=null;p.resume=0;}
+  previousHit=hit;
+ }
+ positions=nodes;
+ const jobs=dust.map(d=>{
+ if(d.g===2){
+   // Society particles occupy the full surface of a genuine 3D sphere.
+   const a=d.theta+t*(.064+.011*Math.sin(d.lat*3))+Math.sin(t*.32+d.phase)*.035;
+   const lat=d.lat+Math.sin(t*.29+d.phase)*.040;
+   const rd=1.99*(d.rad+.026*Math.sin(a*3+t*.43)+.018*Math.cos(lat*4-t*.31));
+   const xx=Math.cos(a)*rd*Math.cos(lat),yy=Math.sin(a)*rd*Math.cos(lat),zz=Math.sin(lat)*rd;
+   const tilt=.38+.15*Math.sin(t*.24),y=yy*Math.cos(tilt)-zz*Math.sin(tilt),z=yy*Math.sin(tilt)+zz*Math.cos(tilt);
+   const spin=t*.045, x=xx*Math.cos(spin)+z*Math.sin(spin),depth=-xx*Math.sin(spin)+z*Math.cos(spin);
+   const p=project({x,y,z:depth},t);
+   return{...p,kind:'dust',g:2,r:Math.max(.9,scale*d.r*p.f)};
+ }
+ const g=gp[d.g],a=t*(d.g===0?.115:-.092)+d.phase*.025,dx=d.x*Math.cos(a)+d.z*Math.sin(a),dz=-d.x*Math.sin(a)+d.z*Math.cos(a);
+ const p=project({x:g.x+dx+Math.sin(t*d.speed+d.phase)*.045,y:g.y+d.y+Math.cos(t*d.speed+d.phase)*.042,z:g.z+dz},t);
+ return{...p,kind:'dust',g:d.g,r:Math.max(1.05,scale*d.r*p.f)};
+ });
+ const projectedGroups=[[],[],[]];for(const d of jobs)projectedGroups[d.g].push(d);
+ // Draw sparse, semi-transparent links between the three groups and area nodes.
+ c.lineWidth=.8;
+ const line=(a,b,col,alpha)=>{c.globalAlpha=alpha;c.strokeStyle=col;c.beginPath();c.moveTo(a.x,a.y);c.lineTo(b.x,b.y);c.stroke();};
+ areas.forEach((a,i)=>{
+ const n=nodes[i];a.links.forEach(j=>{
+ const g=centers[j],candidates=projectedGroups[j];
+ if(j!==2)line(n,g,groups[j].col,hit===i?.56:hit<0?.23:.07);
+ // The Society shell surrounds the interior, so its links terminate on shell particles.
+ for(let k=0;k<(j===2?3:4);k++){const p=candidates[(i*11+k*17+j*5)%candidates.length];line(n,p,groups[j].col,hit===i?.32:j===2?.12:.085);}
+ });
+ });
+ line(centers[0],centers[1],'#87918C',hit<0?.16:.07);
+ c.globalAlpha=1;
+ jobs.push(...nodes);jobs.sort((a,b)=>a.z-b.z);
+ for(const p of jobs){
+ if(p.kind==='dust'){
+ const a=hit<0?1:areas[hit].links.includes(p.g)?.82:.32;
+ const depth=Math.max(0,Math.min(1,(p.z+2.1)/4.2));c.globalAlpha=a*(p.g===2?(.22+.64*depth):(.68+.27*depth));const r=p.r*(p.g===2?1.52:1.4);c.drawImage(particles[p.g],p.x-r,p.y-r,r*2,r*2);
+ } else {
+ const z=tail[p.i];z.zoom+=((p.i===hit?1:0)-z.zoom)*.085;
+ const r=p.r*(1+z.zoom*.14);c.globalAlpha=hit===-1||hit===p.i?1:.48;
+ c.save();c.translate(p.x,p.y);c.rotate(p.angle);c.drawImage(ring,-r,-r,2*r,2*r);c.restore();
+ const cr=r*.61;c.drawImage(core,p.x-cr,p.y-cr,cr*2,cr*2);
+ }
+ }
+ c.globalAlpha=1;c.font='500 '+Math.max(13,Math.min(20,scale*.18))+'px Arial, sans-serif';c.textAlign='center';
+ centers.slice(0,2).forEach((p,i)=>{const g=groups[i];c.fillStyle=g.col;c.fillText(g.name,p.x,p.y-g.size*scale*.94-10)});
+ c.fillStyle=groups[2].col;c.fillText('Society',w*.5,Math.max(17,h*.5-scale*2.15-6));
+ if(hit>=0&&mouse){tip.style.display='block';tip.textContent=areas[hit].name;tip.style.left=Math.max(6,Math.min(w-224,mouse.x+13))+'px';tip.style.top=Math.max(6,mouse.y-45)+'px';}
+ else tip.style.display='none';
+}
+function tick(ms){draw(ms);frame=requestAnimationFrame(tick);}
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse={x:e.clientX-r.left,y:e.clientY-r.top};if(reduced.matches)draw(0)});
+cv.addEventListener('pointerleave',()=>{mouse=null;if(reduced.matches)draw(0)});
+function start(){if(frame)cancelAnimationFrame(frame);frame=0;if(reduced.matches)draw(0);else frame=requestAnimationFrame(tick);}
+new ResizeObserver(resize).observe(cv);resize();reduced.addEventListener('change',start);start();
+})();
+</script>
+
+</main>
+</body>
+</html>
